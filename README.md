@@ -63,6 +63,7 @@ Chỉ cần khi thiếu sprite. ComfyUI chạy trên máy local, không chạy t
 | Vẽ sprite | ComfyUI trên máy local, model SDXL base 1.0; IPAdapter + ControlNet khi vẽ lại sprite cũ |
 | Tách nền | BiRefNet, bằng node có sẵn của ComfyUI |
 | Gọi ComfyUI, cắt và thu nhỏ ảnh | Python + Pillow, chạy bằng `uv` (`tools/comfy_to_catalog.py`) |
+| Chuyền bàn giao giữa Claude và Codex | Python có sẵn và automation của Orca (`tools/handoff-bot.py`), luật ở [AGENTS.md](AGENTS.md#vòng-tự-động) |
 | Agent | Skill `.agents/skills/comfyui-catalog/`, dùng chung cho Claude Code và các agent khác |
 
 ### Repo game: chạy game

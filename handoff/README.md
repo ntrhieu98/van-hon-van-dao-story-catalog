@@ -1,10 +1,10 @@
 # Bàn giao theo ngày
 
-**[Mở bản mới nhất · 27/12/2026 · Đợt 1 đã duyệt, Codex làm đợt 2 · 01 giờ 07](2026-12-27/handoff-13-nhan-vat.md)**
+**[Mở bản mới nhất · 27/12/2026 · Codex chỉnh màu chân nhóm 1 và làm nhóm 2 · 01 giờ 35](2026-12-27/handoff-13-nhan-vat.md)**
 
 | Ngày | Bàn giao | Kế hoạch issue | Kiểm tra |
 |---|---|---|---|
-| 2026-12-27 | [Đợt 2 · Bước chân của 13 nhân vật V3](2026-12-27/handoff-13-nhan-vat.md) | [Catalog #17](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17) | [Script kiểm](2026-12-27/kiem-nhan-vat.py) |
+| 2026-12-27 | [Đợt 2 · Hạ Hầu Liệt và nhóm 1](2026-12-27/handoff-13-nhan-vat.md) | [Catalog #17](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17) | [Script kiểm](2026-12-27/kiem-nhan-vat.py) |
 | 2026-12-26 | [Vẽ lại dáng đi Tần Mặc](2026-12-26/handoff-review-do-hoa-codex.md) | [Nhân vật A–E](2026-12-26/ke-hoach-issue-v3.md) · [Thế giới F–M](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | [Kết quả V3](2026-12-26/kiem-tra-v3.txt) |
 
 ## Lịch sử ngày 27/12/2026
@@ -20,6 +20,12 @@
 
 - [Claude giao sửa 13 nhân vật lúc 00 giờ 52](2026-12-27/lich-su/07-claude-giao-13-0052.md)
 - [Codex giao Claude kiểm tra đợt 1 lúc 01 giờ 02](2026-12-27/lich-su/08-codex-dot-1-0102.md)
+
+- [Claude giao thử bước chân Hạ Hầu Liệt lúc 01 giờ 07](2026-12-27/lich-su/09-claude-giao-dot-2-0107.md)
+- [Codex giao Claude kiểm mẫu Hạ Hầu Liệt lúc 01 giờ 14](2026-12-27/lich-su/10-codex-mau-namcung-0114.md)
+
+- [Claude giao sửa mẫu và nhóm 1 lúc 01 giờ 17](2026-12-27/lich-su/11-claude-giao-nhom-1-0117.md)
+- [Codex giao Claude kiểm nhóm 1 lúc 01 giờ 28](2026-12-27/lich-su/12-codex-nhom-1-0128.md)
 
 ## Lịch sử ngày 26/12/2026
 
