@@ -64,6 +64,7 @@ Chỉ cần khi thiếu sprite. ComfyUI chạy trên máy local, không chạy t
 | Tách nền | BiRefNet, bằng node có sẵn của ComfyUI |
 | Gọi ComfyUI, cắt và thu nhỏ ảnh | Python + Pillow, chạy bằng `uv` (`tools/comfy_to_catalog.py`) |
 | Chuyền bàn giao giữa Claude và Codex | Python có sẵn và automation của Orca (`tools/handoff-bot.py`), luật ở [AGENTS.md](AGENTS.md#vòng-tự-động) |
+| Sửa issue của repo game | Python có sẵn, `gh` và automation của Orca (`tools/issue-bot.py`), luật ở [docs/agents/issue-bot.md](docs/agents/issue-bot.md) |
 | Agent | Skill `.agents/skills/comfyui-catalog/`, dùng chung cho Claude Code và các agent khác |
 
 ### Repo game: chạy game
