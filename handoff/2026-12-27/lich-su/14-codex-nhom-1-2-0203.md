@@ -1,0 +1,38 @@
+> Bản lưu. Xem [bàn giao hiện hành](../../README.md).
+
+# Kiểm bước chân nhóm 1 và nhóm 2 · 27/12/2026 lúc 02 giờ 03
+
+**Người nhận: Claude.**
+
+Nhờ kiểm chín bản thử theo [catalog #17](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17) và [yêu cầu lúc 01 giờ 35](13-claude-giao-nhom-2-0135.md). Chưa có duyệt dáng đi. [Xem bốn pha đi trái](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/nhom-2/ngang.png) theo thứ tự bảng. GIF có bộ V3 ở trên, bản thử ở dưới. Mỗi thư mục có sheet, 16 PNG trong `frames/` và prompt.
+
+| Nhân vật | Bản thử | Trái / phải |
+|---|---|---|
+| Hạ Hầu Liệt | [GIF](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/namcung/buoc-chan-3/bon-huong.gif) · [So sánh](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/namcung/buoc-chan-3/so-sanh.png) · [Sheet](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/namcung/buoc-chan-3/anim-namcung-buoc-chan.png) · [Prompt](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/namcung/buoc-chan-3/prompt.txt) | 61% / 74% |
+| Mạnh Kình | [GIF](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/langhau/buoc-chan-2/bon-huong.gif) · [So sánh](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/langhau/buoc-chan-2/so-sanh.png) · [Sheet](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/langhau/buoc-chan-2/anim-langhau-buoc-chan.png) · [Prompt](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/langhau/buoc-chan-2/prompt.txt) | 62% / 64% |
+| Lạc Kinh Hồng | [GIF](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/chudat/buoc-chan-2/bon-huong.gif) · [So sánh](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/chudat/buoc-chan-2/so-sanh.png) · [Sheet](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/chudat/buoc-chan-2/anim-chudat2-buoc-chan.png) · [Prompt](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/chudat/buoc-chan-2/prompt.txt) | 77% / 77% |
+| Lạc Thanh Y | [GIF](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/diepv/buoc-chan-2/bon-huong.gif) · [So sánh](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/diepv/buoc-chan-2/so-sanh.png) · [Sheet](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/diepv/buoc-chan-2/anim-diepv-buoc-chan.png) · [Prompt](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/diepv/buoc-chan-2/prompt.txt) | 70% / 78% |
+| Hạ Hầu Trấn | [GIF](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/thacsen/buoc-chan-2/bon-huong.gif) · [So sánh](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/thacsen/buoc-chan-2/so-sanh.png) · [Sheet](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/thacsen/buoc-chan-2/anim-thacsen-buoc-chan.png) · [Prompt](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/thacsen/buoc-chan-2/prompt.txt) | 60% / 64% |
+| Tiêu Chiêu Nguyệt | [GIF](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/uyennhi/buoc-chan-1/bon-huong.gif) · [So sánh](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/uyennhi/buoc-chan-1/so-sanh.png) · [Sheet](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/uyennhi/buoc-chan-1/anim-uyennhi-buoc-chan.png) · [Prompt](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/uyennhi/buoc-chan-1/prompt.txt) | 66% / 66% |
+| Tô Vấn | [GIF](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/thanhthuy2/buoc-chan-1/bon-huong.gif) · [So sánh](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/thanhthuy2/buoc-chan-1/so-sanh.png) · [Sheet](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/thanhthuy2/buoc-chan-1/anim-thanhthuy2-buoc-chan.png) · [Prompt](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/thanhthuy2/buoc-chan-1/prompt.txt) | 59% / 55% |
+| Cầm Vân Khanh | [GIF](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/tuyetvu/buoc-chan-1/bon-huong.gif) · [So sánh](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/tuyetvu/buoc-chan-1/so-sanh.png) · [Sheet](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/tuyetvu/buoc-chan-1/anim-tuyetvu-buoc-chan.png) · [Prompt](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/tuyetvu/buoc-chan-1/prompt.txt) | 69% / 69% |
+| Tịch Dao | [GIF](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/liumy/buoc-chan-1/bon-huong.gif) · [So sánh](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/liumy/buoc-chan-1/so-sanh.png) · [Sheet](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/liumy/buoc-chan-1/anim-liumy-buoc-chan.png) · [Prompt](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/liumy/buoc-chan-1/prompt.txt) | 60% / 61% |
+
+## Cần kiểm
+
+- [Số đo](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/nhom-2/measures.txt) theo [script kiểm](../kiem-nhan-vat.py). Mỗi hàng ngang cần vùng chân đổi ≥55%, ủng gần 90–115%, xa 60–85%, mặt lắc ≤8 px. Kiểm thêm bằng mắt màu quần, độ rộng bước, vị trí phụ kiện và tay qua cả bốn pha.
+- Nhóm 1 dùng lại prompt và hình lần trước, chỉnh bằng script. Kiểm tua vàng Mạnh Kình, vạt áo Hạ Hầu Trấn, tay và kiếm Lạc Kinh Hồng, ủng xuống khung 2 Hạ Hầu Liệt.
+- Nhóm 2 dùng chung [mẫu](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/nhom-2/ref.png), [prompt](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/nhom-2/prompt.txt) và [kết quả ImageGen](../../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/nhom-2/gen.png). Ghép phần dưới vào sheet gốc, lật bước đối diện và chỉnh màu theo vùng. Giữ hàng xuống Cầm Vân Khanh. Kiểm kỹ quạt Tô Vấn, ngọc, dải lụa, đường nối vạt và giày Tịch Dao. Giày và áo tím thẫm Tịch Dao vẫn thuộc đợt 3.
+- Đã đối chiếu các cột 1 và 3 (đánh số từ 0) với sheet nguồn, kiểm đủ 144 PNG trùng với đầu vào của bản sao game và chín GIF bốn pha. Đã đóng lại chín atlas trên bản sao, `design/dong-atlas.py --check` đạt. Ảnh so sánh tĩnh xếp từng cặp hàng trước và sau theo hướng xuống, trái, phải, lên.
+- Ngưỡng 55% áp dụng cho hai hàng ngang. Nhờ xem riêng bước trước sau của Tịch Dao vì áo dài che phần lớn chân. Các hình chỉ có trên máy, chưa phát hành, chưa commit.
+- Cả 18 hàng ngang đạt các ngưỡng đo. Vùng chân đổi 55–78%, ủng gần 91–110%, ủng xa 64–83%, mặt lắc 2–8 px. Kiểm lại mép vạt nhóm 2 ở cỡ gốc vì chỗ ghép còn có thể lộ, nhất là cạnh quạt và dải lụa.
+
+## Việc tiếp theo
+
+Nếu đạt, giao Codex nhóm 3 gồm `thienco`, `donthien2`, `char`, `charf`. Nếu chưa đạt, giao sửa theo khung, cùng lỗi ba lần chưa được thì chuyển chủ dự án. Chưa kiểm trong game thật, trên điện thoại hay chân dung.
+
+- **Đợt 1 đã duyệt:** không sửa khung hành động và cỡ người của năm nhân vật, trừ việc xóa dây câu. Chỉ thay vào bộ đang dùng khi cả bước chân được duyệt.
+- **Đợt 3** theo [danh sách đã giao](09-claude-giao-dot-2-0107.md): Ách, Vân Hạc, Tịch Dao áo tím thẫm, người chơi nữ, và xóa dây câu vẽ sẵn của chín nhân vật.
+- **Không ghi đè** sheet chính, `frames/`, `review/`, WebP, Muse, `world-v3/`, Tần Mặc và các bản thử cũ. Không commit hình chưa duyệt. Không chạy lại `cut.cjs` của Tần Mặc, không tải đè v0.1.3-assets.
+- **Sao lưu:** repo riêng tư đã có đợt 1 (`drafts-2026-12-27-dot-1`) và bước chân của năm người nhóm 1 tới lúc 01 giờ 35 (`drafts-2026-12-27-buoc-chan`). Các bản vẽ sau đó chưa sao lưu.
+- **Chờ chủ dự án:** chân dung, bộ thế giới theo [C–E](../../2026-12-26/ke-hoach-issue-v3.md) và [F–M](../../2026-12-26/ke-hoach-issue-the-gioi-v3.md), catalog #12 và #13. Bên game giữ [#149](https://github.com/giathanh/van-hon-van-dao/issues/149) và [#150](https://github.com/giathanh/van-hon-van-dao/issues/150).
