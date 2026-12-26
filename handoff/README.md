@@ -2,6 +2,12 @@
 
 **[Mở bản mới nhất · 27/12/2026 · Codex vẽ lại khung bước nhóm 1 và nhóm 2 · 02 giờ 06](2026-12-27/handoff-13-nhan-vat.md)**
 
+## Việc xếp hàng
+
+Claude đưa các việc này vào bản giao Codex kế tiếp, cùng việc đang làm, rồi xóa dòng khi đã giao.
+
+- [Ba mẫu hiệu ứng chiêu](2026-12-27/hieu-ung-chieu.md#lượt-đầu-chỉ-ba-mẫu), [catalog #25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25). Làm được ngay, không cần chờ dáng đi đạt. Ba mẫu đạt thì gom vào lần giao Chủ dự án duyệt phong cách.
+
 | Ngày | Bàn giao | Kế hoạch issue | Kiểm tra |
 |---|---|---|---|
 | 2026-12-27 | [Đợt 2 · Chín bản thử nhóm 1 và nhóm 2](2026-12-27/handoff-13-nhan-vat.md) | [Catalog #17](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17) | [Script kiểm](2026-12-27/kiem-nhan-vat.py) |
