@@ -18,9 +18,28 @@ Kiểm bằng cách đọc code game ở nhánh `main` và xem từng hình. Ch�
 ## Phong cách
 
 - Một chiêu có **một hình chính** nhận ra được khi chỉ nhìn bóng đen của nó. Không vẽ ngôi sao nổ hay vòng xoáy chung chung.
-- Nét bút lông có đầu đậm đuôi khô, lõi sáng gần trắng, thân màu hệ, mép tối cùng tông. Có mây, tàn lửa hoặc cánh hoa bay theo hướng lực. Không viền tím đen dày kiểu nhãn dán.
+- **Lấp lánh, không lóe rồi mờ.** Chủ dự án yêu cầu ngày 27/12/2026: "phải làm lấp lánh kiểu nổi bật, tạo sự khác biệt, không phải làm sáng lòe lên và mờ đi". Cụ thể:
+  - Ánh lấp lánh là các đốm sáng nhỏ, sắc nét, nằm trên hình chính và mảnh bay quanh. Mỗi khung có đốm khác nhau bật và tắt, nên nhìn như đá quý xoay dưới nắng.
+  - Một vệt bóng sáng chạy dọc theo hình chính từ khung 2 tới khung 5.
+  - Vùng trắng tinh chiếm dưới khoảng 15% hình. Phần còn lại phải thấy màu, vân và chi tiết. Không quầng trắng trùm cả hình.
+  - Hình chính tan bằng cách **vỡ thành mảnh lấp lánh** rồi tắt từng mảnh. Không giảm độ đậm của cả hình cùng lúc.
+- Mỗi vũ khí lấp lánh bằng một chất liệu riêng, xem [bảng chất liệu](#chất-liệu-lấp-lánh).
+- Nét bút lông có đầu đậm đuôi khô, lõi sáng mảnh, thân màu hệ, mép tối cùng tông. Có mây, tàn lửa hoặc cánh hoa bay theo hướng lực. Không viền tím đen dày kiểu nhãn dán.
 - Chỉ hai màu chính mỗi hệ: băng xanh lam và trắng, hỏa đỏ cam và vàng nhạt, lôi tím và trắng tím, mộc xanh ngọc và vàng xanh. Ngoại lệ ghi trong bảng.
 - Không chép nhân vật, chiêu thức hay khung hình của phim có sẵn.
+
+## Chất liệu lấp lánh
+
+| Vũ khí | Chất liệu | Khi tan |
+|---|---|---|
+| Kiếm | Băng tinh có mặt cắt, ánh bạc chạy dọc lưỡi | Vụn băng xoay, lóe từng mặt |
+| Đao | Vàng nóng chảy và vảy tàn lửa ánh kim | Vảy vàng cháy dở rơi xuống |
+| Trượng | Giọt sương ngọc trong suốt | Sương vỡ thành hạt châu nhỏ |
+| Quyền | Đá hổ phách có mạch vàng | Đá nứt, mạch vàng tắt dần từ ngoài vào |
+| Cung | Lông vũ ánh ngọc và đom đóm | Đom đóm tản ra theo gió |
+| Quạt | Xà cừ đổi màu theo góc và gợn trăng | Cánh xà cừ lật sáng rồi lật tối |
+| Thương | Thủy tinh tím có tia điện nhỏ | Mảnh thủy tinh nối nhau bằng tia điện |
+| Bút | Mực đen rắc bụi sao và vàng lá | Vàng lá bong ra, bụi sao tắt từng hạt |
 
 ## Khổ hình
 
@@ -30,8 +49,8 @@ Mỗi chiêu một sheet 4 cột × 2 hàng, 8 khung liên tục, cùng tâm và
 |---|---|---|
 | 0–1 | Tụ | Linh khí gom về tâm, hình chính mới lộ một phần |
 | 2–3 | Ra đòn | Hình chính lao tới hoặc bung ra, có vệt chuyển động |
-| 4–5 | Chạm | Sáng nhất, hình chính rõ nhất |
-| 6–7 | Tan | Vỡ thành mảnh, khói, tàn sáng. Khung 7 gần như trống |
+| 4–5 | Chạm | Hình chính rõ và nhiều chi tiết nhất, nhiều đốm lấp lánh nhất, không trắng xóa |
+| 6–7 | Tan | Vỡ thành mảnh lấp lánh bay theo hướng lực. Khung 7 chỉ còn vài đốm vẫn sắc nét, không phải bản mờ của khung 6 |
 
 - Khung thành phẩm: chiêu thường 128 px, Q/W/E 192 px, R 256 px, WebP nền trong. Cả năm chiêu của một vũ khí phải xếp vừa một atlas 2048×1024.
 - Chiêu thường phải gọn, vì đánh 0,45 giây một lần và không được che quái. Chiêu R phải **cao hoặc rộng nhưng rỗng ở giữa**, để còn thấy nhân vật và vùng cảnh báo của boss.
@@ -42,9 +61,11 @@ Prompt mẫu, thay phần trong ngoặc:
 ```text
 Create ONE original sprite sheet of a single xianxia sword-and-sorcery spell effect, hand-painted donghua animation look: 4 columns x 2 rows, 8 equal cells, read left to right, top to bottom, one continuous animation.
 Effect: [HÌNH CHÍNH, tả bằng tiếng Anh]. Direction of force: [HƯỚNG].
-Cells 1-2: energy gathers toward the centre, the main shape only partly visible. Cells 3-4: the shape surges out with motion streaks. Cells 5-6: impact, brightest and clearest. Cells 7-8: it breaks into fragments, mist and embers; the last cell is almost empty.
+Cells 1-2: energy gathers toward the centre, the main shape only partly visible. Cells 3-4: the shape surges out with motion streaks. Cells 5-6: impact, the shape at its clearest and richest in detail. Cells 7-8: it shatters into glittering fragments that scatter along the force; the last cell keeps only a few crisp glints, not a faded copy.
+Sparkle: the effect is made of [CHẤT LIỆU, tả bằng tiếng Anh]. Small sharp four-point glints and faceted highlights sit on the shape and its fragments, at different places in every cell, so they twinkle when played. A bright highlight travels along the shape from cell 3 to cell 6.
+Do not make it flash: no white-out, no large glow or bloom, no overall brightening then fading. Pure white covers less than 15% of the effect; colour and texture stay visible in every cell.
 Same centre, ground point and scale in all 8 cells. Every cell keeps an empty 10% margin and nothing crosses into another cell.
-Style: tapering ink-brush strokes, near-white hot core, [MÀU HỆ] body, darker rim of the same hue, a few drifting particles that follow the force. One bold readable silhouette. No thick outline, no sticker look, no generic starburst.
+Style: tapering ink-brush strokes, thin bright core, [MÀU HỆ] body, darker rim of the same hue, a few drifting particles that follow the force. One bold readable silhouette. No thick outline, no sticker look, no generic starburst.
 Uniform pure black #000000 background. No characters, hands, faces, text, letters, numbers, frames or UI.
 ```
 
@@ -101,9 +122,12 @@ Truyện chưa tả cả năm chiêu của Cung, Lưu Thủy, Vọng Nguyệt v�
 
 Vẽ **Lưu Vân Thứ**, **Thập Tam Kiếm Ảnh** và **Huyết Nguyệt Đương Không**: một chiêu nhỏ, hai chiêu lớn khác hệ. Chủ dự án chốt phong cách trên ba mẫu này rồi mới vẽ 37 chiêu còn lại, từng vũ khí một.
 
-Lưu vào `assets/imagegen/hieu-ung/ban-thu/TÊN-CHIÊU-1/`: `gen.png`, tám khung đã tách nền, `prompt.txt`, một GIF chạy ở tốc độ thật (chiêu thường 0,4 giây, chiêu R khoảng 1 giây) và `tren-nen.png` gồm khung 4 đặt trên nền sáng, nền tuyết và nền đêm ở cỡ dùng thật, có nhân vật đứng cạnh. Không ghi đè `world-v3/`, Muse hay hình đang dùng.
+Lưu vào `assets/imagegen/hieu-ung/ban-thu/TÊN-CHIÊU-1/`: `gen.png`, tám khung đã tách nền, `prompt.txt`, một GIF không thêm hiệu ứng mờ dần, chạy ở tốc độ thật (chiêu thường 0,4 giây, chiêu R khoảng 1 giây) và `tren-nen.png` gồm khung 4 đặt trên nền sáng, nền tuyết và nền đêm ở cỡ dùng thật, có nhân vật đứng cạnh. Không ghi đè `world-v3/`, Muse hay hình đang dùng.
 
 - [ ] Che tên đi vẫn đoán được chiêu.
+- [ ] Xem GIF thấy lấp lánh: đốm sáng đổi chỗ ở mỗi khung, vệt bóng chạy dọc hình.
+- [ ] Không lóe trắng rồi mờ: vùng trắng dưới khoảng 15% ở mọi khung, khung 6–7 là mảnh vỡ sắc nét chứ không phải ảnh cũ nhạt đi.
+- [ ] Chất liệu của Kiếm và Đao khác nhau rõ khi đặt cạnh nhau.
 - [ ] Đủ bốn pha, tâm không nhảy giữa các khung, không khung nào bị cắt mép.
 - [ ] Đúng màu hệ, nhìn rõ trên cả ba nền, không còn viền đen của nền cũ.
 - [ ] Chiêu R rỗng ở giữa, nhân vật đứng trong vẫn thấy rõ.
