@@ -72,6 +72,13 @@ try:
     later(); accounts(99, None); assert bot('due', 'codex')[0] == 1, 'never moves to an account it cannot read'
     later(); accounts(None, 10); assert bot('due', 'codex')[0] == 0, 'an unreadable selected account is tried'
 
+    for state in ('Bị chặn', 'Chờ duyệt', 'Xong'):
+        handoff(f'**Người nhận: Codex.** **Trạng thái: {state}.**'); assert bot('due', 'codex')[0] == 1, 'a held handoff starts nobody'
+    handoff('**Người nhận: Codex.** **Trạng thái: Sẵn sàng.**\n\n## Old\n\nTrạng thái: Bị chặn'); assert bot('due', 'codex')[0] == 0
+    readme = repo / 'handoff/README.md'; before = readme.read_text('utf-8')
+    readme.write_text(before + '\n## Việc và trạng thái\n\nText.\n\n| Trạng thái | Việc |\n|---|---|\n| Chờ duyệt | [A](a.md) |\n| Xong | B |\n\n## X\n', 'utf-8')
+    assert bot('status', 'chờ duyệt')[1] == 'Chờ duyệt | A\n' and bot('status', 'Bị chặn')[1] == 'none\n'
+    readme.write_text(before, 'utf-8')
     handoff('**Người nhận: Chủ dự án.**'); assert bot('due', 'claude')[0] == bot('due', 'codex')[0] == 1, 'the owner decides'
     assert json.loads((repo / '.git/handoff-bot.json').read_text())['starts'] == 0
     handoff('Nothing here'); assert bot('due', 'codex')[0] == 1, 'no receiver, no start'

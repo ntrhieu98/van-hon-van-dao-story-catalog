@@ -37,16 +37,36 @@ Không cần bàn giao khi chỉ trả lời câu hỏi, hoặc agent đang làm
 1. Đọc bản mới nhất từ `handoff/README.md`. Việc nào trong đó chưa xong thì chuyển sang bản mới, không để mất.
 2. Lưu bản cũ vào `lich-su/`, viết bản mới và cập nhật liên kết theo mục "Cập nhật" của file đó.
 3. Bản mới ghi: ai nhận, việc cần làm, link issue, tiêu chí hoàn thành, đã kiểm và chưa kiểm gì, tệp nào không được ghi đè. Giao việc vẽ thì thêm ảnh mẫu, prompt và nơi lưu bản thử. Codex giao lại hình thì kèm prompt đã dùng.
-4. Dẫn link tới tài liệu có sẵn thay vì chép lại. Repo công khai nên không ghi token, email, tài khoản hay đường dẫn trên máy.
-5. Báo người dùng link bản bàn giao và câu cần nhắn cho agent nhận: "Đọc handoff mới nhất rồi tiếp tục." Không tự gọi agent kia, không tự commit hay push, trừ khi đang chạy trong [vòng tự động](#vòng-tự-động).
+4. Cập nhật bảng "Việc và trạng thái" trong `handoff/README.md`: việc vừa giao là `Đang làm`, việc mới thêm một dòng, việc `Xong` thì xóa ở lần giao sau. Có việc `Sẵn sàng` cho cùng người nhận thì đưa luôn vào bản mới.
+5. Dẫn link tới tài liệu có sẵn thay vì chép lại. Repo công khai nên không ghi token, email, tài khoản hay đường dẫn trên máy.
+6. Báo người dùng link bản bàn giao và câu cần nhắn cho agent nhận: "Đọc handoff mới nhất rồi tiếp tục." Không tự gọi agent kia, không tự commit hay push, trừ khi đang chạy trong [vòng tự động](#vòng-tự-động).
 
 Làm theo các bước này thay cho skill `handoff` cài chung trên máy: skill đó không tự kích hoạt và lưu ra ngoài repo.
+
+### Chia việc cho subagent
+
+Mỗi phiên nhận bàn giao có từ ba nhân vật hoặc ba chiêu độc lập trở lên thì chia cho subagent chạy song song, tối đa ba agent cùng lúc. Đây là yêu cầu trực tiếp của người dùng, không cần hỏi lại.
+
+| Việc | Ai làm | Model |
+|---|---|---|
+| Đo, cắt khung, đổi cỡ, làm GIF, dựng catalog | Script, không dùng agent | |
+| Tìm tệp, tra truyện hoặc code ở nhiều nơi | Claude: `Explore`. Codex: `explorer` | `haiku`. `gpt-6-luna`, mức `high` |
+| Kiểm hình | Claude: `kiem-hinh`, mỗi agent ba nhân vật hoặc ba chiêu | `sonnet` |
+| Vẽ hình | Codex: `ve_hinh`, mỗi agent một nhân vật hoặc một chiêu | `gpt-6.2-sol` |
+| Viết prompt, chốt đạt hay chưa, viết bàn giao, tạo issue, `ship` | Phiên chính | Model của phiên |
+
+- **Không chia** khi có dưới ba phần, khi phần sau cần kết quả phần trước, hoặc khi đang thử cách vẽ mới: phiên chính làm xong một mẫu đạt rồi mới chia phần còn lại.
+- **Lời giao ngắn:** chỉ đưa dòng việc của phần đó, tiêu chí, đường dẫn ảnh và thư mục lưu. Không bảo subagent đọc cả bàn giao hay lịch sử.
+- **Kết quả ngắn:** tối đa năm dòng mỗi phần, chỉ ghi lỗi và đường dẫn, không gửi lại ảnh.
+- **Kiểm lại:** phiên chính tự mở ảnh của phần được báo `ĐẠT` hoặc `NGHI`, vì bỏ sót lỗi tốn thêm cả một vòng vẽ. Phần `CHƯA ĐẠT` có vị trí lỗi rõ ràng thì không cần mở lại.
+- **Tránh ghi đè nhau:** mỗi subagent chỉ ghi vào thư mục của nó. Chỉ phiên chính sửa `handoff/`, tạo issue và chạy `ship`.
+- Tài khoản Codex đang chọn còn dưới 20% thì vẽ lần lượt từng phần, để hết hạn mức giữa chừng không bỏ dở nhiều hình cùng lúc.
 
 ### Vòng tự động
 
 Hai automation của Orca, `Handoff bot: Codex` và `Handoff bot: Claude`, mỗi phút hỏi `tools/handoff-bot.py` một lần. Bàn giao mới nhất gửi cho ai thì agent đó được gọi, khi không còn agent nào làm việc trong repo này. Người dùng đã cho phép vòng này tự commit, mở PR và merge bằng lệnh `ship`. Lượt chạy tự động ghi rõ "Vòng tự động" trong lời nhắc và theo thêm các luật sau:
 
-- Bản bàn giao phải có dòng `**Người nhận: Codex.**`, `**Người nhận: Claude.**`, `**Người nhận: Chủ dự án.**` hoặc `**Người nhận: Không ai.**`. Sửa `handoff/README.md` sau cùng, khi mọi tệp khác đã xong.
+- Bản bàn giao phải có dòng `**Người nhận: Codex.**`, `**Người nhận: Claude.**`, `**Người nhận: Chủ dự án.**` hoặc `**Người nhận: Không ai.**`. Ngay sau đó ghi `**Trạng thái: Sẵn sàng.**`; ghi `Bị chặn`, `Chờ duyệt` hoặc `Xong` thì bot không gọi ai. Sửa `handoff/README.md` sau cùng, khi mọi tệp khác đã xong.
 - Không hỏi người dùng giữa lượt. Việc cần họ quyết thì gom vào một bản giao Chủ dự án, viết để họ trả lời được bằng một câu.
 - Claude kiểm chưa đạt thì giao lại Codex. Cùng một lỗi sửa ba lần chưa được thì giao Chủ dự án.
 - Khi không còn gì để vẽ hoặc sửa, Claude giao Chủ dự án duyệt hình một lần, kèm link ảnh so sánh. Không agent nào được tự duyệt.
@@ -93,7 +113,7 @@ Tiêu đề: `type(scope): <kết quả mong muốn>`, `type` theo mục Quy ư�
 
 ## Bị chặn bởi
 
-- <#số issue, hoặc điều kiện như "hình được duyệt ở repo catalog". Không có thì ghi "Không có, làm được ngay.">
+- <`#số` hoặc `chủ/repo#số` của issue phải đóng trước: bot chờ tới khi issue đó đóng. Hoặc một điều kiện bằng lời. Không có thì ghi "Không có, làm được ngay.">
 ```
 
 Repo game đang công khai: nội dung issue chỉ dùng đường dẫn tương đối trong repo, không ghi đường dẫn trên máy, email hay token.

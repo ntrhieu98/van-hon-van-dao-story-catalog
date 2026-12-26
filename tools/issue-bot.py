@@ -7,7 +7,7 @@ An Orca automation runs "due" as its precheck: exit 0 starts an agent in a new w
   skip N     leave issue N alone for a day, for example because its blocker is still open
   status     what happens to each open issue, and why
 """
-import importlib.util, json, os, sys, time
+import importlib.util, json, os, re, sys, time
 from datetime import datetime
 from pathlib import Path
 
@@ -29,6 +29,7 @@ OPEN = 3      # pull requests of the bot waiting for a person
 PAUSE = 600   # seconds a new run may take to show up as working
 CLAUDE = 85   # percent of a Claude limit: the handoff bot needs the rest
 DAY = 86400
+BLOCKER = re.compile(r'(?<![\w/])([\w.-]+/[\w.-]+)?#(\d+)\b')
 
 
 def gh(*arguments):
@@ -54,6 +55,15 @@ def comments(issue):
     return [c for c in found if c['author_association'] in TRUSTED]
 
 
+def blocker(issue):
+    """The first issue named under "Bị chặn bởi" that is still open, in this repo or another one."""
+    part = re.search(r'^#+ *Bị chặn bởi(.*?)(?=^#|\Z)', issue['body'] or '', re.M | re.S)
+    for repo, number in BLOCKER.findall(part[1] if part else ''):
+        if gh('api', f'repos/{repo or REPO}/issues/{number}')['state'] == 'open':
+            return f'{repo}#{number}'
+    return None
+
+
 def refusal(issue, talk, pulls, state):
     """Why this issue is not for the bot now, or None."""
     number = str(issue['number'])
@@ -64,6 +74,9 @@ def refusal(issue, talk, pulls, state):
         return 'label ' + ', '.join(labels)
     if (issue.get('issue_dependencies_summary') or {}).get('blocked_by'):
         return 'blocked by an open issue'
+    waits = blocker(issue)
+    if waits:
+        return f'blocked by {waits}'
     mine = [stamp(c['created_at']) for c in talk if MARK in c['body']]
     answered = max([stamp(c['created_at']) for c in talk if MARK not in c['body']], default=0)
     if mine and max(mine) > answered:
