@@ -8,7 +8,7 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 | Trạng thái | Việc | Người nhận | Đang chờ |
 |---|---|---|---|
-| Đang làm | [Bước chân nhóm 1 và nhóm 2](2026-12-27/handoff-13-nhan-vat.md), [#17](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17) | Codex | |
+| Đang làm | [Bước chân nhóm 1 và nhóm 2](2026-12-27/handoff-13-nhan-vat.md), [#17](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17) | Codex | Lỗi thấy thêm sau khi giao: `diepv` hàng xuống khung 2 cũng thừa một chuôi kiếm, cần sửa dù bản giao ghi giữ nguyên hàng xuống |
 | Sẵn sàng | [Ba mẫu hiệu ứng chiêu](2026-12-27/hieu-ung-chieu.md#lượt-đầu-chỉ-ba-mẫu), [#25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) | Codex | Đưa vào bản giao Codex kế tiếp, không cần đợi dáng đi đạt |
 | Bị chặn | 37 hiệu ứng chiêu còn lại, [#25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) | Codex | Chủ dự án duyệt ba mẫu |
 | Bị chặn | Bước chân nhóm 3, [#17](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17) | Codex | Nhóm 1 và nhóm 2 đạt |
