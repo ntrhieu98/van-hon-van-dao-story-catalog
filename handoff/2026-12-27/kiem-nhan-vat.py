@@ -4,6 +4,8 @@ CHARACTER_FOLDER holds roster.json. FRAMES_FOLDER defaults to CHARACTER_FOLDER/r
 GAME is a game copy whose atlases were packed from the same frames with design/dong-atlas.py dao-<code>.
 Heights must come from the atlas: the game resizes walk frames there, but keeps action frames as drawn.
 Prints how much of the leg area changes between walk frames 0 and 2 (approved Tan Mac side rows: 65-68).
+Then, for the packed side rows: brightness of the near and far boot in frames 0 and 2 as % of frames 1 and 3
+(approved Tan Mac: near 102-109, far 65-96), and how many px the face moves sideways (approved Tan Mac: 6-7).
 Writes <code>.png (all frames) and thuoc.png (packed walk beside action, a line every 5 px above the feet)."""
 import json
 import sys
@@ -24,6 +26,30 @@ def stride(p, q):
         moved = (np.abs(a[..., :3] - c[..., :3]).max(-1) > 50) | ((a[..., 3] > 128) != (c[..., 3] > 128))
         best = min(best, (moved & either).sum() / either.sum())
     return round(best * 100)
+
+
+def boots(im):
+    """Mean brightness of the left and right half of the lowest 26 px, without the dark outline."""
+    a = np.asarray(im).astype(float)[-26:]
+    light = a[..., :3] @ [.3, .59, .11]
+    solid = (a[..., 3] > 200) & (light > 45)
+    columns = np.nonzero(solid.any(0))[0]
+    middle = (columns[0] + columns[-1]) // 2
+    return [light[:, half][solid[:, half]].mean() for half in (slice(0, middle), slice(middle, None))]
+
+
+def face(im):
+    a = np.asarray(im).astype(int)[:90]
+    skin = (a[..., 3] > 200) & (a[..., 0] > 185) & (a[..., 1] > 115) & (a[..., 0] - a[..., 2] > 35)
+    return np.median(np.nonzero(skin)[1])
+
+
+def side(frames):
+    normal = np.mean([boots(frames[i]) for i in (1, 3)])
+    pairs = [sorted(boots(frames[i])) for i in (0, 2)]
+    percent = ' '.join(f'{near / normal:.0%}/{far / normal:.0%}' for far, near in pairs)
+    faces = [face(im) for im in frames]
+    return f'boots {percent}, face moves {max(faces) - min(faces):.0f} px'
 
 
 assert stride(*[Image.new('RGBA', (60, 90), (9, 9, 9, 255))] * 2) == 0
@@ -54,6 +80,8 @@ for code, who in roster.items():
     rows = [[load(f'{walk}-{d}-{i}') for i in range(4)] for d in DIRS]
     print(f"{code:10}{who['name']:20}", ' '.join(f'{d} {stride(r[0], r[2])}' for d, r in zip(DIRS, rows)))
     if not who.get('player'):
+        if code != 'donthien':  # the white mask has no skin to measure
+            print(' ' * 10, '; '.join(f'{d}: ' + side([packed(code, f'{walk}-{d}-{i}') for i in range(4)]) for d in ('left', 'right')))
         for row, pose in zip(rows, POSES):
             row += [load(f'cast-{code}-{pose}-{i}') for i in range(4)]
         pairs.append((code, packed(code, f'{walk}-down-1'), packed(code, f'cast-{code}-cast-3')))

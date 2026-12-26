@@ -38,9 +38,23 @@ Không cần bàn giao khi chỉ trả lời câu hỏi, hoặc agent đang làm
 2. Lưu bản cũ vào `lich-su/`, viết bản mới và cập nhật liên kết theo mục "Cập nhật" của file đó.
 3. Bản mới ghi: ai nhận, việc cần làm, link issue, tiêu chí hoàn thành, đã kiểm và chưa kiểm gì, tệp nào không được ghi đè. Giao việc vẽ thì thêm ảnh mẫu, prompt và nơi lưu bản thử. Codex giao lại hình thì kèm prompt đã dùng.
 4. Dẫn link tới tài liệu có sẵn thay vì chép lại. Repo công khai nên không ghi token, email, tài khoản hay đường dẫn trên máy.
-5. Báo người dùng link bản bàn giao và câu cần nhắn cho agent nhận: "Đọc handoff mới nhất rồi tiếp tục." Không tự gọi agent kia, không tự commit hay push.
+5. Báo người dùng link bản bàn giao và câu cần nhắn cho agent nhận: "Đọc handoff mới nhất rồi tiếp tục." Không tự gọi agent kia, không tự commit hay push, trừ khi đang chạy trong [vòng tự động](#vòng-tự-động).
 
 Làm theo các bước này thay cho skill `handoff` cài chung trên máy: skill đó không tự kích hoạt và lưu ra ngoài repo.
+
+### Vòng tự động
+
+Hai automation của Orca, `Handoff bot: Codex` và `Handoff bot: Claude`, 5 phút hỏi `tools/handoff-bot.py` một lần. Bàn giao mới nhất gửi cho ai thì agent đó được gọi, khi không còn agent nào làm việc trong repo này. Người dùng đã cho phép vòng này tự commit, mở PR và merge bằng lệnh `ship`. Lượt chạy tự động ghi rõ "Vòng tự động" trong lời nhắc và theo thêm các luật sau:
+
+- Bản bàn giao phải có dòng `**Người nhận: Codex.**`, `**Người nhận: Claude.**`, `**Người nhận: Chủ dự án.**` hoặc `**Người nhận: Không ai.**`. Sửa `handoff/README.md` sau cùng, khi mọi tệp khác đã xong.
+- Không hỏi người dùng giữa lượt. Việc cần họ quyết thì gom vào một bản giao Chủ dự án, viết để họ trả lời được bằng một câu.
+- Claude kiểm chưa đạt thì giao lại Codex. Cùng một lỗi sửa ba lần chưa được thì giao Chủ dự án.
+- Khi không còn gì để vẽ hoặc sửa, Claude giao Chủ dự án duyệt hình một lần, kèm link ảnh so sánh. Không agent nào được tự duyệt.
+- Chủ dự án duyệt trong chat thì Claude ghi vào `handoff/duyet.md`: dòng `` - `đường/dẫn/` · ngày · nguyên văn câu duyệt ``. Sau đó mới giao Codex thay bộ đang dùng, và Claude thêm ngoại lệ vào `.gitignore`. Lượt tự động không được thêm dòng vào tệp này.
+- Chỉ Claude chạy `ship`, vào hai lúc: ngay sau khi viết bản giao Chủ dự án (chỉ tài liệu và script), và khi bộ đã duyệt được thay và kiểm xong (cả hình). Viết commit message tiếng Anh vào một tệp tạm rồi chạy `python3 tools/handoff-bot.py ship TỆP_MESSAGE ĐƯỜNG_DẪN...`, liệt kê đúng đường dẫn mình đã sửa. Lệnh này kéo `main`, dựng catalog, chặn hình chưa duyệt và thông tin riêng tư, rồi commit, mở PR và merge. Nó báo lỗi thì sửa nguyên nhân, không merge bằng cách khác.
+- Merge xong lần cuối thì viết bản `**Người nhận: Không ai.**` và `ship` bản đó. Vòng dừng tại đây.
+
+Bot tự dừng và đánh dấu workspace trong Orca khi một bản bàn giao được gọi 2 lần mà chưa giao tiếp, hoặc sau 24 lượt liên tiếp chưa tới Chủ dự án. Xem tình trạng bằng `python3 tools/handoff-bot.py status`. Xử lý xong nguyên nhân thì chạy `reset`.
 
 ## Quy ước Git: Commit & Branch
 

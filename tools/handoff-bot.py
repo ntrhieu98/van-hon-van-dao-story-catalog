@@ -1,0 +1,145 @@
+#!/usr/bin/env python3
+"""Keeps Claude and Codex passing the handoff without a person in between.
+
+Two Orca automations, one per agent, run "due <agent>" as their precheck: exit 0 starts that agent.
+  due claude|codex            is the newest handoff for this agent, and is nobody else working here?
+  status                      who has the handoff and how often agents were started
+  reset                       forget the start counts, after a person has looked at why the bot stopped
+  ship MESSAGE_FILE PATH...   commit the paths, open a pull request, merge it, return to main
+"""
+import hashlib, json, os, re, shutil, subprocess, sys, time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+STATE = ROOT / '.git' / 'handoff-bot.json'
+TRIES = 2    # starts for one version of a handoff: more means the agent ends without passing it on
+STARTS = 24  # starts in a row without reaching the owner
+OWNER = 'Chủ dự án'
+IMAGE = re.compile(r'\.(png|gif|webp|jpe?g|avif|psd|zip)$', re.I)
+# The brackets keep these patterns from matching this file.
+PRIVATE = re.compile(r'/User[s]/|/private/tm[p]|/home/\w|gh[pousr]_\w{20}|github_pa[t]_|sk-[\w-]{20}|-----BEGI[N]|'
+                     r'(?!noreply@)\b[\w.+-]+@[\w-]+\.[a-z]{2,}', re.I)
+
+
+def run(*command):
+    done = subprocess.run(command, cwd=ROOT, capture_output=True, text=True, timeout=300)
+    if done.returncode:
+        raise SystemExit(f"{' '.join(command[:3])} failed: {(done.stderr or done.stdout).strip()}")
+    return done.stdout
+
+
+def orca(*arguments):
+    binary = shutil.which('orca') or '/Applications/Orca.app/Contents/Resources/bin/orca'
+    return json.loads(run(binary, *arguments, '--json'))['result']
+
+
+def newest():
+    link = re.search(r'\*\*\[Mở bản mới nhất[^\]]*\]\(([^)]+)\)', (ROOT / 'handoff/README.md').read_text('utf-8'))
+    text = (ROOT / 'handoff' / link[1]).read_text('utf-8') if link else ''
+    receiver = re.search(r'Người nhận\W+(?:là\W+)?(Codex|Claude|Chủ dự án|Không ai)', text)
+    return text, receiver[1] if receiver else None
+
+
+def load():
+    return json.loads(STATE.read_text()) if STATE.exists() else {'starts': 0, 'tries': {}, 'told': None}
+
+
+def save(state):
+    STATE.write_text(json.dumps(state))
+
+
+def busy():
+    here = [a for a in orca('agent', 'list')['agents'] if a['worktreeId'].endswith(f'::{ROOT}')]
+    return [a['agent'] for a in here if a['state'] != 'done']
+
+
+def tell(state, key, message):
+    """Mark the workspace in Orca once per handoff, not on every check."""
+    if state['told'] != key:
+        orca('worktree', 'set', '--worktree', f'path:{ROOT}', '--unread', '--comment', message)
+        state['told'] = key
+        save(state)
+    return message
+
+
+def due(agent):
+    text, receiver = newest()
+    state, key = load(), hashlib.sha256(text.encode()).hexdigest()[:16]
+    if receiver == 'Không ai':
+        return tell(state, key, 'Bot bàn giao: đã xong hết')
+    if receiver == OWNER:
+        state['starts'] = 0
+        return tell(state, key, 'Bot bàn giao: chờ bạn, xem handoff mới nhất')
+    if not receiver:
+        return tell(state, key, 'Bot bàn giao dừng: handoff mới nhất không ghi người nhận')
+    if receiver.lower() != agent:
+        return f'the handoff is for {receiver}'
+    working = busy()
+    if working:
+        return f"{', '.join(working)} still open or working here"
+    tries = state['tries'].get(key, 0)
+    if tries >= TRIES:
+        return tell(state, key, f'Bot bàn giao dừng: {receiver} chạy {tries} lần mà chưa giao tiếp')
+    if state['starts'] >= STARTS:
+        return tell(state, key, f'Bot bàn giao dừng: đã chạy {STARTS} lượt liên tiếp')
+    state['tries'] = {key: tries + 1}
+    state['starts'] += 1
+    save(state)
+
+
+def problems(staged):
+    """This repo is public and its history is permanent, so look before anything leaves the computer."""
+    approved = ROOT / 'handoff/duyet.md'
+    prefixes = re.findall(r'^- `([^`]+)`', approved.read_text('utf-8'), re.M) if approved.exists() else []
+    found = [f'{p}: picture not listed in handoff/duyet.md' for p in staged
+             if IMAGE.search(p) and not any(p == x or p.startswith(x.rstrip('/') + '/') for x in prefixes)]
+    added = [l for l in run('git', 'diff', '--cached', '-U0').splitlines() if l.startswith('+') and not l.startswith('+++')]
+    return found + [f'private data: {l[:120]}' for l in added if PRIVATE.search(l)]
+
+
+def ship(message_file, *paths):
+    message = Path(message_file).read_text('utf-8').strip()
+    title, _, body = message.partition('\n')
+    if PRIVATE.search(message):
+        raise SystemExit('the message holds private data')
+    if run('git', 'branch', '--show-current').strip() != 'main' or run('git', 'diff', '--cached', '--name-only'):
+        raise SystemExit('ship starts from main with nothing staged')
+    run('git', 'pull', '--ff-only')
+    run('node', 'tools/build-catalog.mjs')
+    try:
+        run('git', 'add', '--', *paths)
+    except SystemExit:  # a path that .gitignore blocks: git has staged the others already
+        run('git', 'reset', '--quiet')
+        raise
+    staged = run('git', '-c', 'core.quotePath=false', 'diff', '--cached', '--name-only', '--diff-filter=d').splitlines()
+    wrong = problems(staged)
+    if wrong or not run('git', 'diff', '--cached', '--name-only'):
+        run('git', 'reset', '--quiet')
+        raise SystemExit('nothing sent:\n' + '\n'.join(wrong or ['no change in these paths']))
+    branch = time.strftime('claude/handoff-%Y%m%d-%H%M%S')
+    run('git', 'switch', '--quiet', '-c', branch)
+    run('git', 'commit', '--quiet', '-m', message)
+    run('git', 'push', '--quiet', '-u', 'origin', branch)
+    body = re.sub(r'^Co-Authored-By:.*$', '', body, flags=re.M).strip()
+    link = run('gh', 'pr', 'create', '--base', 'main', '--head', branch, '--title', title, '--body',
+               f'{body}\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)'.strip()).strip()
+    run('gh', 'pr', 'merge', link, '--merge')
+    run('git', 'switch', '--quiet', 'main')
+    run('git', 'pull', '--ff-only')
+    return link
+
+
+if __name__ == '__main__':
+    command, *rest = sys.argv[1:] or ['help']
+    if command == 'due' and rest in (['claude'], ['codex']):
+        reason = due(rest[0])
+        print(reason or f'start {rest[0]}')
+        sys.exit(1 if reason else 0)
+    elif command == 'status':
+        print('receiver:', newest()[1], '| working here:', busy() or 'nobody', '|', load())
+    elif command == 'reset':
+        STATE.unlink(missing_ok=True)
+    elif command == 'ship' and len(rest) > 1:
+        print(ship(*rest))
+    else:
+        sys.exit(__doc__)

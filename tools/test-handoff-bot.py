@@ -1,0 +1,66 @@
+#!/usr/bin/env python3
+"""python3 tools/test-handoff-bot.py: runs the bot in a throwaway repo with stand-ins for orca, gh and node."""
+import json, os, shutil, subprocess, tempfile
+from pathlib import Path
+
+box = Path(tempfile.mkdtemp()).resolve()
+repo, bin_ = box / 'repo', box / 'bin'
+git = lambda *a: subprocess.run(['git', '-C', str(repo), *a], check=True, capture_output=True, text=True).stdout
+agents = lambda state: (box / 'agents.json').write_text(json.dumps(
+    {'result': {'agents': [{'agent': 'claude', 'state': state, 'worktreeId': f'id::{repo}'},
+                           {'agent': 'codex', 'state': 'working', 'worktreeId': 'id::/elsewhere'}]}}))
+
+
+def bot(*a):
+    env = {**os.environ, 'PATH': f"{bin_}:{os.environ['PATH']}"}
+    done = subprocess.run(['python3', str(repo / 'tools/handoff-bot.py'), *a], capture_output=True, text=True, env=env)
+    return done.returncode, done.stdout + done.stderr
+
+
+def handoff(line):
+    (repo / 'handoff/now.md').write_text(f'# Title\n\n{line}\n', 'utf-8')
+
+
+try:
+    (repo / 'tools').mkdir(parents=True); (repo / 'handoff').mkdir(); bin_.mkdir()
+    shutil.copy(Path(__file__).with_name('handoff-bot.py'), repo / 'tools')
+    (bin_ / 'orca').write_text(f'#!/bin/sh\necho "$@" >> {box}/orca.log\ncat {box}/agents.json\n')
+    # The stand-in for "gh pr merge" merges the pushed branch into main on the remote.
+    (bin_ / 'gh').write_text(f'#!/bin/sh\n[ "$2" = create ] && echo https://example.test/pull/1 && exit\n'
+                             f'cd {repo} && git push -q origin HEAD:main\n')
+    (bin_ / 'node').write_text('#!/bin/sh\n')
+    for f in bin_.iterdir(): f.chmod(0o755)
+    (repo / 'handoff/README.md').write_text('**[Mở bản mới nhất · x](now.md)**\n', 'utf-8')
+    (repo / '.gitignore').write_text('trial/\n')
+    subprocess.run(['git', 'init', '-q', '--bare', '-b', 'main', str(box / 'remote')], check=True)
+    git('init', '-q', '-b', 'main'); git('config', 'user.name', 't'); git('config', 'user.email', 't')
+    git('config', 'commit.gpgsign', 'false')
+    git('remote', 'add', 'origin', str(box / 'remote'))
+    handoff('**Người nhận: Codex.**'); git('add', '.'); git('commit', '-qm', 'x'); git('push', '-qu', 'origin', 'main')
+
+    agents('working'); assert bot('due', 'codex')[0] == 1, 'waits for the agent that is still working'
+    agents('done')
+    assert bot('due', 'claude')[0] == 1, 'not for Claude'
+    assert [bot('due', 'codex')[0] for _ in range(4)] == [0, 0, 1, 1], 'two tries, then stop'
+    assert (box / 'orca.log').read_text().count('--unread') == 1, 'the owner is told once'
+    handoff('**Người nhận là Claude.** Check.'); assert bot('due', 'claude')[0] == 0, 'a new handoff starts again'
+    handoff('**Người nhận: Chủ dự án.**'); assert bot('due', 'claude')[0] == bot('due', 'codex')[0] == 1, 'the owner decides'
+    assert json.loads((repo / '.git/handoff-bot.json').read_text())['starts'] == 0
+    handoff('Nothing here'); assert bot('due', 'codex')[0] == 1, 'no receiver, no start'
+    for n in range(24): handoff(f'**Người nhận: Codex.** {n}'); assert bot('due', 'codex')[0] == 0
+    handoff('**Người nhận: Codex.** last'); assert bot('due', 'codex')[0] == 1, 'the limit of starts in a row'
+
+    message = box / 'message'; message.write_text('docs(handoff): x\n\nBody.')
+    ship = lambda *p: bot('ship', str(message), *p)
+    (repo / 'art').mkdir(); (repo / 'art/a.png').write_bytes(b'x'); (repo / 'trial').mkdir(); (repo / 'trial/b.md').write_text('x')
+    for path, why in (('art', 'not listed'), ('trial', 'ignored')):
+        code, out = ship('handoff', path); assert code == 1 and why in out, out
+        assert not git('diff', '--cached', '--name-only') and git('branch', '--show-current') == 'main\n'
+    handoff('see /User' + 's/someone/x'); code, out = ship('handoff'); assert code == 1 and 'private data' in out, out
+    handoff('fine'); (repo / 'handoff/duyet.md').write_text('- `art/` yes\n'); (repo / 'other.txt').write_text('mine')
+    code, out = ship('handoff', 'art'); assert code == 0 and 'pull/1' in out, out
+    assert git('branch', '--show-current') == 'main\n' and git('status', '--short') == '?? other.txt\n'
+    assert 'art/a.png' in git('ls-tree', '-r', '--name-only', 'origin/main')
+    print('OK')
+finally:
+    shutil.rmtree(box)

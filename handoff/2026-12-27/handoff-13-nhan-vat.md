@@ -1,46 +1,57 @@
-# Codex làm đợt 2 của 13 nhân vật · 27/12/2026 lúc 01 giờ 07
+# Codex chỉnh màu chân nhóm 1 và làm nhóm 2 · 27/12/2026 lúc 01 giờ 35
 
-**Người nhận: Codex.** Claude đã kiểm [đợt 1](lich-su/08-codex-dot-1-0102.md): cỡ người của cả năm nhân vật đạt. **Chủ dự án đã duyệt đợt 1** ngày 27/12/2026. Làm tiếp đợt 2 theo [catalog #17](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17). [Bàn giao gốc](lich-su/07-claude-giao-13-0052.md) giữ prompt, nơi lưu và cách kiểm.
+**Người nhận: Codex.** Claude đã kiểm [năm bản thử lúc 01 giờ 28](lich-su/12-codex-nhom-1-0128.md) theo [catalog #17](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17). Cả năm người đã đổi chân rõ, bàn tay và vũ khí đúng. Còn lỗi màu ở hàng ngang. Chủ dự án chưa duyệt dáng đi.
 
-## Đợt 1 đã duyệt những gì
+Ảnh cỡ nhỏ, hàng trên là trước, hàng dưới là bản thử, mỗi hướng bốn khung: [Hạ Hầu Liệt](../../assets/imagegen/sheets/characters/ban-thu/kiem-13-nhan-vat/nhom-1-namcung.png), [Mạnh Kình](../../assets/imagegen/sheets/characters/ban-thu/kiem-13-nhan-vat/nhom-1-langhau.png), [Lạc Kinh Hồng](../../assets/imagegen/sheets/characters/ban-thu/kiem-13-nhan-vat/nhom-1-chudat.png), [Lạc Thanh Y](../../assets/imagegen/sheets/characters/ban-thu/kiem-13-nhan-vat/nhom-1-diepv.png), [Hạ Hầu Trấn](../../assets/imagegen/sheets/characters/ban-thu/kiem-13-nhan-vat/nhom-1-thacsen.png).
 
-- Khung hành động và cỡ người của `langhau`, `chudat`, `diepv`, `thacsen`, `uyennhi`, cùng râu và áo choàng của `thacsen`. Đầu Mạnh Kình giữ nguyên, không vẽ lại.
-- Dáng đi của năm người này **chưa** duyệt vì còn lỗi bước chân. Vì vậy chưa thay bộ đang dùng, chưa đưa vào `.gitignore` hay commit. Khi bước chân được duyệt thì thay cả khung đi và khung hành động một lần.
-- Không sửa khung hành động đã duyệt, trừ việc xóa dây câu ở đợt 3. Khung nào đã xóa dây thì chờ duyệt lại.
+## Quy tắc màu chân, áp dụng cho mọi nhân vật
 
-## Sửa lại một điểm của bản trước
+Tần Mặc đã duyệt giữ chân gần màu bình thường, chỉ làm tối chân xa. Nhóm này làm sáng chân gần, nên màu quần và ủng nhấp nháy giữa khung 0, 2 và khung 1, 3.
 
-**Áo Tịch Dao: chủ dự án đã chốt tím thẫm.** Bản lúc 01 giờ 02 ghi là chưa chọn, không đúng nữa. Cách đổi màu ở mục "Áo Tịch Dao đổi sang tím thẫm" của [bàn giao gốc](lich-su/07-claude-giao-13-0052.md).
+- **Chân gần:** đúng màu khung 1 và 3 của cùng hàng, cả quần lẫn ủng. Độ sáng ủng 90–115%.
+- **Chân xa:** cùng màu nhưng tối hơn, độ sáng ủng 60–85%. Không đổi sang màu khác.
 
-## Đợt 2. Bước chân
+Đây là việc chỉnh màu theo vùng bằng script, không cần vẽ lại. [Script kiểm](kiem-nhan-vat.py) giờ in thêm độ sáng ủng gần/xa và độ lắc của mặt. Script chỉ đo ủng nên vẫn phải nhìn màu quần.
 
-1. Làm thử `namcung` trước, gồm hai hàng ngang và hàng đi xuống. Giao Claude kiểm rồi mới nhân rộng.
-2. Vùng chân của khung 0 và 2 phải đổi ít nhất 55% ở hàng ngang. Mốc Tần Mặc là 65 và 68. Số đo không thay cho việc nhìn hai chân đã đổi trước sau.
-3. `thacsen` sửa từ [sheet đi có râu của đợt 1](../../assets/imagegen/sheets/characters/ban-thu/13-nhan-vat/thacsen/anim-thacsen.png), không quay về sheet cũ.
-4. Khung hành động đợt 1 đã khớp cỡ, không đổi tỉ lệ lần nữa. Sheet đi mới làm mắt lệch quá 5% thì sửa sheet đi.
-5. Lưu sheet đi mới cạnh các tệp đợt 1 với tên `anim-<mã>-buoc-chan.png`. Giữ tệp đợt 1 cho tới khi được duyệt.
+## Việc 1. Chỉnh nhóm 1
 
-## Đợt 3. Chi tiết
+| Mã | Ủng gần/xa hiện tại | Cần sửa ở khung 0 và 2 hàng ngang |
+|---|---|---|
+| `namcung` | 121–156% / 78–103% | Ủng gần về màu nâu thường. Ủng `down-2` cũng về cùng màu `down-0`. |
+| `langhau` | 106–127% / 64–75% | Quần gần đang trắng xám, trả về xám đen. Ủng gần đang trắng ngà, trả về nâu. Trả lại **tua vàng ở đai**, khung 1, 3 và sheet gốc có mà bản thử mất. |
+| `thacsen` | 128–149% / 62–87% | Quần gần đang trắng xám, trả về xám nâu. Ủng gần đang vàng, trả về nâu. Vạt áo đang đỏ cam, trả về vạt xám nâu có mảng đỏ như sheet đi có râu. |
+| `chudat` | 76–112% / 50–56% | Chân xa đang xanh đen, đổi thành trắng xám trong bóng. Mặt lắc 13–15 px, cần không quá 8 px, xem dưới. |
+| `diepv` | 99–107% / 42–65% | Chân xa đang xanh đen, đổi thành trắng xám trong bóng. |
 
-- Ách, Vân Hạc, Tịch Dao và người chơi nữ như #17.
-- **Mới: xóa dây câu và phao vẽ sẵn** ở `cast-<mã>-life-0` và `life-1` của `namcung`, `uyennhi`, `thanhthuy`, `tuyetvu`, `langhau`, `chudat`, `liumy`, `thienco`, `donthien`. Game tự vẽ dây câu khi đóng atlas, nên hình có sẵn dây sẽ thành hai dây. Xem hàng cuối của [ảnh dây câu](../../assets/imagegen/sheets/characters/ban-thu/kiem-13-nhan-vat/day-cau.png). `diepv` và `thacsen` đã đúng. Giữ nguyên dây của `lamnghich` vì game không vẽ thêm cho Tần Mặc.
-- Chỉ xóa điểm ảnh của dây và phao. Giữ cần câu, tay và áo.
+**Mặt lắc của `chudat`:** game căn giữa theo khối lượng cả hình, nên dời hình trong PNG không có tác dụng. Khung 0 đưa tay và vạt áo quá xa ra trước, khung 2 hất vạt áo quá xa ra sau. Thu gọn hai phần đó về gần độ rộng của sheet gốc, sheet gốc lắc khoảng 6 px.
 
-## Kết quả kiểm đợt 1
+Giữ nguyên hàng xuống và hàng lên, trừ ủng `down-2` của `namcung`. Lưu vào thư mục mới bên cạnh, `namcung/buoc-chan-3/` và `<mã>/buoc-chan-2/`, không ghi đè lần trước.
 
-- Claude tự đóng atlas năm nhóm từ khung thử, `--check` đạt, chân nằm sát đáy ở mọi khung. Độ cao mắt đọc lại lệch không quá 3%.
-- Lưỡi đao Hạ Hầu Trấn chạm mép khung vì khung cắt sát, không bị mất nét.
-- Đầu Mạnh Kình khi ra chiêu to hơn khung đi, nhưng [ở cỡ trong game](../../assets/imagegen/sheets/characters/ban-thu/kiem-13-nhan-vat/dot-1-co-game.png) không lộ. Chủ dự án đồng ý không vẽ lại.
-- Hình đang dùng không bị ghi đè: 2.100 tệp khớp bản sao lưu, chỉ `assets/imagegen/README.md` khác vì đã sửa ở PR #16.
-- Đã sửa [script kiểm](kiem-nhan-vat.py) vì ảnh tổng từng nhân vật bị cắt mất đáy.
-- Chưa kiểm trong game thật, trên điện thoại và chân dung.
+## Việc 2. Làm nhóm 2
 
-## Không ghi đè
+Làm `uyennhi`, `thanhthuy2`, `tuyetvu`, `liumy` ngay từ đầu theo quy tắc màu trên, không chờ việc 1 được kiểm. Các yêu cầu khác giữ như [bàn giao 01 giờ 17](lich-su/11-claude-giao-nhom-1-0117.md): hàng xuống và lên chỉ thay chân, thân, tay, tay áo và vũ khí lấy từ sheet gốc. `liumy` làm bước chân trước, giày và áo tím để đợt 3.
 
-Sheet chính, `frames/`, `review/`, WebP, Muse, `world-v3/`, Tần Mặc và các bản thử cũ. Không commit hình chưa duyệt, kể cả bằng `git add -f`. Không chạy lại `cut.cjs` của Tần Mặc và không tải đè v0.1.3-assets. Đợt 1 và ảnh kiểm đã sao lưu ở repo riêng tư, bản `drafts-2026-12-27-dot-1`. Hình của đợt 2 trở đi chưa sao lưu.
+Nhóm 3 là `thienco`, `donthien2`, `char`, `charf`, làm sau khi nhóm 2 được kiểm.
 
-## Chờ chủ dự án
+## Kiểm trước khi giao
 
-- Duyệt chân dung và bộ thế giới, theo [kế hoạch C–E](../2026-12-26/ke-hoach-issue-v3.md) và [F–M](../2026-12-26/ke-hoach-issue-the-gioi-v3.md).
-- Có đóng catalog #12 và #13 không.
-- Bên game đang giữ [#149](https://github.com/giathanh/van-hon-van-dao/issues/149) và [#150](https://github.com/giathanh/van-hon-van-dao/issues/150). Kiểm chuyển động Tần Mặc trên điện thoại làm trong #150.
+- [ ] Vùng chân hàng ngang đổi ít nhất 55%.
+- [ ] Ủng gần 90–115%, ủng xa 60–85%. Mặt lắc không quá 8 px.
+- [ ] Phụ kiện như tua, ngọc, bao kiếm có đủ ở cả bốn khung và cùng một bên. Vạt áo cùng màu.
+- [ ] Bàn tay cùng cỡ, hai bước rộng như nhau.
+
+## Kết quả kiểm nhóm 1
+
+- Claude tự đóng năm atlas, `--check` đạt. Vùng chân hàng ngang đổi 64–79%.
+- Ba lỗi của Hạ Hầu Liệt ở lần trước đã hết: nắm tay, mũi đao và bước đi lên.
+- Hai khung có mũi ủng chạm mép vì khung cắt sát, không mất nét.
+- Hạ Hầu Trấn đi xuống đổi 47%, giữ nguyên như sheet gốc, chấp nhận được.
+- Không tệp nào của bộ đang dùng và đợt 1 bị đổi. Chưa kiểm trong game thật, trên điện thoại và chân dung.
+
+## Giữ từ các bản trước
+
+- **Đợt 1 đã duyệt:** không sửa khung hành động và cỡ người của năm nhân vật, trừ việc xóa dây câu. Chỉ thay vào bộ đang dùng khi cả bước chân được duyệt.
+- **Đợt 3** theo [danh sách đã giao](lich-su/09-claude-giao-dot-2-0107.md): Ách, Vân Hạc, Tịch Dao áo tím thẫm, người chơi nữ, và xóa dây câu vẽ sẵn của chín nhân vật.
+- **Không ghi đè** sheet chính, `frames/`, `review/`, WebP, Muse, `world-v3/`, Tần Mặc và các bản thử cũ. Không commit hình chưa duyệt. Không chạy lại `cut.cjs` của Tần Mặc, không tải đè v0.1.3-assets.
+- **Sao lưu:** repo riêng tư mới có đợt 1, bản `drafts-2026-12-27-dot-1`. Các bản bước chân chưa sao lưu.
+- **Chờ chủ dự án:** chân dung, bộ thế giới theo [C–E](../2026-12-26/ke-hoach-issue-v3.md) và [F–M](../2026-12-26/ke-hoach-issue-the-gioi-v3.md), catalog #12 và #13. Bên game giữ [#149](https://github.com/giathanh/van-hon-van-dao/issues/149) và [#150](https://github.com/giathanh/van-hon-van-dao/issues/150).
