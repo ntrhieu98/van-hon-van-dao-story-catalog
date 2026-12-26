@@ -1,6 +1,6 @@
 # Vạn Hồn Vấn Đạo — repo cốt truyện và catalog
 
-Repo này giữ cốt truyện (`docs/story/`) và catalog hình để xem và duyệt. Game chạy ở repo [van-hon-ky](https://github.com/giathanh/van-hon-ky).
+Repo này giữ cốt truyện (`docs/story/`) và catalog hình để xem và duyệt. Game chạy ở repo [van-hon-van-dao](https://github.com/giathanh/van-hon-van-dao).
 
 > Repo và hình đang công khai để thử nghiệm. Nguồn gốc các sprite cũ (`assets/muse/reference/`) chưa được xác minh. Xem [Bản quyền hình](catalog/PROMPT-VA-CONG-NGHE-HINH-CATALOG.md#bản-quyền-hình).
 

@@ -2,7 +2,7 @@
 
 ### Issue tracker
 
-Issues about story and catalog live in GitHub Issues of `ntrhieu98/van-hon-van-dao-story-catalog`; issues about game code go to `giathanh/van-hon-ky`, see "Phạm vi repo và issue cho source game" below. Both use the `gh` CLI. See `docs/agents/issue-tracker.md`.
+Issues about story and catalog live in GitHub Issues of `ntrhieu98/van-hon-van-dao-story-catalog`; issues about game code go to `giathanh/van-hon-van-dao`, see "Phạm vi repo và issue cho source game" below. Both use the `gh` CLI. See `docs/agents/issue-tracker.md`.
 
 ### Domain docs
 
@@ -67,13 +67,13 @@ Bot tự dừng và đánh dấu workspace trong Orca khi một bản bàn giao 
 
 ## Phạm vi repo và issue cho source game
 
-Repo này chỉ chứa **cốt truyện và catalog** (gồm hình, prompt vẽ và công cụ dựng catalog). Source game nằm ở [giathanh/van-hon-ky](https://github.com/giathanh/van-hon-ky): từ repo này chỉ đọc source để tra cứu, còn mọi thay đổi code game đều giao qua issue ở repo đó.
+Repo này chỉ chứa **cốt truyện và catalog** (gồm hình, prompt vẽ và công cụ dựng catalog). Source game nằm ở [giathanh/van-hon-van-dao](https://github.com/giathanh/van-hon-van-dao): từ repo này chỉ đọc source để tra cứu, còn mọi thay đổi code game đều giao qua issue ở repo đó.
 
 Khi bàn xong một việc cần sửa code game, liệt kê các issue dự kiến (tiêu đề, một dòng nội dung, bị chặn bởi) rồi chờ. Khi người dùng bảo "tạo issues", đó là lệnh đăng: tạo luôn các issue đã chốt, không hỏi lại. Chỉ hỏi khi còn điểm chưa chốt làm thay đổi nội dung issue.
 
-1. Đọc code liên quan trên nhánh `main` của `giathanh/van-hon-ky`, và tìm issue trùng, cả đang mở lẫn đã đóng: `gh issue list -R giathanh/van-hon-ky --state all --search "<từ khóa>"`. Đã có issue đang mở cho cùng việc thì báo người dùng thay vì tạo thêm.
+1. Đọc code liên quan trên nhánh `main` của `giathanh/van-hon-van-dao`, và tìm issue trùng, cả đang mở lẫn đã đóng: `gh issue list -R giathanh/van-hon-van-dao --state all --search "<từ khóa>"`. Đã có issue đang mở cho cùng việc thì báo người dùng thay vì tạo thêm.
 2. Mỗi issue là một thay đổi làm và kiểm được độc lập. Tạo issue chặn trước để có số điền vào issue bị chặn.
-3. Tạo bằng `gh issue create -R giathanh/van-hon-ky --title "..." --body-file <file>`, theo mẫu dưới. Nhãn: `bug` cho lỗi, `enhancement` cho tính năng hoặc cải tiến. Nhãn `agent-approved` để chủ repo tự gắn, vì nó khởi động agent viết code.
+3. Tạo bằng `gh issue create -R giathanh/van-hon-van-dao --title "..." --body-file <file>`, theo mẫu dưới. Nhãn: `bug` cho lỗi, `enhancement` cho tính năng hoặc cải tiến. Nhãn `agent-approved` để chủ repo tự gắn, vì nó khởi động agent viết code.
 4. Xong khi mọi issue đã chốt đều có link; gửi người dùng danh sách link, kèm ảnh nào họ cần tự kéo vào issue.
 
 Tiêu đề: `type(scope): <kết quả mong muốn>`, `type` theo mục Quy ước Git. Nội dung:
