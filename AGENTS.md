@@ -71,6 +71,8 @@ Repo này chỉ chứa **cốt truyện và catalog** (gồm hình, prompt vẽ 
 
 Khi bàn xong một việc cần sửa code game, liệt kê các issue dự kiến (tiêu đề, một dòng nội dung, bị chặn bởi) rồi chờ. Khi người dùng bảo "tạo issues", đó là lệnh đăng: tạo luôn các issue đã chốt, không hỏi lại. Chỉ hỏi khi còn điểm chưa chốt làm thay đổi nội dung issue.
 
+Issue đăng xong sẽ được automation `Issue bot: game` của Orca nhận từng cái một: hợp lý thì sửa và mở PR, lệch nhiều thì bình luận lại. Bot chỉ đọc issue và bình luận của người có quyền ghi, và không tự merge. Luật ở `docs/agents/issue-bot.md`, tình trạng xem bằng `python3 tools/issue-bot.py status`.
+
 1. Đọc code liên quan trên nhánh `main` của `giathanh/van-hon-van-dao`, và tìm issue trùng, cả đang mở lẫn đã đóng: `gh issue list -R giathanh/van-hon-van-dao --state all --search "<từ khóa>"`. Đã có issue đang mở cho cùng việc thì báo người dùng thay vì tạo thêm.
 2. Mỗi issue là một thay đổi làm và kiểm được độc lập. Tạo issue chặn trước để có số điền vào issue bị chặn.
 3. Tạo bằng `gh issue create -R giathanh/van-hon-van-dao --title "..." --body-file <file>`, theo mẫu dưới. Nhãn: `bug` cho lỗi, `enhancement` cho tính năng hoặc cải tiến. Nhãn `agent-approved` để chủ repo tự gắn, vì nó khởi động agent viết code.
