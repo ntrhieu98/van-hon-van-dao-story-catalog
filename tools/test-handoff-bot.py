@@ -17,6 +17,12 @@ def bot(*a):
     return done.returncode, done.stdout + done.stderr
 
 
+def later():
+    file = repo / '.git/handoff-bot.json'
+    file.write_text(json.dumps({**json.loads(file.read_text()), 'last': 0}))
+    return True
+
+
 def handoff(line):
     (repo / 'handoff/now.md').write_text(f'# Title\n\n{line}\n', 'utf-8')
 
@@ -41,7 +47,8 @@ try:
     agents('working'); assert bot('due', 'codex')[0] == 1, 'waits for the agent that is still working'
     agents('done')
     assert bot('due', 'claude')[0] == 1, 'not for Claude'
-    assert [bot('due', 'codex')[0] for _ in range(4)] == [0, 0, 1, 1], 'two tries, then stop'
+    assert [bot('due', 'codex')[0] for _ in range(2)] == [0, 1], 'no second start right after the first'
+    assert [later() and bot('due', 'codex')[0] for _ in range(3)] == [0, 1, 1], 'two tries, then stop'
     assert (box / 'orca.log').read_text().count('--unread') == 1, 'the owner is told once'
     handoff('**Người nhận là Claude.** Check.'); assert bot('due', 'claude')[0] == 0, 'a new handoff starts again'
     handoff('**Người nhận: Chủ dự án.**'); assert bot('due', 'claude')[0] == bot('due', 'codex')[0] == 1, 'the owner decides'
