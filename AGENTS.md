@@ -44,7 +44,7 @@ Làm theo các bước này thay cho skill `handoff` cài chung trên máy: skil
 
 ### Vòng tự động
 
-Hai automation của Orca, `Handoff bot: Codex` và `Handoff bot: Claude`, 5 phút hỏi `tools/handoff-bot.py` một lần. Bàn giao mới nhất gửi cho ai thì agent đó được gọi, khi không còn agent nào làm việc trong repo này. Người dùng đã cho phép vòng này tự commit, mở PR và merge bằng lệnh `ship`. Lượt chạy tự động ghi rõ "Vòng tự động" trong lời nhắc và theo thêm các luật sau:
+Hai automation của Orca, `Handoff bot: Codex` và `Handoff bot: Claude`, mỗi phút hỏi `tools/handoff-bot.py` một lần. Bàn giao mới nhất gửi cho ai thì agent đó được gọi, khi không còn agent nào làm việc trong repo này. Người dùng đã cho phép vòng này tự commit, mở PR và merge bằng lệnh `ship`. Lượt chạy tự động ghi rõ "Vòng tự động" trong lời nhắc và theo thêm các luật sau:
 
 - Bản bàn giao phải có dòng `**Người nhận: Codex.**`, `**Người nhận: Claude.**`, `**Người nhận: Chủ dự án.**` hoặc `**Người nhận: Không ai.**`. Sửa `handoff/README.md` sau cùng, khi mọi tệp khác đã xong.
 - Không hỏi người dùng giữa lượt. Việc cần họ quyết thì gom vào một bản giao Chủ dự án, viết để họ trả lời được bằng một câu.

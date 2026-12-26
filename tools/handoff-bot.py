@@ -13,6 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / '.git' / 'handoff-bot.json'
 TRIES = 2    # starts for one version of a handoff: more means the agent ends without passing it on
+PAUSE = 600  # seconds before a second try: a new agent takes a while to show up as working
 STARTS = 24  # starts in a row without reaching the owner
 OWNER = 'Chủ dự án'
 IMAGE = re.compile(r'\.(png|gif|webp|jpe?g|avif|psd|zip)$', re.I)
@@ -78,12 +79,15 @@ def due(agent):
     if working:
         return f"{', '.join(working)} still open or working here"
     tries = state['tries'].get(key, 0)
+    if tries and time.time() - state.get('last', 0) < PAUSE:
+        return f'{receiver} was started for this handoff moments ago'
     if tries >= TRIES:
         return tell(state, key, f'Bot bàn giao dừng: {receiver} chạy {tries} lần mà chưa giao tiếp')
     if state['starts'] >= STARTS:
         return tell(state, key, f'Bot bàn giao dừng: đã chạy {STARTS} lượt liên tiếp')
     state['tries'] = {key: tries + 1}
     state['starts'] += 1
+    state['last'] = time.time()
     save(state)
 
 
