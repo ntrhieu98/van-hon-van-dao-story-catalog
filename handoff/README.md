@@ -2,11 +2,22 @@
 
 **[Mở bản mới nhất · 27/12/2026 · Codex vẽ lại khung bước nhóm 1 và nhóm 2 · 02 giờ 06](2026-12-27/handoff-13-nhan-vat.md)**
 
-## Việc xếp hàng
+## Việc và trạng thái
 
-Claude đưa các việc này vào bản giao Codex kế tiếp, cùng việc đang làm, rồi xóa dòng khi đã giao.
+Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **Sẵn sàng** (chưa ai nhận, làm được ngay) · **Bị chặn** · **Chờ duyệt** (chờ chủ dự án) · **Xong**. Lọc bằng `python3 tools/handoff-bot.py status "Chờ duyệt"`.
 
-- [Ba mẫu hiệu ứng chiêu](2026-12-27/hieu-ung-chieu.md#lượt-đầu-chỉ-ba-mẫu), [catalog #25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25). Làm được ngay, không cần chờ dáng đi đạt. Ba mẫu đạt thì gom vào lần giao Chủ dự án duyệt phong cách.
+| Trạng thái | Việc | Người nhận | Đang chờ |
+|---|---|---|---|
+| Đang làm | [Bước chân nhóm 1 và nhóm 2](2026-12-27/handoff-13-nhan-vat.md), [#17](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17) | Codex | |
+| Sẵn sàng | [Ba mẫu hiệu ứng chiêu](2026-12-27/hieu-ung-chieu.md#lượt-đầu-chỉ-ba-mẫu), [#25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) | Codex | Đưa vào bản giao Codex kế tiếp, không cần đợi dáng đi đạt |
+| Bị chặn | 37 hiệu ứng chiêu còn lại, [#25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) | Codex | Chủ dự án duyệt ba mẫu |
+| Bị chặn | Bước chân nhóm 3, [#17](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17) | Codex | Nhóm 1 và nhóm 2 đạt |
+| Bị chặn | Đợt 3: Ách, Vân Hạc, Tịch Dao, người chơi nữ, dây câu, [#17](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17) | Codex | Bước chân cả ba nhóm đạt |
+| Bị chặn | Thay hình đợt 1 đã duyệt vào bộ đang dùng | Codex | Chủ dự án duyệt bước chân |
+| Bị chặn | Bốn việc vẽ [#8](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/8), [#9](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/9), [#10](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/10), [#11](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/11) | Claude | Chủ dự án duyệt bộ thế giới, rồi xem việc nào còn thiếu |
+| Chờ duyệt | Chân dung nhân vật V3 | Chủ dự án | |
+| Chờ duyệt | [Bộ thế giới V3](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | Chủ dự án | |
+| Chờ duyệt | Đóng hay giữ [#12](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/12) và [#13](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/13) | Chủ dự án | |
 
 | Ngày | Bàn giao | Kế hoạch issue | Kiểm tra |
 |---|---|---|---|

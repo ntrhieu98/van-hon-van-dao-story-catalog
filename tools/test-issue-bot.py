@@ -10,7 +10,7 @@ box = tempfile.TemporaryDirectory(); bot.STATE = Path(box.name) / 'state.json'
 
 iso = lambda ago: time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime(time.time() - ago))
 assert abs(bot.stamp(iso(0)) - time.time()) < 2, 'GitHub times are UTC'
-issue = lambda n, who='COLLABORATOR', labels=(), blocked=0, talk=0: {'number': n, 'title': 't', 'author_association': who, 'comments': talk,
+issue = lambda n, who='COLLABORATOR', labels=(), blocked=0, talk=0: {'number': n, 'title': 't', 'body': None, 'author_association': who, 'comments': talk,
     'labels': [{'name': l} for l in labels], 'issue_dependencies_summary': {'blocked_by': blocked}}
 say = lambda body, ago, who='COLLABORATOR': {'body': body, 'created_at': iso(ago), 'author_association': who, 'user': {'login': 'x'}}
 pull = lambda n, state, branch, links=(), ago=50: {'number': n, 'state': state, 'headRefName': branch, 'closedAt': iso(ago),
@@ -30,6 +30,12 @@ assert no(issue(5), pulls=turned) and no(issue(5), [say('try again', 10)], turne
 assert no(issue(5), state={**empty, 'skip': {'5': time.time()}}) and not no(issue(5), state={**empty, 'skip': {'5': 1}})
 tired = {**empty, 'tries': {'5': [2, time.time() - 50]}}
 assert no(issue(5), state=tired) and no(issue(5), [say('new hint', 10)], state=tired) is None
+
+waits = lambda text, state: (setattr(bot, 'gh', lambda *a: seen.append(a[1]) or {'state': state}), no({**issue(5), 'body': text}))[1]
+seen = []; body = '## Cần làm gì\n\nxem #1\n\n## Bị chặn bởi\n\n- {}\n'
+assert waits(body.format('Hình ở a/b-c#25.'), 'open') == 'blocked by a/b-c#25' and seen == ['repos/a/b-c/issues/25']
+assert waits(body.format('#7'), 'open') == 'blocked by #7' and waits(body.format('#7'), 'closed') is None
+seen.clear(); assert waits(body.format('Không có, làm được ngay.'), 'open') is None and not seen, 'numbers elsewhere do not block'
 
 world = {'issues': [issue(5), issue(7), issue(3, labels=['bug']), issue(8, 'NONE', labels=['bug'], talk=1)], 'pulls': [], 'agents': [], 'used': 10}
 def orca(*a):

@@ -3,7 +3,7 @@
 
 Two Orca automations, one per agent, run "due <agent>" as their precheck: exit 0 starts that agent.
   due claude|codex            is the newest handoff for this agent, and is nobody else working here?
-  status                      who has the handoff and how often agents were started
+  status [STATE]              who has the handoff, and the tasks in handoff/README.md, all or in one state
   reset                       forget the start counts, after a person has looked at why the bot stopped
   ship MESSAGE_FILE PATH...   commit the paths, open a pull request, merge it, return to main
 """
@@ -17,6 +17,7 @@ PAUSE = 600  # seconds before a second try: a new agent takes a while to show up
 SPARE = 5    # percent of a Codex limit that must be left to start: a run that dies at once helps nobody
 STARTS = 24  # starts in a row without reaching the owner
 OWNER = 'Chủ dự án'
+HOLD = ('Bị chặn', 'Chờ duyệt', 'Xong')  # states of a handoff that start nobody
 IMAGE = re.compile(r'\.(png|gif|webp|jpe?g|avif|psd|zip)$', re.I)
 # The brackets keep these patterns from matching this file.
 PRIVATE = re.compile(r'/User[s]/|/private/tm[p]|/home/\w|gh[pousr]_\w{20}|github_pa[t]_|sk-[\w-]{20}|-----BEGI[N]|'
@@ -40,6 +41,14 @@ def newest():
     text = (ROOT / 'handoff' / link[1]).read_text('utf-8') if link else ''
     receiver = re.search(r'Người nhận\W+(?:là\W+)?(Codex|Claude|Chủ dự án|Không ai)', text)
     return text, receiver[1] if receiver else None
+
+
+def tasks(state=None):
+    """Rows of the task table in handoff/README.md, without the link targets."""
+    part = (ROOT / 'handoff/README.md').read_text('utf-8').partition('## Việc và trạng thái')[2].partition('\n## ')[0]
+    table = re.search(r'^\| Trạng thái .*\n\|[-|]+\n((?:\|.*\n?)*)', part, re.M)
+    rows = [[c.strip() for c in re.sub(r'\]\([^)]*\)|\[', '', r).strip('|').split('|')] for r in (table[1] if table else '').splitlines()]
+    return [r for r in rows if not state or r[0].casefold() == state.casefold()]
 
 
 def load():
@@ -109,6 +118,9 @@ def due(agent):
         return tell(state, key, 'Bot bàn giao: chờ bạn, xem handoff mới nhất')
     if not receiver:
         return tell(state, key, 'Bot bàn giao dừng: handoff mới nhất không ghi người nhận')
+    held = re.search(rf"Trạng thái\W+({'|'.join(HOLD)})", text.split('\n## ')[0])
+    if held:
+        return tell(state, key, f'Bot bàn giao: handoff mới nhất đang ở trạng thái {held[1]}')
     if receiver.lower() != agent:
         return f'the handoff is for {receiver}'
     working = busy()
@@ -180,10 +192,13 @@ if __name__ == '__main__':
         reason = due(rest[0])
         print(reason or f'start {rest[0]}')
         sys.exit(1 if reason else 0)
+    elif command == 'status' and rest:
+        print('\n'.join(' | '.join(r) for r in tasks(' '.join(rest))) or 'none')
     elif command == 'status':
         print('receiver:', newest()[1], '| working here:', busy() or 'nobody', '|', load())
         for account, left, _ in codex_accounts():
             print('codex account', (account or 'system')[:8], 'unknown' if left is None else f'{left}% left')
+        print('\n'.join(' | '.join(r) for r in tasks()))
     elif command == 'reset':
         STATE.unlink(missing_ok=True)
     elif command == 'ship' and len(rest) > 1:
