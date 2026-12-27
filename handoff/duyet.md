@@ -88,3 +88,9 @@ Khung ra đòn và thi pháp của người chơi nam, [#47](https://github.com/
 
 - `assets/imagegen/sheets/characters/frames/cast-char-*.png` · 27/12/2026 · "ok", trả lời câu "Có duyệt 8 khung của người chơi nam không?" · bản `hanh-dong-mac-dinh-2`
 - `assets/imagegen/sheets/characters/nhan-vat/hanh-dong-char.png` · 27/12/2026 · "ok", trả lời câu "Có duyệt 8 khung của người chơi nam không?" · bản `hanh-dong-mac-dinh-2`
+
+Khung ra đòn và thi pháp của người chơi nữ, [#47](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/47), giữ giày trắng. Tạo hình nam V4 bốn hướng, [#48](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/48).
+
+- `assets/imagegen/sheets/characters/frames/cast-charf-*.png` · 27/12/2026 · "ok", trả lời câu "Bạn duyệt cả hai và giữ giày trắng đúng không, hay muốn sửa giày sang màu kem trước?" · bản `hanh-dong-mac-dinh-5`
+- `assets/imagegen/sheets/characters/nhan-vat/hanh-dong-charf.png` · 27/12/2026 · "ok", trả lời câu "Bạn duyệt cả hai và giữ giày trắng đúng không, hay muốn sửa giày sang màu kem trước?" · bản `hanh-dong-mac-dinh-5`
+- `assets/imagegen/sheets/characters/ban-thu/v4-nam-4/` · 27/12/2026 · "ok", trả lời câu "Bạn duyệt cả hai và giữ giày trắng đúng không, hay muốn sửa giày sang màu kem trước?" · bản `v4-nam-4`
