@@ -15,7 +15,13 @@ catalog/duyet-imagegen.html
 catalog/2026-12-26/
 assets/imagegen/world-v3/raw/
 assets/imagegen/world-v3/review/
-assets/imagegen/sheets/characters/ban-thu/
+assets/imagegen/sheets/characters/ban-thu/*
+!assets/imagegen/sheets/characters/ban-thu/v4-nam-4/
+assets/imagegen/sheets/characters/ban-thu/v4-nam-4/*
+!assets/imagegen/sheets/characters/ban-thu/v4-nam-4/down.png
+!assets/imagegen/sheets/characters/ban-thu/v4-nam-4/left.png
+!assets/imagegen/sheets/characters/ban-thu/v4-nam-4/right.png
+!assets/imagegen/sheets/characters/ban-thu/v4-nam-4/up.png
 assets/imagegen/hieu-ung/
 handoff/2026-12-27/diem-can-sua.png
 assets/imagegen/sheets/characters/chan-dung/*
@@ -31,3 +37,6 @@ assets/imagegen/sheets/characters/nhan-vat/*
 !assets/imagegen/sheets/characters/nhan-vat/cast-uyennhi.png
 !assets/imagegen/sheets/characters/nhan-vat/hanh-dong-char.png
 !assets/imagegen/sheets/characters/nhan-vat/hanh-dong-charf.png
+
+# Local review with embedded trial artwork
+/catalog/duyet-v4.html
