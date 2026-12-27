@@ -56,6 +56,8 @@ Mỗi chiêu một sheet 4 cột × 2 hàng, 8 khung liên tục, cùng tâm và
 - Khung thành phẩm: chiêu thường 128 px, Q/W/E 192 px, R 256 px, WebP nền trong. Cả năm chiêu của một vũ khí phải xếp vừa một atlas 2048×1024.
 - Chiêu thường phải gọn, vì đánh 0,45 giây một lần và không được che quái. Chiêu R phải **cao hoặc rộng nhưng rỗng ở giữa**, để còn thấy nhân vật và vùng cảnh báo của boss.
 - Không có chữ, người, hay hình bị khung cắt ngang.
+- Khung 1–5 phải khác nhau rõ khi lật từng khung. Prompt nên tả vị trí hình chính ở từng khung.
+- Rìa bán trong suốt mang màu hệ, không xám: nhìn trên nền tuyết phải sạch. Vật nhỏ như bóng kiếm có nét đậm cùng tông để còn đọc được trên tuyết.
 
 Prompt mẫu, thay phần trong ngoặc:
 
@@ -65,6 +67,7 @@ Effect: [HÌNH CHÍNH, tả bằng tiếng Anh]. Direction of force: [HƯỚNG].
 Cells 1-2: energy gathers toward the centre, the main shape only partly visible. Cells 3-4: the shape surges out with motion streaks. Cells 5-6: impact, the shape at its clearest and richest in detail. Cells 7-8: it shatters into glittering fragments that scatter along the force; the last cell keeps only a few crisp glints, not a faded copy.
 Sparkle: the effect is made of [CHẤT LIỆU, tả bằng tiếng Anh]. Small sharp four-point glints and faceted highlights sit on the shape and its fragments, at different places in every cell, so they twinkle when played. A bright highlight travels along the shape from cell 3 to cell 6.
 Do not make it flash: no white-out, no large glow or bloom, no overall brightening then fading. Pure white covers less than 15% of the effect; colour and texture stay visible in every cell.
+Every cell from 2 to 6 must show a clearly different moment: the leading edge, the angle or the opening visibly changes each time, never the same drawing with moved glints.
 Same centre, ground point and scale in all 8 cells. Every cell keeps an empty 10% margin and nothing crosses into another cell.
 Style: tapering ink-brush strokes, thin bright core, [MÀU HỆ] body, darker rim of the same hue, a few drifting particles that follow the force. One bold readable silhouette. No thick outline, no sticker look, no generic starburst.
 Uniform pure black #000000 background. No characters, hands, faces, text, letters, numbers, frames or UI.

@@ -1,6 +1,8 @@
 # Nhân vật ImageGen · Vạn Hồn Vấn Đạo
 
-**Ngày 27/12/2026, chủ dự án duyệt 32 khung đi và hành động của Tần Mặc V3 từ [bản thử 2](ban-thu/tan-mac-di-2/).** [Sheet đi](nhan-vat/anim-lamnghich.png) đã được thay. Trong `frames/`, 16 khung hành động đã thu đồng đều còn 96% so với kích thước gốc, giữ nguyên điểm đặt chân. [Sheet hành động gốc](nhan-vat/cast-lamnghich.png) vẫn ở 100%. Catalog hiển thị 4 khung đi xuống và 16 khung hành động của V3. Sáu biểu cảm mới của Tần Mặc và các sheet còn lại chờ duyệt hình. Bộ Muse gốc nằm ở [thư mục Muse](../../../muse/sheets/README.md) để đối chiếu. Đây là bản duyệt trước khi đưa vào game.
+**Ngày 27/12/2026, chủ dự án duyệt 32 khung đi và hành động của Tần Mặc V3 từ [bản thử 2](ban-thu/tan-mac-di-2/).** [Sheet đi](nhan-vat/anim-lamnghich.png) đã được thay. Trong `frames/`, 16 khung hành động đã thu đồng đều còn 96% so với kích thước gốc, giữ nguyên điểm đặt chân. [Sheet hành động gốc](nhan-vat/cast-lamnghich.png) vẫn ở 100%. Catalog hiển thị 4 khung đi xuống và 16 khung hành động của V3. Cùng ngày, chủ dự án [duyệt](../../../../handoff/duyet.md) bước chân của 13 nhân vật còn lại, hành động của 11 người có sheet hành động và chân dung Tịch Dao. Chân dung của 13 người khác, kể cả Tần Mặc, cùng bộ thế giới V3 vẫn chờ duyệt.
+
+Dùng trực tiếp 416 PNG trong `frames/` làm bản chuẩn. Không cắt lại từ sheet gốc vì một số khung đã được chỉnh riêng. [Trang duyệt](review/index.html) dùng bản sao các khung này. Bộ Muse gốc nằm ở [thư mục Muse](../../../muse/sheets/README.md) để đối chiếu. Đây là bản duyệt trước khi đưa vào game.
 
 ## Phạm vi
 
