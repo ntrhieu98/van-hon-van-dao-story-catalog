@@ -17,7 +17,7 @@ Hai việc nhỏ, độc lập, đều chỉ xử lý ảnh có sẵn, không v�
 | Cỡ đầu ở `gen.png` | 97% | 112% |
 | Cỡ đầu ở bản game hiện tại | 89% | 119% |
 
-Đầu đo từ ngọc trán, mắt và mũi, đánh dấu bằng mắt trên hình phóng 4 lần. [Ảnh so sánh](../../assets/imagegen/sheets/characters/ban-thu/do-co-linh-tho.png): hàng trên là bản hiện tại, hàng dưới là một tỉ lệ chung. Số đo và ảnh từ `do-co-linh-tho.py` cùng thư mục.
+Đầu đo từ ngọc trán, mắt và mũi, đánh dấu bằng mắt trên hình phóng 4 lần. [Ảnh so sánh](../../../assets/imagegen/sheets/characters/ban-thu/do-co-linh-tho.png): hàng trên là bản hiện tại, hàng dưới là một tỉ lệ chung. Số đo và ảnh từ `do-co-linh-tho.py` cùng thư mục.
 
 ## Việc 1: `linh-tho-2` cho [#35](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/35)
 
@@ -35,7 +35,7 @@ Hai việc nhỏ, độc lập, đều chỉ xử lý ảnh có sẵn, không v�
 
 ## Việc 2: `tinh-la-3` cho [#25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25)
 
-Làm nguyên theo [bản giao 16 giờ 31](lich-su/50-claude-tinh-la-1631.md): vị trí lỗi, cách sửa và tiêu chí đều ở đó, chưa thay đổi. Đây là chiêu cuối trong 40.
+Làm nguyên theo [bản giao 16 giờ 31](50-claude-tinh-la-1631.md): vị trí lỗi, cách sửa và tiêu chí đều ở đó, chưa thay đổi. Đây là chiêu cuối trong 40.
 
 ## Khi xong
 
@@ -48,5 +48,5 @@ Claude xem từng dáng phóng to trên nền sáng, nền tối và đo lại �
 ## Giữ nguyên
 
 - Không ghi đè `linh-tho-1`, bản thử chiêu cũ, hai chiêu R đã duyệt, bộ nhân vật đã phát hành, Tần Mặc, chân dung còn chờ, Muse, `world-v3/` hay hình trong game.
-- 39 chiêu đã đạt, các vết nhỏ, hai đề xuất issue game và mốc sao lưu ở [bản 16 giờ 31](lich-su/50-claude-tinh-la-1631.md#giữ-nguyên).
-- Các việc chờ khác ở [bảng trạng thái](../README.md#việc-và-trạng-thái).
+- 39 chiêu đã đạt, các vết nhỏ, hai đề xuất issue game và mốc sao lưu ở [bản 16 giờ 31](50-claude-tinh-la-1631.md#giữ-nguyên).
+- Các việc chờ khác ở [bảng trạng thái](../../README.md#việc-và-trạng-thái).
