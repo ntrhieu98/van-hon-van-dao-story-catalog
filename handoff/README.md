@@ -1,6 +1,6 @@
 # Bàn giao theo ngày
 
-**[Mở bản mới nhất · 27/12/2026 · Mời chủ dự án duyệt · 04 giờ 32](2026-12-27/handoff-13-nhan-vat.md)**
+**[Mở bản mới nhất · 27/12/2026 · Claude giao Codex · 07 giờ 53](2026-12-27/handoff-13-nhan-vat.md)**
 
 ## Việc và trạng thái
 
@@ -8,9 +8,9 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 | Trạng thái | Việc | Người nhận | Đang chờ |
 |---|---|---|---|
-| Chờ duyệt | [Ba mẫu hiệu ứng chiêu](2026-12-27/hieu-ung-chieu.md#lượt-đầu-chỉ-ba-mẫu), [#25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) | Chủ dự án | [Phần 4 của bản mời duyệt](2026-12-27/handoff-13-nhan-vat.md#bốn-phần-cần-xem) |
-| Bị chặn | 37 hiệu ứng chiêu còn lại, [#25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) | Codex | Chủ dự án duyệt ba mẫu |
-| Chờ duyệt | [Bước chân 13 người, dây câu và chi tiết đợt 3](2026-12-27/handoff-13-nhan-vat.md#bốn-phần-cần-xem), [#17](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17) | Chủ dự án | Phần 1 đến 3 của bản mời duyệt |
+| Đang làm | [Lưu Vân Thứ và ba chiêu Kiếm còn lại](2026-12-27/handoff-13-nhan-vat.md), [#25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) | Codex | |
+| Bị chặn | 34 hiệu ứng của bảy vũ khí còn lại, [#25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) | Codex | Bộ Kiếm đạt, rồi làm từng vũ khí |
+| Chờ duyệt | [Bước chân 13 người, dây câu và chi tiết đợt 3](2026-12-27/lich-su/31-claude-moi-duyet-0432.md#bốn-phần-cần-xem), [#17](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17) | Chủ dự án | Phần 1 đến 3 của bản mời duyệt |
 | Bị chặn | Thay hình đã duyệt của đợt 1, 2 và 3 vào bộ đang dùng | Codex | Chủ dự án duyệt phần 1 đến 3 |
 | Bị chặn | Bốn việc vẽ [#8](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/8), [#9](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/9), [#10](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/10), [#11](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/11) | Claude | Chủ dự án duyệt bộ thế giới, rồi xem việc nào còn thiếu |
 | Chờ duyệt | Chân dung nhân vật V3 | Chủ dự án | |
@@ -19,7 +19,7 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 | Ngày | Bàn giao | Kế hoạch issue | Kiểm tra |
 |---|---|---|---|
-| 2026-12-27 | [Mời duyệt #17 và #25](2026-12-27/handoff-13-nhan-vat.md) | [Catalog #17](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17) | [Script kiểm](2026-12-27/kiem-nhan-vat.py) · [Đo lệch khung](2026-12-27/do-lech-khung.py) · [Khớp màu](2026-12-27/khop-mau.py) · [Ảnh duyệt](2026-12-27/anh-duyet.py) |
+| 2026-12-27 | [Bộ chiêu Kiếm #25](2026-12-27/handoff-13-nhan-vat.md) | [Catalog #17](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17) | [Script kiểm](2026-12-27/kiem-nhan-vat.py) · [Đo lệch khung](2026-12-27/do-lech-khung.py) · [Khớp màu](2026-12-27/khop-mau.py) · [Ảnh duyệt](2026-12-27/anh-duyet.py) |
 | 2026-12-26 | [Vẽ lại dáng đi Tần Mặc](2026-12-26/handoff-review-do-hoa-codex.md) | [Nhân vật A–E](2026-12-26/ke-hoach-issue-v3.md) · [Thế giới F–M](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | [Kết quả V3](2026-12-26/kiem-tra-v3.txt) |
 
 ## Lịch sử ngày 27/12/2026
@@ -68,6 +68,8 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 - [Claude giao sửa cổ chân, vai áo và vệt sót lúc 04 giờ 22](2026-12-27/lich-su/29-claude-giao-sua-0422.md)
 - [Codex giao Claude kiểm bốn chỗ sửa lúc 04 giờ 26](2026-12-27/lich-su/30-codex-bon-cho-sua-0426.md)
+
+- [Claude mời chủ dự án duyệt lúc 04 giờ 32](2026-12-27/lich-su/31-claude-moi-duyet-0432.md)
 
 ## Lịch sử ngày 26/12/2026
 

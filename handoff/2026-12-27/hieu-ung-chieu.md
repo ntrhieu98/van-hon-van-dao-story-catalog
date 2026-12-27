@@ -23,6 +23,7 @@ Kiểm bằng cách đọc code game ở nhánh `main` và xem từng hình. Ch�
   - Một vệt bóng sáng chạy dọc theo hình chính từ khung 2 tới khung 5.
   - Vùng trắng tinh chiếm dưới khoảng 15% hình. Phần còn lại phải thấy màu, vân và chi tiết. Không quầng trắng trùm cả hình.
   - Hình chính tan bằng cách **vỡ thành mảnh lấp lánh** rồi tắt từng mảnh. Không giảm độ đậm của cả hình cùng lúc.
+  - Đốm sáng phải còn thấy ở cỡ dùng thật: rộng ít nhất 7 px ở khung 128, 9 px ở khung 192 và 256. Thu nhỏ mà mất thì vẽ lại bằng script ở cỡ thật.
 - Mỗi vũ khí lấp lánh bằng một chất liệu riêng, xem [bảng chất liệu](#chất-liệu-lấp-lánh).
 - Nét bút lông có đầu đậm đuôi khô, lõi sáng mảnh, thân màu hệ, mép tối cùng tông. Có mây, tàn lửa hoặc cánh hoa bay theo hướng lực. Không viền tím đen dày kiểu nhãn dán.
 - Chỉ hai màu chính mỗi hệ: băng xanh lam và trắng, hỏa đỏ cam và vàng nhạt, lôi tím và trắng tím, mộc xanh ngọc và vàng xanh. Ngoại lệ ghi trong bảng.
@@ -119,6 +120,8 @@ Uniform pure black #000000 background. No characters, hands, faces, text, letter
 Truyện chưa tả cả năm chiêu của Cung, Lưu Thủy, Vọng Nguyệt và Huyết Nham Luyện Thể. Hình của các chiêu này là đề xuất theo tên chiêu.
 
 ## Lượt đầu: chỉ ba mẫu
+
+Kết quả ngày 27/12/2026: chủ dự án [đã duyệt](../duyet.md) Thập Tam Kiếm Ảnh và Huyết Nguyệt Đương Không, Lưu Vân Thứ cần thêm lấp lánh. Hai mẫu đã duyệt là chuẩn cho các chiêu còn lại.
 
 Vẽ **Lưu Vân Thứ**, **Thập Tam Kiếm Ảnh** và **Huyết Nguyệt Đương Không**: một chiêu nhỏ, hai chiêu lớn khác hệ. Chủ dự án chốt phong cách trên ba mẫu này rồi mới vẽ 37 chiêu còn lại, từng vũ khí một.
 
