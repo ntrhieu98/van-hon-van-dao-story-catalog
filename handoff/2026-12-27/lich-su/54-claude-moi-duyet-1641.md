@@ -1,3 +1,5 @@
+> Bản lưu. Xem [bàn giao hiện hành](../../README.md).
+
 # Mời duyệt 40 chiêu và Linh Thỏ · 27/12/2026 lúc 16 giờ 41
 
 **Người nhận: Chủ dự án.**
@@ -11,8 +13,8 @@
 
 | Phần | Ảnh | Nội dung |
 |---|---|---|
-| 1. 40 chiêu | Chuyển động: [nền đêm](../../assets/imagegen/hieu-ung/ban-thu/duyet-40-chieu-dem.gif) · [nền tuyết](../../assets/imagegen/hieu-ung/ban-thu/duyet-40-chieu-tuyet.gif)<br>Ảnh tĩnh: [nền đêm](../../assets/imagegen/hieu-ung/ban-thu/duyet-40-chieu-dem.png) · [nền tuyết](../../assets/imagegen/hieu-ung/ban-thu/duyet-40-chieu-tuyet.png)<br>Hình cũ: [bốn vũ khí đầu](../../assets/imagegen/hieu-ung/so-sanh-1.png) · [bốn vũ khí sau](../../assets/imagegen/hieu-ung/so-sanh-2.png) | Tám vũ khí, mỗi vũ khí năm chiêu, mỗi chiêu tám khung. GIF chạy chậm một nửa so với trong game. Thập Tam Kiếm Ảnh và Huyết Nguyệt Đương Không bạn đã duyệt, để vào cho đủ bộ |
-| 2. Linh Thỏ | [Cũ, Linh Hồ và sáu dáng mới](../../assets/imagegen/sheets/characters/ban-thu/linh-tho-2/compare.png)<br>GIF chậm: [chạy](../../assets/imagegen/sheets/characters/ban-thu/linh-tho-2/chay-slow.gif) · [đánh](../../assets/imagegen/sheets/characters/ban-thu/linh-tho-2/danh-slow.gif) · [trúng đòn](../../assets/imagegen/sheets/characters/ban-thu/linh-tho-2/trung-don-slow.gif) | Đứng, chạy, lấy đà, đá, trúng đòn, gục. Trong ảnh so sánh, hình đầu là Linh Thỏ cũ, hình thứ hai là Linh Hồ |
+| 1. 40 chiêu | Chuyển động: [nền đêm](../../../assets/imagegen/hieu-ung/ban-thu/duyet-40-chieu-dem.gif) · [nền tuyết](../../../assets/imagegen/hieu-ung/ban-thu/duyet-40-chieu-tuyet.gif)<br>Ảnh tĩnh: [nền đêm](../../../assets/imagegen/hieu-ung/ban-thu/duyet-40-chieu-dem.png) · [nền tuyết](../../../assets/imagegen/hieu-ung/ban-thu/duyet-40-chieu-tuyet.png)<br>Hình cũ: [bốn vũ khí đầu](../../../assets/imagegen/hieu-ung/so-sanh-1.png) · [bốn vũ khí sau](../../../assets/imagegen/hieu-ung/so-sanh-2.png) | Tám vũ khí, mỗi vũ khí năm chiêu, mỗi chiêu tám khung. GIF chạy chậm một nửa so với trong game. Thập Tam Kiếm Ảnh và Huyết Nguyệt Đương Không bạn đã duyệt, để vào cho đủ bộ |
+| 2. Linh Thỏ | [Cũ, Linh Hồ và sáu dáng mới](../../../assets/imagegen/sheets/characters/ban-thu/linh-tho-2/compare.png)<br>GIF chậm: [chạy](../../../assets/imagegen/sheets/characters/ban-thu/linh-tho-2/chay-slow.gif) · [đánh](../../../assets/imagegen/sheets/characters/ban-thu/linh-tho-2/danh-slow.gif) · [trúng đòn](../../../assets/imagegen/sheets/characters/ban-thu/linh-tho-2/trung-don-slow.gif) | Đứng, chạy, lấy đà, đá, trúng đòn, gục. Trong ảnh so sánh, hình đầu là Linh Thỏ cũ, hình thứ hai là Linh Hồ |
 
 ## Điểm nhỏ nên biết trước khi duyệt
 
@@ -44,17 +46,17 @@
 
 Không gấp và không chặn hai phần trên:
 
-- Các dòng `Chờ duyệt` khác ở [bảng trạng thái](../README.md#việc-và-trạng-thái): chân dung V3, bộ thế giới V3, đóng #17, #12, #13, và ánh hồng tím ở bốn nhân vật.
+- Các dòng `Chờ duyệt` khác ở [bảng trạng thái](../../README.md#việc-và-trạng-thái): chân dung V3, bộ thế giới V3, đóng #17, #12, #13, và ánh hồng tím ở bốn nhân vật.
 - Hai issue cho game, nhắn "tạo issues" thì Claude đăng:
-  1. [Đặt chân Huyết Nguyệt Đương Không ở hàng 214 của khung 256 px](../../assets/imagegen/hieu-ung/ban-thu/huyet-nguyet-chan-dat.png), để nhát chém chạm đúng mặt đất. Bị chặn bởi việc phát hành 40 chiêu.
+  1. [Đặt chân Huyết Nguyệt Đương Không ở hàng 214 của khung 256 px](../../../assets/imagegen/hieu-ung/ban-thu/huyet-nguyet-chan-dat.png), để nhát chém chạm đúng mặt đất. Bị chặn bởi việc phát hành 40 chiêu.
   2. Đặt Sơn Băng ở phía trước người đánh, vì vách đá che người nếu đặt đúng tâm. Bị chặn bởi việc phát hành 40 chiêu.
 
 ## Cho Claude sau khi được duyệt
 
-1. Ghi nguyên văn câu duyệt vào `handoff/duyet.md` theo mục "Vòng tự động" của [AGENTS.md](../../AGENTS.md).
+1. Ghi nguyên văn câu duyệt vào `handoff/duyet.md` theo mục "Vòng tự động" của [AGENTS.md](../../../AGENTS.md).
 2. Giao Codex đưa 40 chiêu vào mục 5.4 và 10.6 của catalog. Bản cuối của từng chiêu là 40 tên thư mục trong `kiem-atlas-4.txt`, `dao-atlas-4.txt`, `truong-atlas-3.txt`, `quyen-atlas-5.txt`, `cung-atlas-4.txt`, `quat-atlas-3.txt`, `thuong-atlas-2.txt` và `but-atlas-3.txt`, ở `assets/imagegen/hieu-ung/ban-thu/`.
 3. Giao Codex phát hành Linh Thỏ từ `assets/imagegen/sheets/characters/ban-thu/linh-tho-2/`. Đưa vào game là việc của `giathanh/van-hon-van-dao#45`.
 4. Chiêu hay dáng nào bị trừ thì giao Codex sửa riêng, phần còn lại vẫn phát hành.
 5. Chưa được duyệt thì không ghi đè bản thử cũ, bộ nhân vật đã phát hành, Tần Mặc, chân dung, Muse, `world-v3/` hay hình trong game, và không commit hình.
 
-Bản Codex giao: [lúc 16 giờ 37](lich-su/53-codex-kiem-1637.md).
+Bản Codex giao: [lúc 16 giờ 37](53-codex-kiem-1637.md).

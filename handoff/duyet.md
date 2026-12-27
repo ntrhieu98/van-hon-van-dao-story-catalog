@@ -38,3 +38,48 @@ Nhân vật, ngày 27/12/2026. Khung hành động của năm người đợt 1 
 - `assets/imagegen/characters/cast-thanhthuy-*.webp` · 27/12/2026 · "ok", trả lời câu hỏi "Bạn có duyệt 42 khung hành động của Hạ Hầu Liệt, Tô Vấn và Cầm Vân Khanh không?"
 - `assets/imagegen/sheets/characters/frames/cast-tuyetvu-*.png` · 27/12/2026 · "ok", trả lời câu hỏi "Bạn có duyệt 42 khung hành động của Hạ Hầu Liệt, Tô Vấn và Cầm Vân Khanh không?"
 - `assets/imagegen/characters/cast-tuyetvu-*.webp` · 27/12/2026 · "ok", trả lời câu hỏi "Bạn có duyệt 42 khung hành động của Hạ Hầu Liệt, Tô Vấn và Cầm Vân Khanh không?"
+
+40 chiêu và Linh Thỏ, ngày 27/12/2026. Cuối dòng là bản thử được duyệt.
+
+- `assets/imagegen/chieu/luu-van-thu-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `luu-van-thu-6`
+- `assets/imagegen/chieu/phong-hoi-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `phong-hoi-3`
+- `assets/imagegen/chieu/tat-phong-hoan-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `tat-phong-hoan-2`
+- `assets/imagegen/chieu/thanh-phong-bat-tuyet-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `thanh-phong-bat-tuyet-4`
+- `assets/imagegen/chieu/thap-tam-kiem-anh-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `thap-tam-kiem-anh-3`
+- `assets/imagegen/chieu/ban-nguyet-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `ban-nguyet-2`
+- `assets/imagegen/chieu/cuong-lang-dot-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `cuong-lang-dot-2`
+- `assets/imagegen/chieu/sa-bao-tram-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `sa-bao-tram-4`
+- `assets/imagegen/chieu/huyet-nham-luyen-the-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `huyet-nham-luyen-the-2`
+- `assets/imagegen/chieu/huyet-nguyet-duong-khong-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `huyet-nguyet-duong-khong-2`
+- `assets/imagegen/chieu/lac-diep-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `lac-diep-1`
+- `assets/imagegen/chieu/xuyen-huyet-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `xuyen-huyet-3`
+- `assets/imagegen/chieu/thanh-vu-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `thanh-vu-3`
+- `assets/imagegen/chieu/hoi-xuan-lien-cham-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `hoi-xuan-lien-cham-2`
+- `assets/imagegen/chieu/bach-mach-quy-nguyen-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `bach-mach-quy-nguyen-2`
+- `assets/imagegen/chieu/son-hoanh-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `son-hoanh-2`
+- `assets/imagegen/chieu/nham-tiet-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `nham-tiet-1`
+- `assets/imagegen/chieu/son-bang-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `son-bang-2`
+- `assets/imagegen/chieu/dinh-can-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `dinh-can-5`
+- `assets/imagegen/chieu/that-thu-quy-nhat-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `that-thu-quy-nhat-3`
+- `assets/imagegen/chieu/linh-tien-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `linh-tien-1`
+- `assets/imagegen/chieu/truy-hon-tien-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `truy-hon-tien-1`
+- `assets/imagegen/chieu/van-tien-te-phat-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `van-tien-te-phat-4`
+- `assets/imagegen/chieu/phong-hanh-thuat-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `phong-hanh-thuat-2`
+- `assets/imagegen/chieu/xuyen-van-than-tien-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `xuyen-van-than-tien-2`
+- `assets/imagegen/chieu/loan-huyen-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `loan-huyen-1`
+- `assets/imagegen/chieu/doan-huyen-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `doan-huyen-3`
+- `assets/imagegen/chieu/khap-huyet-dieu-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `khap-huyet-dieu-3`
+- `assets/imagegen/chieu/luu-thuy-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `luu-thuy-2`
+- `assets/imagegen/chieu/vong-nguyet-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `vong-nguyet-3`
+- `assets/imagegen/chieu/pha-giap-thu-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `pha-giap-thu-2`
+- `assets/imagegen/chieu/hoi-ma-thuong-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `hoi-ma-thuong-1`
+- `assets/imagegen/chieu/tuyet-lac-lien-thu-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `tuyet-lac-lien-thu-2`
+- `assets/imagegen/chieu/thiet-bich-tran-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `thiet-bich-tran-2`
+- `assets/imagegen/chieu/pha-quan-nhat-kich-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `pha-quan-nhat-kich-2`
+- `assets/imagegen/chieu/tinh-la-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `tinh-la-3`
+- `assets/imagegen/chieu/thien-la-vong-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `thien-la-vong-1`
+- `assets/imagegen/chieu/tu-mon-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `tu-mon-1`
+- `assets/imagegen/chieu/huu-mon-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `huu-mon-1`
+- `assets/imagegen/chieu/bat-mon-kim-toa-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `bat-mon-kim-toa-2`
+- `assets/imagegen/quai/mob-rabbit-*.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `linh-tho-2`
+- `assets/imagegen/sheets/quai/mob-rabbit-*.png` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `linh-tho-2`
