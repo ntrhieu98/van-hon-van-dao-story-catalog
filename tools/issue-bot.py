@@ -56,8 +56,8 @@ def comments(issue):
 
 
 def blocker(issue):
-    """The first issue named under "Bị chặn bởi" that is still open, in this repo or another one."""
-    part = re.search(r'^#+ *Bị chặn bởi(.*?)(?=^#|\Z)', issue['body'] or '', re.M | re.S)
+    """The first issue named under "Bị chặn bởi" that is still open, in this repo or another one. A "Liên quan" line only points."""
+    part = re.search(r'^#+ *Bị chặn bởi(.*?)(?=^#|^\W*Liên quan|\Z)', issue['body'] or '', re.M | re.S)
     for repo, number in BLOCKER.findall(part[1] if part else ''):
         if gh('api', f'repos/{repo or REPO}/issues/{number}')['state'] == 'open':
             return f'{repo}#{number}'
@@ -97,11 +97,14 @@ def refusal(issue, talk, pulls, state):
 
 
 def look(state):
-    """[(issue, comments, refusal)], bugs first and then the newest."""
+    """[(issue, comments, refusal)]: label "priority" first, then bugs, then the newest."""
     issues = [i for i in gh('api', f'repos/{REPO}/issues?state=open&per_page=100') if 'pull_request' not in i]
     pulls = gh('pr', 'list', '-R', REPO, '--state', 'all', '--limit', '200', '--json',
                'number,state,headRefName,closedAt,closingIssuesReferences')
-    issues.sort(key=lambda i: ('bug' not in {l['name'] for l in i['labels']}, -i['number']))
+    def rank(issue):
+        labels = {l['name'] for l in issue['labels']}
+        return 'priority' not in labels, 'bug' not in labels, -issue['number']
+    issues.sort(key=rank)
     rows = []
     for issue in issues:
         talk = comments(issue)

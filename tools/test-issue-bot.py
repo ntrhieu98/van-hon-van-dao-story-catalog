@@ -36,8 +36,9 @@ seen = []; body = '## Cần làm gì\n\nxem #1\n\n## Bị chặn bởi\n\n- {}\n
 assert waits(body.format('Hình ở a/b-c#25.'), 'open') == 'blocked by a/b-c#25' and seen == ['repos/a/b-c/issues/25']
 assert waits(body.format('#7'), 'open') == 'blocked by #7' and waits(body.format('#7'), 'closed') is None
 seen.clear(); assert waits(body.format('Không có, làm được ngay.'), 'open') is None and not seen, 'numbers elsewhere do not block'
+seen.clear(); assert waits(body.format('Không có.') + '\nLiên quan: #7\n', 'open') is None and not seen, 'a related issue does not block'
 
-world = {'issues': [issue(5), issue(7), issue(3, labels=['bug']), issue(8, 'NONE', labels=['bug'], talk=1)], 'pulls': [], 'agents': [], 'used': 10}
+world = {'issues': [issue(5), issue(7), issue(3, labels=['bug']), issue(2, labels=['priority']), issue(8, 'NONE', labels=['bug'], talk=1)], 'pulls': [], 'agents': [], 'used': 10}
 def orca(*a):
     if a[0] == 'repo': return {'repos': [{'id': 'g', 'path': str(bot.GAME)}, {'id': 'other', 'path': '/x'}]}
     if a[0] == 'agent': return {'agents': world['agents']}
@@ -57,6 +58,6 @@ world['pulls'] = []
 def pick():
     state = bot.load(); state['last'] = 0; bot.save(state)
     return bot.due() or bot.load()['now']
-assert pick() == 3 and bot.due(), 'bugs first, then a pause'
-assert [pick() for _ in range(5)] == [3, 7, 7, 5, 5] and isinstance(pick(), str), 'two tries each, newest first'
+assert pick() == 2 and bot.due(), 'priority first, then a pause'
+assert [pick() for _ in range(7)] == [2, 3, 3, 7, 7, 5, 5] and isinstance(pick(), str), 'two tries each, bugs and then the newest'
 print('OK')

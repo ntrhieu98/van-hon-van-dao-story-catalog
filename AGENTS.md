@@ -95,7 +95,7 @@ Issue đăng xong sẽ được automation `Issue bot: game` của Orca nhận t
 
 1. Đọc code liên quan trên nhánh `main` của `giathanh/van-hon-van-dao`, và tìm issue trùng, cả đang mở lẫn đã đóng: `gh issue list -R giathanh/van-hon-van-dao --state all --search "<từ khóa>"`. Đã có issue đang mở cho cùng việc thì báo người dùng thay vì tạo thêm.
 2. Mỗi issue là một thay đổi làm và kiểm được độc lập. Tạo issue chặn trước để có số điền vào issue bị chặn.
-3. Tạo bằng `gh issue create -R giathanh/van-hon-van-dao --title "..." --body-file <file>`, theo mẫu dưới. Nhãn: `bug` cho lỗi, `enhancement` cho tính năng hoặc cải tiến. Nhãn `agent-approved` để chủ repo tự gắn, vì nó khởi động agent viết code.
+3. Tạo bằng `gh issue create -R giathanh/van-hon-van-dao --title "..." --body-file <file>`, theo mẫu dưới. Nhãn: `bug` cho lỗi, `enhancement` cho tính năng hoặc cải tiến. Thêm `priority` khi người dùng muốn bot làm issue đó trước mọi issue khác, kể cả lỗi. Nhãn `agent-approved` để chủ repo tự gắn, vì nó khởi động agent viết code.
 4. Xong khi mọi issue đã chốt đều có link; gửi người dùng danh sách link, kèm ảnh nào họ cần tự kéo vào issue.
 
 Tiêu đề: `type(scope): <kết quả mong muốn>`, `type` theo mục Quy ước Git. Nội dung:

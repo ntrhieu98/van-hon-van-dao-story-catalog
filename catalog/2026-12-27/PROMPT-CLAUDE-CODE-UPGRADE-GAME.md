@@ -4,7 +4,7 @@ Nguyên tắc chung: art/code/tên gốc; game/film tham chiếu chỉ cảm h�
 
 ### Định hướng mỹ thuật
 
-- Dùng màu ngọc sáng, kem và vàng ấm. Giữ tương phản rõ ở cỡ nhỏ, splash guofeng sắc nét và pixel art gameplay ít nhiễu.
+- Dùng màu ngọc sáng, kem và vàng ấm. Giữ tương phản rõ ở cỡ nhỏ và tranh guofeng sắc nét. V3 giữ pixel art hiện có. Nhân vật V4 dùng 2D painted theo [quy cách V4](../../docs/nhan-vat-v4.md#nhất-quán-giữa-giao-diện-và-chuyển-động), đối chiếu giao diện với từng bộ khung và kiểm các điểm chuyển động tác.
 - Giữ UI gỗ ngọc bo góc theo [#56](https://github.com/giathanh/van-hon-van-dao/issues/56), icon vẽ tay đồng bộ, viền rõ và chữ tiếng Việt đủ dấu. Tránh khung quá dày lấn nội dung, chữ giả và hiệu ứng mờ bẩn.
 - Theo số tư thế, số khung và nhịp của từng issue. Khi đứng yên, nhân vật có thể thở nhẹ, tóc và áo chuyển động nhỏ. Hiệu ứng chiêu theo [#155](https://github.com/giathanh/van-hon-van-dao/issues/155) dùng tám khung.
 - Giữ nền đất mỗi bản đồ là một tranh liền. Thử parallax ở Vực Khởi Nguyên bằng lớp cảnh sẵn có theo [#222](https://github.com/giathanh/van-hon-van-dao/issues/222). Game xử lý chuyển động camera theo [#221](https://github.com/giathanh/van-hon-van-dao/issues/221), không vẽ sẵn độ phóng vào sprite.

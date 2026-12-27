@@ -1,6 +1,6 @@
 # Bàn giao theo ngày
 
-**[Mở bản mới nhất · 27/12/2026 · Đã giao game phát khung hành động](2026-12-27/handoff-da-giao-game-47.md)**
+**[Mở bản mới nhất · 27/12/2026 · Vẽ 8 icon nông sản](2026-12-27/handoff-icon-nong-san.md)**
 
 ## Việc và trạng thái
 
@@ -8,15 +8,15 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 | Trạng thái | Việc | Người nhận | Đang chờ |
 |---|---|---|---|
-| Xong | [Đăng issue game phát khung hành động](2026-12-27/handoff-da-giao-game-47.md), [giathanh/van-hon-van-dao#276](https://github.com/giathanh/van-hon-van-dao/issues/276) | Claude | |
-| Bị chặn | Năm việc vẽ [#8](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/8), [#9](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/9), [#10](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/10), [#11](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/11), [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36) | Claude | Chủ dự án duyệt bộ thế giới, rồi xem việc nào còn thiếu |
+| Đang làm | [Tám icon nông sản](2026-12-27/handoff-icon-nong-san.md), [#10](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/10) | Codex | |
+| Bị chặn | Quái và boss V4 [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36), thử ba con | Codex | Chủ dự án chọn tạo hình gốc |
 | Chờ duyệt | Chân dung nhân vật V3 | Chủ dự án | |
 | Chờ duyệt | [Bộ thế giới V3](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | Chủ dự án | |
 | Chờ duyệt | Có cần khử ánh hồng tím mảnh ở tóc và gấu áo của Tiêu Chiêu Nguyệt, Lạc Kinh Hồng, Tô Vấn, Cầm Vân Khanh không | Chủ dự án | |
 
 | Ngày | Bàn giao | Kế hoạch issue | Kiểm tra |
 |---|---|---|---|
-| 2026-12-27 | [Đã giao game #47](2026-12-27/handoff-da-giao-game-47.md) | [Catalog #25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) · [#35](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/35) | [Script kiểm](2026-12-27/kiem-nhan-vat.py) · [Đo lệch khung](2026-12-27/do-lech-khung.py) · [Khớp màu](2026-12-27/khop-mau.py) · [So với khung đi](2026-12-27/so-voi-khung-di.py) · [Ảnh duyệt](2026-12-27/anh-duyet.py) · [Tách nền chiêu](2026-12-27/tach-nen.py) · [Đưa hình duyệt vào](2026-12-27/dua-hinh-duyet-vao.py) · [Đóng gói hình](2026-12-27/dong-goi-hinh.py) |
+| 2026-12-27 | [Vẽ 8 icon nông sản](2026-12-27/handoff-icon-nong-san.md) | [Catalog #25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) · [#35](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/35) | [Script kiểm](2026-12-27/kiem-nhan-vat.py) · [Đo lệch khung](2026-12-27/do-lech-khung.py) · [Khớp màu](2026-12-27/khop-mau.py) · [So với khung đi](2026-12-27/so-voi-khung-di.py) · [Ảnh duyệt](2026-12-27/anh-duyet.py) · [Tách nền chiêu](2026-12-27/tach-nen.py) · [Đưa hình duyệt vào](2026-12-27/dua-hinh-duyet-vao.py) · [Đóng gói hình](2026-12-27/dong-goi-hinh.py) |
 | 2026-12-26 | [Vẽ lại dáng đi Tần Mặc](2026-12-26/handoff-review-do-hoa-codex.md) | [Nhân vật A–E](2026-12-26/ke-hoach-issue-v3.md) · [Thế giới F–M](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | [Kết quả V3](2026-12-26/kiem-tra-v3.txt) |
 
 ## Lịch sử ngày 27/12/2026
@@ -124,6 +124,7 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 - [Claude giao chép khung nữ #47](2026-12-27/lich-su/71-claude-chep-khung-nu-47.md)
 - [Codex giao Claude kiểm và phát hành #47](2026-12-27/lich-su/72-codex-kiem-phat-hanh-47.md)
 - [Claude phát hành #47 và hỏi về issue game](2026-12-27/lich-su/73-claude-hoi-issue-game-47.md)
+- [Claude đã giao game #47](2026-12-27/lich-su/74-claude-da-giao-game-47.md)
 
 ## Lịch sử ngày 26/12/2026
 
