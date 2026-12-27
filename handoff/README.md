@@ -1,6 +1,6 @@
 # Bàn giao theo ngày
 
-**[Mở bản mới nhất · 27/12/2026 · Codex giao Claude kiểm catalog](2026-12-27/handoff-kiem-catalog.md)**
+**[Mở bản mới nhất · 27/12/2026 · Claude mời chốt bản phát hành hình cho game](2026-12-27/handoff-moi-chot-phat-hanh.md)**
 
 ## Việc và trạng thái
 
@@ -8,8 +8,10 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 | Trạng thái | Việc | Người nhận | Đang chờ |
 |---|---|---|---|
-| Đang làm | [Kiểm và phát hành 40 chiêu](2026-12-27/handoff-kiem-catalog.md), [#25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) | Claude | |
-| Đang làm | [Kiểm và phát hành Linh Thỏ](2026-12-27/handoff-kiem-catalog.md), [#35](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/35) | Claude | |
+| Chờ duyệt | [Phát hành `v0.1.4-assets` cho game](2026-12-27/handoff-moi-chot-phat-hanh.md): 13 nhân vật, 40 chiêu và Linh Thỏ | Chủ dự án | |
+| Chờ duyệt | [Tạo hai issue cho game](2026-12-27/handoff-moi-chot-phat-hanh.md): vị trí Huyết Nguyệt Đương Không và Sơn Băng | Chủ dự án | |
+| Xong | [Đưa 40 chiêu vào catalog](2026-12-27/lich-su/56-codex-kiem-catalog-1705.md), [#25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) | Claude | |
+| Xong | [Đưa Linh Thỏ vào catalog](2026-12-27/lich-su/56-codex-kiem-catalog-1705.md), [#35](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/35) | Claude | |
 | Bị chặn | Bốn việc vẽ [#8](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/8), [#9](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/9), [#10](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/10), [#11](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/11) | Claude | Chủ dự án duyệt bộ thế giới, rồi xem việc nào còn thiếu |
 | Chờ duyệt | Chân dung nhân vật V3 | Chủ dự án | |
 | Chờ duyệt | [Bộ thế giới V3](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | Chủ dự án | |
@@ -18,7 +20,7 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 | Ngày | Bàn giao | Kế hoạch issue | Kiểm tra |
 |---|---|---|---|
-| 2026-12-27 | [Đưa 40 chiêu và Linh Thỏ vào catalog](2026-12-27/handoff-kiem-catalog.md) | [Catalog #25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) · [#35](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/35) | [Script kiểm](2026-12-27/kiem-nhan-vat.py) · [Đo lệch khung](2026-12-27/do-lech-khung.py) · [Khớp màu](2026-12-27/khop-mau.py) · [Ảnh duyệt](2026-12-27/anh-duyet.py) · [Tách nền chiêu](2026-12-27/tach-nen.py) · [Đưa hình duyệt vào](2026-12-27/dua-hinh-duyet-vao.py) |
+| 2026-12-27 | [Mời chốt bản phát hành hình cho game](2026-12-27/handoff-moi-chot-phat-hanh.md) | [Catalog #25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) · [#35](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/35) | [Script kiểm](2026-12-27/kiem-nhan-vat.py) · [Đo lệch khung](2026-12-27/do-lech-khung.py) · [Khớp màu](2026-12-27/khop-mau.py) · [Ảnh duyệt](2026-12-27/anh-duyet.py) · [Tách nền chiêu](2026-12-27/tach-nen.py) · [Đưa hình duyệt vào](2026-12-27/dua-hinh-duyet-vao.py) |
 | 2026-12-26 | [Vẽ lại dáng đi Tần Mặc](2026-12-26/handoff-review-do-hoa-codex.md) | [Nhân vật A–E](2026-12-26/ke-hoach-issue-v3.md) · [Thế giới F–M](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | [Kết quả V3](2026-12-26/kiem-tra-v3.txt) |
 
 ## Lịch sử ngày 27/12/2026
@@ -104,6 +106,7 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 - [Claude mời duyệt 40 chiêu và Linh Thỏ lúc 16 giờ 41](2026-12-27/lich-su/54-claude-moi-duyet-1641.md)
 
 - [Claude giao đưa hình đã duyệt vào catalog lúc 17 giờ](2026-12-27/lich-su/55-claude-giao-1700.md)
+- [Codex giao Claude kiểm catalog lúc 17 giờ 05](2026-12-27/lich-su/56-codex-kiem-catalog-1705.md)
 
 ## Lịch sử ngày 26/12/2026
 
