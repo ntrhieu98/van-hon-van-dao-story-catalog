@@ -1,6 +1,6 @@
 # Bàn giao theo ngày
 
-**[Mở bản mới nhất · 27/12/2026 · Đã phát hành hình v0.1.4 cho game](2026-12-27/handoff-da-phat-hanh-v014.md)**
+**[Mở bản mới nhất · 27/12/2026 · Claude mời chủ dự án duyệt người chơi nữ và nam V4](2026-12-27/handoff-moi-duyet-47-48.md)**
 
 ## Việc và trạng thái
 
@@ -8,18 +8,17 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 | Trạng thái | Việc | Người nhận | Đang chờ |
 |---|---|---|---|
-| Xong | [Phát hành `v0.1.4-assets` cho game](2026-12-27/handoff-da-phat-hanh-v014.md) | Claude | |
-| Xong | [Tạo hai issue cho game](2026-12-27/handoff-da-phat-hanh-v014.md): [#261](https://github.com/giathanh/van-hon-van-dao/issues/261), [#262](https://github.com/giathanh/van-hon-van-dao/issues/262) | Claude | |
-| Xong | [Tạo issue cho game: đo lại lớp trang phục của hai người chơi](2026-12-27/handoff-da-phat-hanh-v014.md#cần-biết), [#263](https://github.com/giathanh/van-hon-van-dao/issues/263) | Claude | |
-| Bị chặn | Bốn việc vẽ [#8](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/8), [#9](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/9), [#10](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/10), [#11](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/11) | Claude | Chủ dự án duyệt bộ thế giới, rồi xem việc nào còn thiếu |
+| Chờ duyệt | [8 khung hành động của người chơi nữ, và giày giữ trắng hay sửa sang màu kem](2026-12-27/handoff-moi-duyet-47-48.md), [#47](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/47) | Chủ dự án | |
+| Chờ duyệt | [Tạo hình nam V4](2026-12-27/handoff-moi-duyet-47-48.md), [#48](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/48) | Chủ dự án | |
+| Bị chặn | Phát hành khung hành động của người chơi nam và nữ cho game, [#47](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/47) | Claude | Chủ dự án duyệt người chơi nữ |
+| Bị chặn | Năm việc vẽ [#8](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/8), [#9](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/9), [#10](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/10), [#11](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/11), [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36) | Claude | Chủ dự án duyệt bộ thế giới, rồi xem việc nào còn thiếu |
 | Chờ duyệt | Chân dung nhân vật V3 | Chủ dự án | |
 | Chờ duyệt | [Bộ thế giới V3](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | Chủ dự án | |
-| Chờ duyệt | Đóng [#17](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17) sau khi bộ nhân vật đã phát hành, và đóng hay giữ [#12](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/12), [#13](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/13) | Chủ dự án | |
 | Chờ duyệt | Có cần khử ánh hồng tím mảnh ở tóc và gấu áo của Tiêu Chiêu Nguyệt, Lạc Kinh Hồng, Tô Vấn, Cầm Vân Khanh không | Chủ dự án | |
 
 | Ngày | Bàn giao | Kế hoạch issue | Kiểm tra |
 |---|---|---|---|
-| 2026-12-27 | [Đã phát hành hình v0.1.4 cho game](2026-12-27/handoff-da-phat-hanh-v014.md) | [Catalog #25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) · [#35](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/35) | [Script kiểm](2026-12-27/kiem-nhan-vat.py) · [Đo lệch khung](2026-12-27/do-lech-khung.py) · [Khớp màu](2026-12-27/khop-mau.py) · [Ảnh duyệt](2026-12-27/anh-duyet.py) · [Tách nền chiêu](2026-12-27/tach-nen.py) · [Đưa hình duyệt vào](2026-12-27/dua-hinh-duyet-vao.py) · [Đóng gói hình](2026-12-27/dong-goi-hinh.py) |
+| 2026-12-27 | [Mời duyệt #47 và #48](2026-12-27/handoff-moi-duyet-47-48.md) | [Catalog #25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) · [#35](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/35) | [Script kiểm](2026-12-27/kiem-nhan-vat.py) · [Đo lệch khung](2026-12-27/do-lech-khung.py) · [Khớp màu](2026-12-27/khop-mau.py) · [So với khung đi](2026-12-27/so-voi-khung-di.py) · [Ảnh duyệt](2026-12-27/anh-duyet.py) · [Tách nền chiêu](2026-12-27/tach-nen.py) · [Đưa hình duyệt vào](2026-12-27/dua-hinh-duyet-vao.py) · [Đóng gói hình](2026-12-27/dong-goi-hinh.py) |
 | 2026-12-26 | [Vẽ lại dáng đi Tần Mặc](2026-12-26/handoff-review-do-hoa-codex.md) | [Nhân vật A–E](2026-12-26/ke-hoach-issue-v3.md) · [Thế giới F–M](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | [Kết quả V3](2026-12-26/kiem-tra-v3.txt) |
 
 ## Lịch sử ngày 27/12/2026
@@ -107,6 +106,22 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 - [Claude giao đưa hình đã duyệt vào catalog lúc 17 giờ](2026-12-27/lich-su/55-claude-giao-1700.md)
 - [Codex giao Claude kiểm catalog lúc 17 giờ 05](2026-12-27/lich-su/56-codex-kiem-catalog-1705.md)
 - [Claude mời chốt bản phát hành lúc 17 giờ 09](2026-12-27/lich-su/57-claude-moi-chot-1709.md)
+- [Claude phát hành hình v0.1.4 cho game lúc 17 giờ 18](2026-12-27/lich-su/58-claude-da-phat-hanh-1718.md)
+
+- [Claude giao vẽ hành động lúc 17 giờ 30](2026-12-27/lich-su/59-claude-hanh-dong-1730.md)
+- [Codex giao Claude kiểm 16 khung hành động lúc 17 giờ 32](2026-12-27/lich-su/60-codex-kiem-hanh-dong-1732.md)
+
+- [Claude giao sửa giày và trang phục lúc 17 giờ 40](2026-12-27/lich-su/61-claude-sua-giay-1740.md)
+
+- [Codex giao kiểm trang phục #47 bản 2](2026-12-27/lich-su/62-codex-kiem-giay-47.md)
+- [Codex giao Claude kiểm nam V4 và #47](2026-12-27/lich-su/63-codex-kiem-v4-nam.md)
+- [Claude giao sửa nữ #47 và nam V4](2026-12-27/lich-su/64-claude-sua-nu-47.md)
+- [Codex giao Claude kiểm #47 và #48](2026-12-27/lich-su/65-codex-kiem-47-48.md)
+- [Claude giao chỉnh màu #47 và #48](2026-12-27/lich-su/66-claude-sua-mau-47-48.md)
+- [Codex giao Claude kiểm nữ bản 4 và nam V4 bản 3](2026-12-27/lich-su/67-codex-kiem-mau-47-48.md)
+
+- [Claude giao sửa mắt, ống chân nữ và tóc, tay áo nam](2026-12-27/lich-su/68-claude-sua-net-47-48.md)
+- [Codex giao Claude kiểm nữ bản 5 và nam V4 bản 4](2026-12-27/lich-su/69-codex-kiem-net-47-48.md)
 
 ## Lịch sử ngày 26/12/2026
 

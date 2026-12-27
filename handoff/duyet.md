@@ -83,3 +83,8 @@ Nhân vật, ngày 27/12/2026. Khung hành động của năm người đợt 1 
 - `assets/imagegen/chieu/bat-mon-kim-toa-?.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `bat-mon-kim-toa-2`
 - `assets/imagegen/quai/mob-rabbit-*.webp` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `linh-tho-2`
 - `assets/imagegen/sheets/quai/mob-rabbit-*.png` · 27/12/2026 · "duyệt hết 40 chiêu và Linh Thỏ" · bản `linh-tho-2`
+
+Khung ra đòn và thi pháp của người chơi nam, [#47](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/47).
+
+- `assets/imagegen/sheets/characters/frames/cast-char-*.png` · 27/12/2026 · "ok", trả lời câu "Có duyệt 8 khung của người chơi nam không?" · bản `hanh-dong-mac-dinh-2`
+- `assets/imagegen/sheets/characters/nhan-vat/hanh-dong-char.png` · 27/12/2026 · "ok", trả lời câu "Có duyệt 8 khung của người chơi nam không?" · bản `hanh-dong-mac-dinh-2`
