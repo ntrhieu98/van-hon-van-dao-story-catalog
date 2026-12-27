@@ -10,7 +10,7 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 |---|---|---|---|
 | Xong | [Phát hành `v0.1.4-assets` cho game](2026-12-27/handoff-da-phat-hanh-v014.md) | Claude | |
 | Xong | [Tạo hai issue cho game](2026-12-27/handoff-da-phat-hanh-v014.md): [#261](https://github.com/giathanh/van-hon-van-dao/issues/261), [#262](https://github.com/giathanh/van-hon-van-dao/issues/262) | Claude | |
-| Chờ duyệt | [Tạo issue cho game: đo lại lớp trang phục của hai người chơi](2026-12-27/handoff-da-phat-hanh-v014.md#cần-biết) | Chủ dự án | |
+| Xong | [Tạo issue cho game: đo lại lớp trang phục của hai người chơi](2026-12-27/handoff-da-phat-hanh-v014.md#cần-biết), [#263](https://github.com/giathanh/van-hon-van-dao/issues/263) | Claude | |
 | Bị chặn | Bốn việc vẽ [#8](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/8), [#9](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/9), [#10](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/10), [#11](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/11) | Claude | Chủ dự án duyệt bộ thế giới, rồi xem việc nào còn thiếu |
 | Chờ duyệt | Chân dung nhân vật V3 | Chủ dự án | |
 | Chờ duyệt | [Bộ thế giới V3](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | Chủ dự án | |
