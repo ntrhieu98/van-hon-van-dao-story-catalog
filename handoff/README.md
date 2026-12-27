@@ -1,6 +1,6 @@
 # Bàn giao theo ngày
 
-**[Mở bản mới nhất · 27/12/2026 · Codex giao Claude · 10 giờ 49](2026-12-27/handoff-kiem-but-2.md)**
+**[Mở bản mới nhất · 27/12/2026 · Codex giao Claude · 16 giờ 32](2026-12-27/handoff-kiem-linh-tho.md)**
 
 ## Việc và trạng thái
 
@@ -8,7 +8,8 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 | Trạng thái | Việc | Người nhận | Đang chờ |
 |---|---|---|---|
-| Đang làm | [Kiểm Bát Môn Kim Tỏa 2 và Tinh La 2](2026-12-27/handoff-kiem-but-2.md), [#25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) | Claude | |
+| Đang làm | [Kiểm Linh Thỏ bản 1](2026-12-27/handoff-kiem-linh-tho.md), [#35](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/35) | Claude | |
+| Sẵn sàng | [Sửa khung 3 của Tinh La, chiêu cuối trong 40](2026-12-27/lich-su/50-claude-tinh-la-1631.md), [#25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) | Codex | |
 | Bị chặn | Bốn việc vẽ [#8](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/8), [#9](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/9), [#10](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/10), [#11](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/11) | Claude | Chủ dự án duyệt bộ thế giới, rồi xem việc nào còn thiếu |
 | Chờ duyệt | Chân dung nhân vật V3 | Chủ dự án | |
 | Chờ duyệt | [Bộ thế giới V3](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | Chủ dự án | |
@@ -17,7 +18,7 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 | Ngày | Bàn giao | Kế hoạch issue | Kiểm tra |
 |---|---|---|---|
-| 2026-12-27 | [Kiểm hai chiêu Bút cuối #25](2026-12-27/handoff-kiem-but-2.md) | [Catalog #25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) | [Script kiểm](2026-12-27/kiem-nhan-vat.py) · [Đo lệch khung](2026-12-27/do-lech-khung.py) · [Khớp màu](2026-12-27/khop-mau.py) · [Ảnh duyệt](2026-12-27/anh-duyet.py) · [Tách nền chiêu](2026-12-27/tach-nen.py) |
+| 2026-12-27 | [Kiểm Linh Thỏ #35](2026-12-27/handoff-kiem-linh-tho.md) | [Catalog #25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) | [Script kiểm](2026-12-27/kiem-nhan-vat.py) · [Đo lệch khung](2026-12-27/do-lech-khung.py) · [Khớp màu](2026-12-27/khop-mau.py) · [Ảnh duyệt](2026-12-27/anh-duyet.py) · [Tách nền chiêu](2026-12-27/tach-nen.py) |
 | 2026-12-26 | [Vẽ lại dáng đi Tần Mặc](2026-12-26/handoff-review-do-hoa-codex.md) | [Nhân vật A–E](2026-12-26/ke-hoach-issue-v3.md) · [Thế giới F–M](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | [Kết quả V3](2026-12-26/kiem-tra-v3.txt) |
 
 ## Lịch sử ngày 27/12/2026
@@ -94,6 +95,8 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 - [Codex giao Claude kiểm 14 bản thử cuối lúc 10 giờ 40](2026-12-27/lich-su/47-codex-kiem-but-1040.md)
 
 - [Claude giao sửa hai chiêu Bút lúc 10 giờ 45](2026-12-27/lich-su/48-claude-giao-1045.md)
+- [Codex giao Claude kiểm hai chiêu Bút cuối lúc 10 giờ 49](2026-12-27/lich-su/49-codex-kiem-but-2-1049.md)
+- [Claude giao sửa Tinh La lúc 16 giờ 31](2026-12-27/lich-su/50-claude-tinh-la-1631.md)
 
 ## Lịch sử ngày 26/12/2026
 
