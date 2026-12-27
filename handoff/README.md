@@ -1,6 +1,6 @@
 # Bàn giao theo ngày
 
-**[Mở bản mới nhất · 27/12/2026 · Codex giao Claude · 07 giờ 59](2026-12-27/handoff-13-nhan-vat.md)**
+**[Mở bản mới nhất · 27/12/2026 · Claude giao Codex · 09 giờ 06](2026-12-27/handoff-13-nhan-vat.md)**
 
 ## Việc và trạng thái
 
@@ -8,17 +8,18 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 | Trạng thái | Việc | Người nhận | Đang chờ |
 |---|---|---|---|
-| Đang làm | [Kiểm Lưu Vân Thứ 5 và ba chiêu Kiếm Q/W/E](2026-12-27/handoff-13-nhan-vat.md), [#25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) | Claude | |
-| Bị chặn | 34 hiệu ứng của bảy vũ khí còn lại, [#25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) | Codex | Bộ Kiếm đạt, rồi làm từng vũ khí |
-| Sẵn sàng | [Đưa hình 13 nhân vật đã duyệt vào bộ đang dùng](2026-12-27/thay-bo-nhan-vat.md), [#17](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17) | Codex | |
+| Đang làm | [Sửa sáu chiêu Kiếm và Đao, vẽ năm chiêu Trượng](2026-12-27/handoff-13-nhan-vat.md), [#25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) | Codex | |
+| Bị chặn | 25 hiệu ứng của Quyền, Cung, Quạt, Thương, Bút, [#25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) | Codex | Bộ Trượng đạt, rồi làm từng vũ khí |
+| Xong | Thay bộ 13 nhân vật, [#17](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17) | Claude | |
 | Bị chặn | Bốn việc vẽ [#8](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/8), [#9](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/9), [#10](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/10), [#11](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/11) | Claude | Chủ dự án duyệt bộ thế giới, rồi xem việc nào còn thiếu |
 | Chờ duyệt | Chân dung nhân vật V3 | Chủ dự án | |
 | Chờ duyệt | [Bộ thế giới V3](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | Chủ dự án | |
-| Chờ duyệt | Đóng hay giữ [#12](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/12) và [#13](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/13) | Chủ dự án | |
+| Chờ duyệt | Đóng [#17](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17) sau khi bộ nhân vật đã phát hành, và đóng hay giữ [#12](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/12), [#13](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/13) | Chủ dự án | |
+| Chờ duyệt | Có cần khử ánh hồng tím mảnh ở tóc và gấu áo của Tiêu Chiêu Nguyệt, Lạc Kinh Hồng, Tô Vấn, Cầm Vân Khanh không | Chủ dự án | |
 
 | Ngày | Bàn giao | Kế hoạch issue | Kiểm tra |
 |---|---|---|---|
-| 2026-12-27 | [Bộ chiêu Kiếm #25](2026-12-27/handoff-13-nhan-vat.md) | [Catalog #17](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17) | [Script kiểm](2026-12-27/kiem-nhan-vat.py) · [Đo lệch khung](2026-12-27/do-lech-khung.py) · [Khớp màu](2026-12-27/khop-mau.py) · [Ảnh duyệt](2026-12-27/anh-duyet.py) |
+| 2026-12-27 | [Chiêu Kiếm, Đao và Trượng #25](2026-12-27/handoff-13-nhan-vat.md) | [Catalog #25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) | [Script kiểm](2026-12-27/kiem-nhan-vat.py) · [Đo lệch khung](2026-12-27/do-lech-khung.py) · [Khớp màu](2026-12-27/khop-mau.py) · [Ảnh duyệt](2026-12-27/anh-duyet.py) · [Tách nền chiêu](2026-12-27/tach-nen.py) |
 | 2026-12-26 | [Vẽ lại dáng đi Tần Mặc](2026-12-26/handoff-review-do-hoa-codex.md) | [Nhân vật A–E](2026-12-26/ke-hoach-issue-v3.md) · [Thế giới F–M](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | [Kết quả V3](2026-12-26/kiem-tra-v3.txt) |
 
 ## Lịch sử ngày 27/12/2026
@@ -71,6 +72,10 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 - [Claude mời chủ dự án duyệt lúc 04 giờ 32](2026-12-27/lich-su/31-claude-moi-duyet-0432.md)
 
 - [Claude giao thêm lấp lánh và vẽ ba chiêu Kiếm lúc 07 giờ 53](2026-12-27/lich-su/32-claude-giao-kiem-0753.md)
+- [Codex giao Claude kiểm năm chiêu Kiếm lúc 07 giờ 59](2026-12-27/lich-su/33-codex-kiem-0759.md)
+
+- [Claude giao thay bộ và vẽ chiêu lúc 08 giờ 15](2026-12-27/lich-su/34-claude-thay-bo-0815.md)
+- [Codex giao Claude kiểm bộ đã thay và tám chiêu lúc 08 giờ 23](2026-12-27/lich-su/35-codex-da-thay-0823.md)
 
 ## Lịch sử ngày 26/12/2026
 
