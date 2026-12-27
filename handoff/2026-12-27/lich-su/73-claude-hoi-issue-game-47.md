@@ -1,3 +1,5 @@
+> Bản lưu. Xem [bàn giao hiện hành](../../README.md).
+
 # Đã phát hành khung hành động người chơi, #47 · 27/12/2026
 
 **Người nhận: Chủ dự án.**
@@ -23,6 +25,6 @@ Bạn chỉ cần trả lời một câu: **có đăng issue dưới đây cho g
 
 ## Còn chờ
 
-Các dòng `Chờ duyệt` ở [bảng trạng thái](../README.md#việc-và-trạng-thái). Tạo hình nam V4 [#48](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/48) đã duyệt, giữ ở `ban-thu/v4-nam-4/`, chưa làm chuyển động. Không ghi đè bản thử, hình đã phát hành hay các gói cũ.
+Các dòng `Chờ duyệt` ở [bảng trạng thái](../../README.md#việc-và-trạng-thái). Tạo hình nam V4 [#48](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/48) đã duyệt, giữ ở `ban-thu/v4-nam-4/`, chưa làm chuyển động. Không ghi đè bản thử, hình đã phát hành hay các gói cũ.
 
-[Bản giao kiểm và phát hành](lich-su/72-codex-kiem-phat-hanh-47.md)
+[Bản giao kiểm và phát hành](72-codex-kiem-phat-hanh-47.md)
