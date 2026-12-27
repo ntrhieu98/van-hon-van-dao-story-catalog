@@ -1,6 +1,6 @@
 # Bàn giao theo ngày
 
-**[Mở bản mới nhất · 27/12/2026 · Claude giao Codex · 07 giờ 53](2026-12-27/handoff-13-nhan-vat.md)**
+**[Mở bản mới nhất · 27/12/2026 · Codex giao Claude · 07 giờ 59](2026-12-27/handoff-13-nhan-vat.md)**
 
 ## Việc và trạng thái
 
@@ -8,10 +8,10 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 | Trạng thái | Việc | Người nhận | Đang chờ |
 |---|---|---|---|
-| Đang làm | [Lưu Vân Thứ và ba chiêu Kiếm còn lại](2026-12-27/handoff-13-nhan-vat.md), [#25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) | Codex | |
+| Đang làm | [Kiểm Lưu Vân Thứ 5 và ba chiêu Kiếm Q/W/E](2026-12-27/handoff-13-nhan-vat.md), [#25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) | Claude | |
 | Bị chặn | 34 hiệu ứng của bảy vũ khí còn lại, [#25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) | Codex | Bộ Kiếm đạt, rồi làm từng vũ khí |
-| Chờ duyệt | [Bước chân 13 người, dây câu và chi tiết đợt 3](2026-12-27/lich-su/31-claude-moi-duyet-0432.md#bốn-phần-cần-xem), [#17](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17) | Chủ dự án | Phần 1 đến 3 của bản mời duyệt |
-| Bị chặn | Thay hình đã duyệt của đợt 1, 2 và 3 vào bộ đang dùng | Codex | Chủ dự án duyệt phần 1 đến 3 |
+| Sẵn sàng | [Đưa hình 13 nhân vật đã duyệt vào bộ đang dùng](2026-12-27/thay-bo-nhan-vat.md), [#17](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17) | Codex | |
+| Chờ duyệt | [Khung hành động của Hạ Hầu Liệt, Tô Vấn và Cầm Vân Khanh](2026-12-27/thay-bo-nhan-vat.md#không-được-đưa-vào), [#17](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17) | Chủ dự án | |
 | Bị chặn | Bốn việc vẽ [#8](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/8), [#9](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/9), [#10](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/10), [#11](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/11) | Claude | Chủ dự án duyệt bộ thế giới, rồi xem việc nào còn thiếu |
 | Chờ duyệt | Chân dung nhân vật V3 | Chủ dự án | |
 | Chờ duyệt | [Bộ thế giới V3](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | Chủ dự án | |
@@ -70,6 +70,8 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 - [Codex giao Claude kiểm bốn chỗ sửa lúc 04 giờ 26](2026-12-27/lich-su/30-codex-bon-cho-sua-0426.md)
 
 - [Claude mời chủ dự án duyệt lúc 04 giờ 32](2026-12-27/lich-su/31-claude-moi-duyet-0432.md)
+
+- [Claude giao thêm lấp lánh và vẽ ba chiêu Kiếm lúc 07 giờ 53](2026-12-27/lich-su/32-claude-giao-kiem-0753.md)
 
 ## Lịch sử ngày 26/12/2026
 

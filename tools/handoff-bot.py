@@ -7,7 +7,7 @@ Two Orca automations, one per agent, run "due <agent>" as their precheck: exit 0
   reset                       forget the start counts, after a person has looked at why the bot stopped
   ship MESSAGE_FILE PATH...   commit the paths, open a pull request, merge it, return to main
 """
-import hashlib, json, os, re, shutil, subprocess, sys, time
+import fnmatch, hashlib, json, os, re, shutil, subprocess, sys, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -149,7 +149,7 @@ def problems(staged):
     approved = ROOT / 'handoff/duyet.md'
     prefixes = re.findall(r'^- `([^`]+)`', approved.read_text('utf-8'), re.M) if approved.exists() else []
     found = [f'{p}: picture not listed in handoff/duyet.md' for p in staged
-             if IMAGE.search(p) and not any(p == x or p.startswith(x.rstrip('/') + '/') for x in prefixes)]
+             if IMAGE.search(p) and not any(fnmatch.fnmatchcase(p, x) or p.startswith(x.rstrip('/') + '/') for x in prefixes)]
     added = [l for l in run('git', 'diff', '--cached', '-U0').splitlines() if l.startswith('+') and not l.startswith('+++')]
     return found + [f'private data: {l[:120]}' for l in added if PRIVATE.search(l)]
 
