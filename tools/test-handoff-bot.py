@@ -92,8 +92,10 @@ try:
         code, out = ship('handoff', path); assert code == 1 and why in out, out
         assert not git('diff', '--cached', '--name-only') and git('branch', '--show-current') == 'main\n'
     handoff('see /User' + 's/someone/x'); code, out = ship('handoff'); assert code == 1 and 'private data' in out, out
-    handoff('fine'); (repo / 'handoff/duyet.md').write_text('- `art/` yes\n'); (repo / 'other.txt').write_text('mine')
-    code, out = ship('handoff', 'art'); assert code == 0 and 'pull/1' in out, out
+    handoff('fine'); (repo / 'pics').mkdir(); (repo / 'pics/c.png').write_bytes(b'x')
+    (repo / 'handoff/duyet.md').write_text('- `art/b*.png` yes\n- `pics/` yes\n'); assert ship('handoff', 'art')[0] == 1, 'the pattern is for another picture'
+    (repo / 'handoff/duyet.md').write_text('- `art/a*.png` yes\n- `pics/` yes\n'); (repo / 'other.txt').write_text('mine')
+    code, out = ship('handoff', 'art', 'pics'); assert code == 0 and 'pull/1' in out, out
     assert git('branch', '--show-current') == 'main\n' and git('status', '--short') == '?? other.txt\n'
     assert 'art/a.png' in git('ls-tree', '-r', '--name-only', 'origin/main')
     print('OK')
