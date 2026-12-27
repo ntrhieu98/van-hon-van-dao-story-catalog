@@ -13,7 +13,7 @@ Chủ dự án trả lời "ok" cho [hai việc đã hỏi lúc 17 giờ 09](lic
 
 ## Cần biết
 
-- **Lớp trang phục của hai người chơi phải đo lại.** `design/tach-lop.py` của game dùng tọa độ đo trên hình cũ. Thử với hình mới thì vài lớp rơi sai chỗ: giày của người chơi nữ khi đi lên bị coi là áo, đai của người chơi nam mất ở khung trái 0. Ghi chú phát hành đã cảnh báo. Chưa có issue riêng cho việc này.
+- **Lớp trang phục của hai người chơi phải đo lại.** `design/tach-lop.py` của game dùng tọa độ đo trên hình cũ. Thử với hình mới thì vài lớp rơi sai chỗ: giày của người chơi nữ khi đi lên bị coi là áo, đai của người chơi nam mất ở khung trái 0. Ghi chú phát hành đã cảnh báo. Theo dõi ở [#263](https://github.com/giathanh/van-hon-van-dao/issues/263).
 - **Sáu sheet hành động gốc vẫn là bản cũ** trong gói, vì bản mới chưa được duyệt: `chudat`, `diepv`, `langhau`, `namcung`, `thanhthuy`, `tuyetvu`. Khung đã cắt của họ là bản mới.
 
 ## Đã kiểm
@@ -24,6 +24,6 @@ Trong bản sao của game tại `488b0bc`: tải gói và khớp mã, kiểm kh
 
 ## Còn chờ chủ dự án
 
-Các dòng `Chờ duyệt` ở [bảng trạng thái](../README.md#việc-và-trạng-thái). Nhắn "tạo issue trang phục" thì Claude đăng issue đo lại lớp trang phục ở repo game.
+Các dòng `Chờ duyệt` ở [bảng trạng thái](../README.md#việc-và-trạng-thái).
 
 Không ghi đè bản thử, bộ nhân vật đã phát hành, Tần Mặc, chân dung, `assets/muse/`, `world-v3/` hay hình trong game khi chưa có lệnh.
