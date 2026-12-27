@@ -2,19 +2,42 @@
 Ngày: 27/12/2026. Repo catalog: ntrhieu98/van-hon-van-dao-story-catalog. Repo game: giathanh/van-hon-van-dao, Phaser 4.3 + Colyseus 0.18 + Express 5 + PostgreSQL, TypeScript/Vite.
 Nguyên tắc chung: art/code/tên gốc; game/film tham chiếu chỉ cảm hứng cơ chế/phong cách, không sao chép asset/nhân vật. Không ghi đè bản đã duyệt; bản thử đặt tên riêng, chờ chủ dự án chốt mới thay bản chính. Báo cáo số thật: file gốc, biến thể, khung đạt/chưa đạt. Không thổi điểm.
 
-Định hướng hiện đại, bỏ cảm giác tối cổ: palette ngọc sáng/kem/vàng ấm, tương phản rõ, nhân vật đọc được ở cỡ nhỏ; splash guofeng sắc nét, gameplay pixel sạch ít nhiễu; UI gỗ ngọc theo bộ khung game đang dùng (issue game #56), bo góc, icon vẽ tay cùng bộ với khung gỗ ngọc, viền rõ, đọc được ở cỡ nhỏ, typography hiện đại tiếng Việt; ánh sáng động, sương/parallax, particle skill rõ hình, chuyển cảnh mượt, camera bám mềm có zoom nhẹ khi tung chiêu lớn; animation 8–12 khung cho hành động quan trọng, idle thở/tóc/áo chuyển động nhẹ; map nhiều lớp cây/nước/kiến trúc, điểm sáng dẫn đường, minimap/quest tracker gọn. Tránh: màu xám đục, khung quá dày lấn nội dung, chữ giả, hiệu ứng mờ bẩn, UI chật kiểu game web cũ.
+### Định hướng mỹ thuật
+
+- Dùng màu ngọc sáng, kem và vàng ấm. Giữ tương phản rõ ở cỡ nhỏ, splash guofeng sắc nét và pixel art gameplay ít nhiễu.
+- Giữ UI gỗ ngọc bo góc theo [#56](https://github.com/giathanh/van-hon-van-dao/issues/56), icon vẽ tay đồng bộ, viền rõ và chữ tiếng Việt đủ dấu. Tránh khung quá dày lấn nội dung, chữ giả và hiệu ứng mờ bẩn.
+- Theo số tư thế, số khung và nhịp của từng issue. Khi đứng yên, nhân vật có thể thở nhẹ, tóc và áo chuyển động nhỏ. Hiệu ứng chiêu theo [#155](https://github.com/giathanh/van-hon-van-dao/issues/155) dùng tám khung.
+- Giữ nền đất mỗi bản đồ là một tranh liền. Thử parallax ở Vực Khởi Nguyên bằng lớp cảnh sẵn có theo [#222](https://github.com/giathanh/van-hon-van-dao/issues/222). Game xử lý chuyển động camera theo [#221](https://github.com/giathanh/van-hon-van-dao/issues/221), không vẽ sẵn độ phóng vào sprite.
 
 ## PROMPT CHO CLAUDE CODE — UPGRADE GAME
 
-Bạn là agent nâng cấp client/server Vạn Hồn Vấn Đạo. Trước khi sửa: đọc README/AGENTS/docs, kiểm tra git status, chạy mốc test/build hiện tại và báo cáo. Không đổi engine, không chuyển Unreal/Flutter; giữ Phaser + Colyseus, hướng web/PWA trước, Capacitor khi cần store.
+Trong repo catalog, chỉ đọc source game để đối chiếu theo [AGENTS.md](../../AGENTS.md). Mọi thay đổi code thực hiện ở repo game theo issue được giao. Đọc nội dung, bình luận, trạng thái và điều kiện mở chặn mới nhất trước khi bắt đầu. Mỗi lượt chỉ xử lý phạm vi issue được giao.
 
-Mục tiêu đợt này, theo thứ tự:
-1. Chuẩn hóa atlas/anchor: script cắt sheet theo bounding-box/component, chuẩn chiều cao nhân vật/đường chân/anchor vũ khí, xuất atlas WebP theo map/chương, manifest version, kiểm tra viền hồng/trùng/hỏng ảnh. Mục tiêu giảm tải public hiện khoảng 72MB bằng tải lười theo map.
-2. Animation: state machine idle/walk/attack/cast/hurt/death, nhịp khung theo issue, blend chuyển trạng thái, không trượt chân, dừng ở khung đứng.
-3. Đồ họa sâu: bóng tiếp đất mềm, depth sort theo y, vật che trước/sau, parallax/sương, tint ánh sáng theo map/giờ, particle skill/FX blend screen, rung màn hình nhẹ khi trúng đòn lớn. Có mức đồ họa thấp/trung/cao cho mobile yếu.
-4. Map: autotile đường/nước/viền, collision, lớp trang trí, điểm spawn/NPC/quái từ dữ liệu catalog, không hard-code rải rác.
-5. UI: tách panel/nút/icon 9-slice, font tiếng Việt đúng dấu, responsive mobile, HUD không che nhân vật, trạng thái loading/lỗi/mất mạng.
-6. Hiệu năng/mạng: object pooling particle/damage text, giới hạn entity hiển thị, nội suy vị trí Colyseus, server quyết định tiến độ/thưởng/cảnh giới/vật phẩm, client chỉ gửi ý định. Chống gian lận cơ bản, rate limit.
-7. Kiểm chứng: typecheck, test, build, chụp màn hình PC/mobile, FPS và dung lượng tải trang đầu. Báo cáo trước/sau bằng số thật, liệt kê phần chưa làm. Không deploy public, không push, không đổi host khi chưa được chủ dự án duyệt.
+### Các issue nâng cấp ngày 27/12/2026
 
-Quy tắc làm việc: thay đổi nhỏ theo từng mục, commit/PR draft riêng nếu được yêu cầu, không xóa asset cũ, không ghi đè sheet đã duyệt. Khi asset thiếu, dùng placeholder ghi rõ và tạo issue, không tự bịa là đã đủ.
+| Issue game | Phạm vi và cách kiểm |
+|---|---|
+| [#220](https://github.com/giathanh/van-hon-van-dao/issues/220) Đo hiệu năng | Nên đo trước thay đổi đồ họa. Chạy bản build thật với cache trống, ghi lượng tải và số tệp ở màn đăng nhập, Sương Khẩu và Thiên Phong Sơn. Đo thời gian vào chơi và FPS khi đứng yên, đánh quái. Lưu lệnh đo và bảng kết quả theo issue. Không dùng dung lượng toàn bộ kho ảnh làm lượng tải lần đầu. |
+| [#221](https://github.com/giathanh/van-hon-van-dao/issues/221) Camera | Chỉ phóng khi chính người chơi tung chiêu lớn đủ điều kiện. Tối đa 6% trong tổng cộng 0,5 giây, không cộng dồn. Tắt khi giảm chuyển động, hiệu ứng gọn hoặc có cảnh báo boss. Kiểm trả camera về mức 1, điểm chạm và mép hình. |
+| [#222](https://github.com/giathanh/van-hon-van-dao/issues/222) Chiều sâu bản đồ | Chỉ thử ở `dapthien`. Dùng lại mây, sao và đảo bay. Lớp xa trôi chậm hơn, lớp gần nhanh hơn mặt đất. Giữ vị trí cổng, vật cản và nhân vật. Kiểm bốn mép, chế độ giảm chuyển động, FPS và clip cùng đường đi. |
+| [#223](https://github.com/giathanh/van-hon-van-dao/issues/223) Cài lên màn hình chính | Chờ chủ dự án ghi địa chỉ HTTPS trong bình luận issue. Dùng logo hiện có cho icon 192×192, 512×512 và bản chừa lề cho Android. Kiểm Android Chrome và iPhone Safari, giữ cách mở toàn màn hình cũ. Không thêm chơi ngoại tuyến hoặc tải trước kho hình. |
+| [#155](https://github.com/giathanh/van-hon-van-dao/issues/155) Hiệu ứng chiêu, [#45](https://github.com/giathanh/van-hon-van-dao/issues/45) Phong cách, [#46](https://github.com/giathanh/van-hon-van-dao/issues/46) Animation | Chờ hình được chủ dự án duyệt và phát hành. Xem mục "Liên quan đến repo game" trong [prompt Codex](PROMPT-CODEX-VE-BO-SUNG-ASSET.md). |
+
+### Đã có trong game, không làm lại
+
+Đối chiếu bằng cách đọc code `main` tại commit `ac9952d`, chưa chạy game. Kiểm lại nếu `main` đã đổi. Phần nào cần sửa thì tạo issue riêng.
+
+- **Hình:** atlas WebP nạp và giải phóng theo bản đồ, test kiểm viền và vị trí chân.
+- **Chuyển động:** đứng, đi, đánh, ra chiêu, trúng đòn và chết trong `poses.ts`.
+- **Đồ họa:** bóng đổ, xếp lớp theo chiều dọc, ánh sáng theo giờ, thời tiết, rung màn hình, ba mức hiệu ứng tự động, đầy đủ và gọn.
+- **Bản đồ:** nền vẽ liền, vật chặn đường, vị trí NPC và quái ở `src/server/world.ts`. Không ghép lại bằng autotile, không chuyển dữ liệu này sang catalog.
+- **UI:** khung gỗ ngọc co giãn, font tiếng Việt, bố cục điện thoại ngang, báo mất kết nối.
+- **Mạng:** làm mượt vị trí, server quyết định kết quả, giới hạn đăng nhập, chat và tốc độ di chuyển.
+
+Chỉ dùng lại đối tượng cho tia sáng và số sát thương (object pooling) khi số đo của #220 cho thấy chúng gây giật.
+
+### Kiểm chứng trong repo game
+
+- Đọc README, AGENTS và tài liệu liên quan. Kiểm tra trạng thái Git, ghi kết quả typecheck, test và build trước và sau thay đổi. Giữ Phaser và Colyseus.
+- Theo đầy đủ tiêu chí của từng issue. Với [#220](https://github.com/giathanh/van-hon-van-dao/issues/220), [#221](https://github.com/giathanh/van-hon-van-dao/issues/221) và [#222](https://github.com/giathanh/van-hon-van-dao/issues/222), kiểm trên PC và màn hình ngang 812×375. Ghi rõ máy thật hay giả lập, phần chưa kiểm và bằng chứng cần thiết. Không tự triển khai công khai, đẩy code hoặc đổi host.
+- Khi thiếu hình, đối chiếu [bàn giao catalog](../../handoff/README.md) và các issue đã có. Giữ nguyên tài sản đã duyệt. Không tự đưa bản thử vào game.

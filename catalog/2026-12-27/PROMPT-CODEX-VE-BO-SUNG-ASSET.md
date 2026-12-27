@@ -2,7 +2,12 @@
 Ngày: 27/12/2026. Repo catalog: ntrhieu98/van-hon-van-dao-story-catalog. Repo game: giathanh/van-hon-van-dao, Phaser 4.3 + Colyseus 0.18 + Express 5 + PostgreSQL, TypeScript/Vite.
 Nguyên tắc chung: art/code/tên gốc; game/film tham chiếu chỉ cảm hứng cơ chế/phong cách, không sao chép asset/nhân vật. Không ghi đè bản đã duyệt; bản thử đặt tên riêng, chờ chủ dự án chốt mới thay bản chính. Báo cáo số thật: file gốc, biến thể, khung đạt/chưa đạt. Không thổi điểm.
 
-Định hướng hiện đại, bỏ cảm giác tối cổ: palette ngọc sáng/kem/vàng ấm, tương phản rõ, nhân vật đọc được ở cỡ nhỏ; splash guofeng sắc nét, gameplay pixel sạch ít nhiễu; UI gỗ ngọc theo bộ khung game đang dùng (issue game #56), bo góc, icon vẽ tay cùng bộ với khung gỗ ngọc, viền rõ, đọc được ở cỡ nhỏ, typography hiện đại tiếng Việt; ánh sáng động, sương/parallax, particle skill rõ hình, chuyển cảnh mượt, camera bám mềm có zoom nhẹ khi tung chiêu lớn; có thể dùng 8–12 khung cho hành động quan trọng nếu issue và bàn giao chưa quy định, idle thở/tóc/áo chuyển động nhẹ; map nhiều lớp cây/nước/kiến trúc, điểm sáng dẫn đường, minimap/quest tracker gọn. Tránh: màu xám đục, khung quá dày lấn nội dung, chữ giả, hiệu ứng mờ bẩn, UI chật kiểu game web cũ.
+### Định hướng mỹ thuật
+
+- Dùng màu ngọc sáng, kem và vàng ấm. Giữ tương phản rõ ở cỡ nhỏ, splash guofeng sắc nét và pixel art gameplay ít nhiễu.
+- Giữ UI gỗ ngọc bo góc theo [#56](https://github.com/giathanh/van-hon-van-dao/issues/56), icon vẽ tay đồng bộ, viền rõ và chữ tiếng Việt đủ dấu. Tránh khung quá dày lấn nội dung, chữ giả và hiệu ứng mờ bẩn.
+- Theo số tư thế, số khung và nhịp của từng issue. Khi đứng yên, nhân vật có thể thở nhẹ, tóc và áo chuyển động nhỏ. Hiệu ứng chiêu theo [#155](https://github.com/giathanh/van-hon-van-dao/issues/155) dùng tám khung.
+- Giữ nền đất mỗi bản đồ là một tranh liền. Thử parallax ở Vực Khởi Nguyên bằng lớp cảnh sẵn có theo [#222](https://github.com/giathanh/van-hon-van-dao/issues/222). Game xử lý chuyển động camera theo [#221](https://github.com/giathanh/van-hon-van-dao/issues/221), không vẽ sẵn độ phóng vào sprite.
 
 ## PROMPT CHO CODEX — VẼ BỔ SUNG ASSET
 
@@ -23,6 +28,11 @@ Nguyên tắc chung: art/code/tên gốc; game/film tham chiếu chỉ cảm h�
 | [#25 Hiệu ứng 40 chiêu](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) | 38 chiêu đã qua vòng kiểm. Claude đang kiểm Bát Môn Kim Tỏa 2 và Tinh La 2. Chỉ sửa phần được giao lại. |
 | [#17 Nhân vật V3](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17) | Bộ 13 nhân vật đã phát hành, chờ chủ dự án quyết định đóng issue. |
 | [#8 Tranh lớn](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/8), [#9 NPC](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/9), [#10 Thú và vật phẩm](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/10), [#11 UI](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/11) | Chờ duyệt thế giới V3 rồi rà lại phần còn thiếu. |
+
+### Liên quan đến repo game
+
+- Game [#45](https://github.com/giathanh/van-hon-van-dao/issues/45) chờ catalog #17 và #35. Game [#46](https://github.com/giathanh/van-hon-van-dao/issues/46) chờ catalog [#13](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/13) và #36. Game [#155](https://github.com/giathanh/van-hon-van-dao/issues/155) chờ chủ dự án duyệt hình #25.
+- Các issue game [#220](https://github.com/giathanh/van-hon-van-dao/issues/220)–[#223](https://github.com/giathanh/van-hon-van-dao/issues/223) chưa yêu cầu vẽ mới. Bản thử parallax dùng lại cảnh hiện có, còn biểu tượng cài ứng dụng lấy từ logo hiện tại.
 
 ### Tiêu chuẩn theo loại hình
 
