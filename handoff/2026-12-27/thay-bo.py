@@ -19,7 +19,8 @@ WALK = {'diepv': 6, 'namcung': 5, 'uyennhi': 4, 'thanhthuy2': 4, 'tuyetvu': 3, '
         'thacsen': 6, 'liumy': 4, 'thienco': 3, 'donthien2': 3, 'char': 4, 'charf': 4}
 ACTION = {'langhau': 'frames', 'chudat': 'frames', 'diepv': 'frames', 'thacsen': 'frames', 'uyennhi': 'frames',
           'donthien': 'hanh-dong-2/frames', 'thienco': 'hanh-dong-2/frames', 'liumy': 'hanh-dong-1/frames'}
-NO_LINE = ('langhau', 'chudat', 'uyennhi')  # these take life-0 and life-1 from day-cau-2, the others have them redrawn
+V3 = ('namcung', 'thanhthuy', 'tuyetvu')  # action frames approved as they were first drawn
+NO_LINE = ('langhau', 'chudat', 'uyennhi', *V3)  # these take life-0 and life-1 from day-cau-2, the others have them redrawn
 
 
 def approved():
@@ -28,9 +29,11 @@ def approved():
         found |= {p.name: p for p in (TRIAL / code / f'buoc-chan-{n}/frames').glob('anim-*.png')}
     for code, folder in ACTION.items():
         found |= {p.name: p for p in (TRIAL / code / folder).glob('cast-*.png')}
+    for code in V3:
+        found |= {p.name: p for p in (ART / 'sheets/characters/review/frames').glob(f'cast-{code}-*.png')}
     for code in NO_LINE:
         found |= {p.name: p for p in (TRIAL / 'day-cau-2').glob(f'cast-{code}-*.png')}
-    assert len(found) == 13 * 16 + 8 * 16, len(found)
+    assert len(found) == 13 * 16 + 11 * 16, len(found)
     return found
 
 

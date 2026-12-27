@@ -11,7 +11,6 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 | Đang làm | [Kiểm Lưu Vân Thứ 5 và ba chiêu Kiếm Q/W/E](2026-12-27/handoff-13-nhan-vat.md), [#25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) | Claude | |
 | Bị chặn | 34 hiệu ứng của bảy vũ khí còn lại, [#25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) | Codex | Bộ Kiếm đạt, rồi làm từng vũ khí |
 | Sẵn sàng | [Đưa hình 13 nhân vật đã duyệt vào bộ đang dùng](2026-12-27/thay-bo-nhan-vat.md), [#17](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17) | Codex | |
-| Chờ duyệt | [Khung hành động của Hạ Hầu Liệt, Tô Vấn và Cầm Vân Khanh](2026-12-27/thay-bo-nhan-vat.md#không-được-đưa-vào), [#17](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/17) | Chủ dự án | |
 | Bị chặn | Bốn việc vẽ [#8](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/8), [#9](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/9), [#10](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/10), [#11](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/11) | Claude | Chủ dự án duyệt bộ thế giới, rồi xem việc nào còn thiếu |
 | Chờ duyệt | Chân dung nhân vật V3 | Chủ dự án | |
 | Chờ duyệt | [Bộ thế giới V3](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | Chủ dự án | |
