@@ -59,13 +59,21 @@ Mỗi chiêu một sheet 4 cột × 2 hàng, 8 khung liên tục, cùng tâm và
 - Khung 1–5 phải khác nhau rõ khi lật từng khung. Prompt nên tả vị trí hình chính ở từng khung.
 - Rìa bán trong suốt mang màu hệ, không xám: nhìn trên nền tuyết phải sạch. Vật nhỏ như bóng kiếm có nét đậm cùng tông để còn đọc được trên tuyết.
 
-Prompt mẫu, thay phần trong ngoặc:
+Prompt mẫu, thay phần trong ngoặc. Từ 09 giờ 28 ngày 27/12, prompt không xin sao trắng nữa: sao ImageGen vẽ có rìa xám, tách nền xong thành gai bẩn trên tuyết. Script thêm sao ở cỡ thật, và chạy `tint()` trước `cut()` trong [`tach-nen.py`](tach-nen.py).
+
+Phần tối nằm trong hình cũng bị tách mất theo nền đen, như đuôi lông của Vạn Tiễn Tề Phát bản 1. Hình vẽ trên nền đen thì xin thân hình ở tông vừa tới sáng, chỉ viền mới đậm.
+
+Cần chừa chỗ cho nhân vật thì tách lớp rồi thu nhỏ đều hoặc dời cả lớp. Không co kéo theo hàng hay cột: cách đó làm gãy nét ở Lưu Thủy và Vọng Nguyệt bản 1. Prompt có vùng trống thì thêm `Do not draw guide lines, ovals or frames for the empty area.` Hình có hai màu thì viền tối theo màu của từng phần.
+
+Hình là vật đặc như đá hay thuẫn thì đổi câu nền cuối prompt thành `Fully transparent background` và không dùng `cut()`: hàm này coi phần tối là ánh sáng yếu, nên lòng đá thành mảng loang trên tuyết.
+
+Nét mực của Bút cũng là phần tối, nên cả bộ Bút dùng nền trong suốt. Mực cần mép tím nhạt nằm trong hình để thấy được trên nền đêm. Lông vũ có khe nhỏ thì lấp khe ở cỡ gốc rồi mới thu nhỏ; thu nhỏ trước rồi viền thì đuôi tên xù như bông cải.
 
 ```text
 Create ONE original sprite sheet of a single xianxia sword-and-sorcery spell effect, hand-painted donghua animation look: 4 columns x 2 rows, 8 equal cells, read left to right, top to bottom, one continuous animation.
 Effect: [HÌNH CHÍNH, tả bằng tiếng Anh]. Direction of force: [HƯỚNG].
 Cells 1-2: energy gathers toward the centre, the main shape only partly visible. Cells 3-4: the shape surges out with motion streaks. Cells 5-6: impact, the shape at its clearest and richest in detail. Cells 7-8: it shatters into glittering fragments that scatter along the force; the last cell keeps only a few crisp glints, not a faded copy.
-Sparkle: the effect is made of [CHẤT LIỆU, tả bằng tiếng Anh]. Small sharp four-point glints and faceted highlights sit on the shape and its fragments, at different places in every cell, so they twinkle when played. A bright highlight travels along the shape from cell 3 to cell 6.
+Sparkle: the effect is made of [CHẤT LIỆU, tả bằng tiếng Anh]. Small faceted highlights in the element colour sit on the shape and its fragments, at different places in every cell, so they twinkle when played. Do not paint white four-point stars, lens flares or white-hot spots: crisp glints are added later by script. A bright highlight travels along the shape from cell 3 to cell 6.
 Do not make it flash: no white-out, no large glow or bloom, no overall brightening then fading. Pure white covers less than 15% of the effect; colour and texture stay visible in every cell.
 Every cell from 2 to 6 must show a clearly different moment: the leading edge, the angle or the opening visibly changes each time, never the same drawing with moved glints.
 Same centre, ground point and scale in all 8 cells. Every cell keeps an empty 10% margin and nothing crosses into another cell.

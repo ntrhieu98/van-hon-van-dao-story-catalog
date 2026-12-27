@@ -14,9 +14,9 @@ Theo [#25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25)
 
 ## Việc 1: sửa sáu chiêu, chủ yếu bằng script
 
-Xem [ảnh phóng to các lỗi A–F](../../assets/imagegen/hieu-ung/ban-thu/kiem-dao-loi-0906.png).
+Xem [ảnh phóng to các lỗi A–F](../../../assets/imagegen/hieu-ung/ban-thu/kiem-dao-loi-0906.png).
 
-**Lỗi chung là quầng tối bẩn quanh sao và mảnh vỡ trên nền sáng.** Script cũ nhân alpha 3,2 lần cho mọi điểm nên ánh sáng mờ thành khói đen. Dùng hàm `cut()` trong [`tach-nen.py`](tach-nen.py) thay cho `extract()`: điểm mờ giữ alpha thấp và màu sáng, nét vẽ vẫn đục. Claude đã thử trên năm khung: tuyết sạch, nền đêm gần như không đổi. Xem [ảnh so sánh cũ và mới](../../assets/imagegen/hieu-ung/ban-thu/tach-nen-so-sanh.png).
+**Lỗi chung là quầng tối bẩn quanh sao và mảnh vỡ trên nền sáng.** Script cũ nhân alpha 3,2 lần cho mọi điểm nên ánh sáng mờ thành khói đen. Dùng hàm `cut()` trong [`tach-nen.py`](../tach-nen.py) thay cho `extract()`: điểm mờ giữ alpha thấp và màu sáng, nét vẽ vẫn đục. Claude đã thử trên năm khung: tuyết sạch, nền đêm gần như không đổi. Xem [ảnh so sánh cũ và mới](../../../assets/imagegen/hieu-ung/ban-thu/tach-nen-so-sanh.png).
 
 Hàm này làm trong các vật liệu tối, nên không dùng cho đá của Huyết Nham và mực của Bút.
 
@@ -31,7 +31,7 @@ Hàm này làm trong các vật liệu tối, nên không dùng cho đá của H
 
 ## Việc 2: năm chiêu Trượng
 
-Mỗi chiêu một `ve_hinh`, tối đa ba agent cùng lúc. Theo [quy cách và prompt mẫu](hieu-ung-chieu.md). Hệ băng, hai màu xanh lam nhạt và trắng, ánh ngọc nhẹ. Nghề của Trượng là y thuật dùng châm, nên nét mềm và tròn, không sắc cạnh như Kiếm.
+Mỗi chiêu một `ve_hinh`, tối đa ba agent cùng lúc. Theo [quy cách và prompt mẫu](../hieu-ung-chieu.md). Hệ băng, hai màu xanh lam nhạt và trắng, ánh ngọc nhẹ. Nghề của Trượng là y thuật dùng châm, nên nét mềm và tròn, không sắc cạnh như Kiếm.
 
 Điền vào `Sparkle`: `round translucent jade dew drops and slim polished ice needles; each drop holds one tiny crisp highlight`. Khi tan: `the dew bursts into small round beads`.
 
@@ -63,6 +63,6 @@ Xong thì giao Claude kiểm, kèm prompt đã dùng. Không commit.
 
 - Không ghi đè bản thử cũ, hai chiêu R đã duyệt, bộ nhân vật, chân dung còn chờ, Muse, `world-v3/` hay Tần Mặc. Không commit hình chưa duyệt.
 - Trượng đạt thì tới Quyền, Cung, Quạt, Thương, Bút. Chủ dự án duyệt chung khi vẽ xong.
-- Các việc chờ khác ở [bảng trạng thái](../README.md#việc-và-trạng-thái).
-- Claude giữ đề xuất issue game [đặt chân Huyết Nguyệt ở hàng 214/256](../../assets/imagegen/hieu-ung/ban-thu/huyet-nguyet-chan-dat.png), chờ lệnh đăng.
+- Các việc chờ khác ở [bảng trạng thái](../../README.md#việc-và-trạng-thái).
+- Claude giữ đề xuất issue game [đặt chân Huyết Nguyệt ở hàng 214/256](../../../assets/imagegen/hieu-ung/ban-thu/huyet-nguyet-chan-dat.png), chờ lệnh đăng.
 - Các bản thử từ 02 giờ 36 chưa sao lưu.
