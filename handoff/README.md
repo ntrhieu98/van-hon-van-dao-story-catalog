@@ -1,6 +1,6 @@
 # Bàn giao theo ngày
 
-**[Mở bản mới nhất · 28/12/2026 · Phase 1A · Chờ chủ dự án duyệt thế đứng](2026-12-28/handoff-phase-1a.md)** · [Bảng chia phase](2026-12-28/phase-v4.md)
+**[Mở bản mới nhất · 28/12/2026 · Phase 1B · Codex vẽ nhịp thở, kèm kiểm trang bị](2026-12-28/handoff-phase-1-ban-3.md)** · [Bảng chia phase](2026-12-28/phase-v4.md)
 
 ## Việc và trạng thái
 
@@ -8,8 +8,7 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 | Trạng thái | Việc | Người nhận | Đang chờ |
 |---|---|---|---|
-| Chờ duyệt | [Phase 1A: thế đứng, hạ người, ngồi thiền của nam](2026-12-28/handoff-phase-1a.md), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) | Chủ dự án | |
-| Bị chặn | [Phase 1B: nam đứng yên phải thấy rõ đang thở](2026-12-28/handoff-phase-1-ban-3.md), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) | Codex | Chủ dự án duyệt thế đứng |
+| Đang làm | [Phase 1B: nam đứng yên phải thấy rõ đang thở, vũ khí đi theo tay](2026-12-28/handoff-phase-1-ban-3.md), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) | Codex | |
 | Bị chặn | [Phase 2–4: nam đi bốn hướng, thi pháp, ngồi thiền](2026-12-28/phase-v4.md), [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) | Codex | Phase 1B được duyệt |
 | Bị chặn | [Phase 5–6: Cuồng Lang, Sa Hạt, Cổ Lôi Giao đổi nét, màu và sửa dáng](2026-12-28/phase-v4.md), [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36) | Codex | Phase 4 được duyệt |
 | Bị chặn | [Phase 7: nữ đứng yên](2026-12-28/phase-v4.md), [#55](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/55) | Codex | Phase 6 được duyệt |
@@ -18,6 +17,7 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 | Bị chặn | [Phase 10: vũ khí cầm tay và nam đánh kiếm](2026-12-28/phase-v4.md), [#58](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/58), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) | Codex | Phase 9 được duyệt |
 | Bị chặn | [Phase 11: rồng cưỡi duỗi dài, uốn lượn](2026-12-28/phase-v4.md), [#63](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/63) | Codex | Phase 10 được duyệt |
 | Bị chặn | [Phase 12 trở đi: phần còn lại theo mẫu đã duyệt](2026-12-28/phase-v4.md), [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36), [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#55](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/55), [#56](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/56), [#57](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/57), [#58](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/58), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62), [#63](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/63) | Codex | Phase 11 được duyệt |
+| Chờ duyệt | [Issue game: vẽ trang bị lên nam V4 trong bản xem thử](2026-12-28/phase-v4.md#ghi-lại-để-sau) | Chủ dự án | |
 | Chờ duyệt | [Tám icon nông sản](2026-12-27/cham-v4.md), [#10](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/10) | Chủ dự án | |
 | Chờ duyệt | [Hai đề xuất issue cho repo game](2026-12-27/cham-v4.md) | Chủ dự án | |
 | Chờ duyệt | Chân dung nhân vật V3 | Chủ dự án | |
@@ -26,7 +26,7 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 | Ngày | Bàn giao | Kế hoạch issue | Kiểm tra |
 |---|---|---|---|
-| 2026-12-28 | [Phase 1A](2026-12-28/handoff-phase-1a.md) · [Bảng chia phase](2026-12-28/phase-v4.md) | Xem các mục trong bàn giao | [Script kiểm](2026-12-27/kiem-thu-v4.py) · [Đo nét và màu](2026-12-28/do-net-mau.py) · [Đo độ nét chi tiết](2026-12-28/do-do-net.py) |
+| 2026-12-28 | [Phase 1B](2026-12-28/handoff-phase-1-ban-3.md) · [Bảng chia phase](2026-12-28/phase-v4.md) | Xem các mục trong bàn giao | [Script kiểm](2026-12-27/kiem-thu-v4.py) · [Đo nét và màu](2026-12-28/do-net-mau.py) · [Đo độ nét chi tiết](2026-12-28/do-do-net.py) · [Thử trang bị](2026-12-28/thu-trang-bi.py) |
 | 2026-12-27 | [Tiếp tục V4 sau nhóm Vạn Tượng Thành](2026-12-27/lich-su/93-codex-tiep-sau-van-tuong-v4.md) · [Bản chấm](2026-12-27/cham-v4.md) | [Catalog #25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) · [#35](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/35) | [Script kiểm](2026-12-27/kiem-nhan-vat.py) · [Đo lệch khung](2026-12-27/do-lech-khung.py) · [Khớp màu](2026-12-27/khop-mau.py) · [So với khung đi](2026-12-27/so-voi-khung-di.py) · [Ảnh duyệt](2026-12-27/anh-duyet.py) · [Tách nền chiêu](2026-12-27/tach-nen.py) · [Đưa hình duyệt vào](2026-12-27/dua-hinh-duyet-vao.py) · [Đóng gói hình](2026-12-27/dong-goi-hinh.py) |
 | 2026-12-26 | [Vẽ lại dáng đi Tần Mặc](2026-12-26/handoff-review-do-hoa-codex.md) | [Nhân vật A–E](2026-12-26/ke-hoach-issue-v3.md) · [Thế giới F–M](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | [Kết quả V3](2026-12-26/kiem-tra-v3.txt) |
 
@@ -118,6 +118,8 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 - [Claude giao Phase 1A bản 5](2026-12-28/lich-su/136-claude-phase-1a-ban-5.md)
 
 - [Codex giao kiểm Phase 1A bản 5](2026-12-28/lich-su/137-codex-kiem-phase-1a-ban-5.md)
+
+- [Claude xin duyệt Phase 1A, chủ dự án đã duyệt](2026-12-28/lich-su/138-claude-xin-duyet-phase-1a.md)
 
 ## Lịch sử ngày 27/12/2026
 
