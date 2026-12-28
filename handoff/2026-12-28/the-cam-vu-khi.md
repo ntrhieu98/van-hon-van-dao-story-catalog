@@ -1,7 +1,7 @@
 # Phase 1C · Tay cầm vũ khí tự nhiên khi quay phải, trái · 28/12/2026
 
 **Người nhận: Codex.**
-**Trạng thái: Bị chặn.** Chờ [Phase 1B: nhịp thở](handoff-kiem-phase-1b-ban-3.md) được duyệt.
+**Trạng thái: Bị chặn.** Chờ [Phase 1B: nhịp thở](handoff-duyet-phase-1b.md) được duyệt.
 
 Chủ dự án: "nhân vật quay sang phải trái cầm vũ khí chưa tự nhiên lắm (studio game review kỹ chỗ này đi)". Issue vẽ: [#74](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/74). Code: [game #319](https://github.com/giathanh/van-hon-van-dao/issues/319), chờ phase này.
 
@@ -33,7 +33,7 @@ Chủ dự án: "nhân vật quay sang phải trái cầm vũ khí chưa tự nh
 
 ## Cách làm
 
-1. Lấy các lớp dựng khung của Phase 1B, bỏ lớp tay phải. Phase 1B chưa lưu riêng lớp này nên tách ở đây. Chỗ thân bị tay cũ che thì vẽ bù áo.
+1. Lấy các lớp của Phase 1B trong `v4-nam-mem-4/dung/lop/`, dùng thân không có tay phải (`right-than.png`, `down-than.png`). Không tách lại từ đầu.
 2. Vẽ **sáu cánh tay** bằng ImageGen: ba thế, hai hướng. Ảnh 1 là thế đứng đã duyệt, ảnh 2 là hình que của thế đó. Prompt **Người** trong [prompt chuẩn](../../docs/prompt-imagegen.md) cộng đoạn dưới.
 3. Tách mỗi cánh tay thành hai lớp: tay áo cùng mu bàn tay, và các ngón. Thứ tự: thân, vũ khí, các ngón, tay áo.
 4. Vẽ thế Hạ kiếm hướng phải trước, ghép Kiếm xem đạt rồi mới vẽ năm tay còn lại.
@@ -66,4 +66,4 @@ Chưa kiểm: ảnh mẫu là hình que đè lên hình tĩnh, chưa có cánh t
 
 ## Không được ghi đè
 
-`v4-nam-the-dung-5/`, `v4-nam-the-dung-5-trang-bi/`, `v4-nam-mem-3/`, mọi bản thử cũ, bộ V3, atlas, gói đã phát hành, repo game. Hình V4 [chưa vào `main`](phase-v4.md#v4-tách-riêng-cho-tới-khi-đạt-chuẩn).
+`v4-nam-the-dung-5/`, `v4-nam-the-dung-5-trang-bi/`, `v4-nam-mem-3/`, `v4-nam-mem-4/`, mọi bản thử cũ, bộ V3, atlas, gói đã phát hành, repo game. Hình V4 [chưa vào `main`](phase-v4.md#v4-tách-riêng-cho-tới-khi-đạt-chuẩn).
