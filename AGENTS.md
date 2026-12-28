@@ -22,6 +22,22 @@ Single-context layout (`GLOSSARY.md` + `docs/adr/` at the repo root). See `docs/
 - Chỉ chủ dự án duyệt hình. Chưa duyệt thì không ghi đè bộ đang dùng, không phát hành và không commit vào repo này, kể cả bằng `git add -f`. Xem mục "Hình chưa duyệt" trong `README.md`.
 - Người dùng giao trực tiếp việc khác với bảng trên thì làm theo người dùng.
 
+### Studio game review đồ họa
+
+Mọi hình nhân vật, quái, thú cưỡi, vũ khí, chiêu, map và giao diện phải qua bước này trước khi Claude ghi đạt hoặc giao chủ dự án duyệt. Phiên chính của Claude tự làm, nhìn như một studio game chứ không chỉ đọc số đo. Script đo đạt mà mắt thấy xấu thì là chưa đạt.
+
+Xem GIF ở cỡ trong game (người cao 90 px), tốc độ thật rồi chậm ¼, trên nền map. Trả lời từng câu áp dụng được:
+
+1. **Sống động:** đứng yên có thấy ngay đang thở không, hay cứng như tượng?
+2. **Dáng:** tự nhiên, có thần thái chưa, hay khép nép, đối xứng như ảnh thẻ?
+3. **Chuyển động:** đi, tung chiêu, đánh có lấy đà, dồn lực, thu về không? Chỗ nối giữa các động tác có giật không?
+4. **Trang bị:** vũ khí có nằm trong nắm tay, đi theo tay, tự nhiên ở mọi hướng quay không?
+5. **Thú cưỡi:** thân có duỗi và uốn lượn, quay đúng hướng đi, người có ngồi trên lưng không?
+6. **Đồng bộ:** màu, nét, cỡ đầu, ánh sáng có khớp mẫu đã duyệt và các hình đứng cạnh không?
+7. **Nổi bật:** ở cỡ nhỏ có nhận ra ngay là ai, đang làm gì, và tách khỏi nền không?
+
+Ghi kết quả vào bản bàn giao: câu nào chưa đạt, ở hướng và khung nào, cần sửa ra sao. Có câu chưa đạt thì giao lại Codex, chưa đưa chủ dự án. Chưa xem được trong game thì ghi rõ là chưa kiểm. Chủ dự án chê điểm nào chưa có ở trên thì thêm vào danh sách này.
+
 ### Tự động bàn giao
 
 Gặp một trong các trường hợp sau thì viết bản bàn giao ngay trong lượt đó, không chờ người dùng nhắc:
