@@ -93,3 +93,133 @@ Hang dùng bốn loại ô 64 px. Đã dựng [mẫu ghép](../../../assets/imag
 ### Nền tiencuong
 
 [Bản ghép](../../../assets/imagegen/hieu-ung/ban-do-1/tiencuong/tiencuong.webp) · [So sánh](../../../assets/imagegen/hieu-ung/ban-do-1/tiencuong/preview.png) · [Prompt và nguồn](../../../assets/imagegen/hieu-ung/ban-do-1/tiencuong/prompt.txt) · [Script](../../../assets/imagegen/hieu-ung/ban-do-1/tiencuong/compare.py) · [Đo](../../../assets/imagegen/hieu-ung/ban-do-1/tiencuong/kiem-tra.txt). Một lượt ImageGen. WebP ghép 1600 × 1100 giữ mặt nạ đường, hai hồ, trời và vách, hoa. Giữ RGB của 675 ô nước chặn, không có tâm mới mang màu nước ngoài vùng chặn. Đã xem bản so sánh chồng 44 tâm đạo cụ. Còn hạt cỏ cũ sát đường, viền hoa và vách, vài mảng sáng mờ. Chưa kiểm kích thước và va chạm trong game. Đã có bản thử cả chín nền bước 2. Tiếp [làng và hang](#mẫu-làng-và-hang).
+
+### Làng và hang lần 1
+
+[Làng ghép chồng](../../../assets/imagegen/hieu-ung/ban-do-1/village/lan-1/chong.png) · [Đường nối](../../../assets/imagegen/hieu-ung/ban-do-1/village/lan-1/noi.png) · [Prompt dùng mau.png](../../../assets/imagegen/hieu-ung/ban-do-1/village/lan-1/prompt.txt) · [Đo](../../../assets/imagegen/hieu-ung/ban-do-1/village/lan-1/kiem-tra.txt). Ghép hai nền main thành mẫu, ImageGen một lượt 1663 × 946 rồi phóng lên 4400 × 2500 và tách bằng tach.py thành ground.jpg và ground-east.jpg. Qua cầu tại x 2200 không thấy sọc. Chênh màu trung bình qua mép 2,90 so với trung vị lân cận 3,26. IoU theo màu nước 72,8%, theo khoảng từ bờ trên tới bờ dưới 84,9% trên 4262 cột. Phân vị 95 của lệch bờ trên và dưới là 29 và 35 px. Cần so vùng va chạm và cỏ ven bờ.
+
+[Hang](../../../assets/imagegen/hieu-ung/ban-do-1/cave/lan-1/nen-hang.png) · [Prompt](../../../assets/imagegen/hieu-ung/ban-do-1/cave/lan-1/prompt.txt) · [Đo](../../../assets/imagegen/hieu-ung/ban-do-1/cave/lan-1/kiem-tra.md). Dùng lượt hai 1600 × 1100. Mép đường lệch tối đa 2 px, hồ 3 px và ruộng 7 px. Còn vân chéo ở nền đá. Chưa thử trong game. Tiếp xác định 37 đạo cụ và vẽ mẫu đầu.
+
+### Đạo cụ đang dùng
+
+[Danh sách 37 mã và số lần xuất hiện theo tệp](../../../assets/imagegen/hieu-ung/ban-do-1/props/ma.tsv) · [Ảnh mẫu theo thứ tự mã](../../../assets/imagegen/hieu-ung/ban-do-1/props/mau.png) · [Script](../../../assets/imagegen/hieu-ung/ban-do-1/props/thong-ke.py). Đã đối chiếu [main của game](https://github.com/giathanh/van-hon-van-dao/tree/d976f0d7d5d19fa358dc964212af83cbe773af84/src/client) trừ atlas.json. Có đủ 37 ảnh gốc trong `assets/muse/reference/maps/`. Một số ảnh dính mảnh ô cạnh, ví dụ prop2-2 bên phải và prop3-11 phía trên. Chỉ lấy vật chính làm mẫu. Guồng nước prop4-13 xuất hiện ở cả farm.json và village.json.
+
+### Guồng nước
+
+[Lượt 1](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop4-13/so-sanh-3x.png) · [Prompt 1](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop4-13/prompt.txt) · [Lượt 2](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop4-13/lan-2/so-sanh-3x.png) · [Prompt 2](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop4-13/lan-2/prompt.txt). Hai WebP lossless trong suốt 149 × 150 theo ảnh tham chiếu. Lượt 1 thiếu cỏ trái, đế y ≥ 120 giao/hợp 0,892. Lượt 2 có cỏ và gỗ dịu hơn nhưng đá giữa lớn, đế tăng 11,3%, giao/hợp 0,873. Không thấy viền hồng. Chưa đạt phần đế.
+
+[Ghép thử ở làng](../../../assets/imagegen/hieu-ung/ban-do-1/props/thu-lang.png) theo [cách neo trong game](https://github.com/giathanh/van-hon-van-dao/blob/d976f0d7d5d19fa358dc964212af83cbe773af84/src/client/main.ts#L540-L544). Từ trái sang phải là mẫu, lượt 1, lượt 2. Hàng trên nền gốc, dưới nền thử. Atlas ghi 224 × 225, đặt tâm đáy (2440, 1825), tỷ lệ 0,58. Trên nền thử dòng nước chạm bờ cỏ, chưa nối rõ với hồ. Tiếp kiểm mép nước của nền làng tại đây, căn lại đế theo mẫu trước khi nhân rộng. Chưa thử trong game, không thay atlas.
+
+### Guồng nước và mép hồ
+
+[Prompt lần 3](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop4-13/lan-3/prompt.txt) · [Prompt sửa tiếp](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop4-13/lan-3/thu-2/prompt.txt) · [Hai nền](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop4-13/lan-3/thu-2/so-sanh-3x.png) · [Đo đế](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop4-13/lan-3/thu-2/kiem-tra.txt). Lần 3 đầu có giao/hợp 0,837. Chọn bản thử `prop4-13/lan-3/thu-2/prop4-13.webp`, 149 × 150, giữ cỏ trái. Đế y ≥ 120 từ 2.758 lên 2.768 px (+0,36%), giao/hợp 0,894. Toàn hình hẹp hơn 11 px ở alpha ≥ 128.
+
+[Ghép mẫu, trước và sau](../../../assets/imagegen/hieu-ung/ban-do-1/village/lan-2/doi-chieu-b.png) · [Script](../../../assets/imagegen/hieu-ung/ban-do-1/village/lan-2/can-b.py) · [Đo](../../../assets/imagegen/hieu-ung/ban-do-1/village/lan-2/do-b.txt). Giữ nửa tây lần 1, thử nửa đông `village/lan-2/ground-east-b.png` lưu PNG để tránh nén lại. Căn cục bộ từ nền lần 1, không vẽ mới. Dưới cửa xả x 260–279 của nửa đông, trung vị mép nước từ y 1845 về 1813, gốc 1814,5. Sai lệch tuyệt đối trung vị x 180–339 từ 19 về 4 px. Nước đổ vào hồ khi ghép tâm đáy (2440, 1825), tỷ lệ 0,58. Còn cỏ dưới dòng chảy, chưa thử trong game và ở farm. Tiếp `prop2-0` theo ma.tsv, còn 36 mã.
+
+### Đèn đá prop2-0
+
+[Prompt 1](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-0/prompt.txt) · [Prompt 2](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-0/lan-2/prompt.txt) · [Hai nền](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-0/so-sanh-3x.png) · [Ba nền bản đồ](../../../assets/imagegen/hieu-ung/ban-do-1/props/so-den.png). Cột trái là gốc, giữa lần 1, phải lần 2. Nền sect, thienvan và village lấy ở giữa ảnh để so màu, không phải tọa độ đặt trong game.
+
+Ưu tiên `prop2-0/prop2-0.webp` lần 1 để kiểm tiếp. Đúng 99 × 150, một cụm, hai cửa đèn và hai vòm, tâm đáy x 49 tại y 149. Đá ấm và sáng hơn gốc. Ở y 137 đế gốc rộng 73 px, lần 1 rộng 58 px, lần 2 rộng 53 px. Cần so đế với vùng va chạm khi đặt thật.
+
+### Giếng prop2-2
+
+[Prompt](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-2/prompt.txt) · [Hai nền](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-2/so-sanh-3x.png) · [Số đo](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-2/kiem-tra.txt). Dùng thử `prop2-2/prop2-2.webp` 135 × 150, một cụm, đã loại mảnh gỗ rời bên phải. Đủ hai trụ, dây và một gàu. Tâm đáy y 149 lệch 0,5 px. Đá và gỗ sáng hơn gốc, biên rêu ở y 148 lệch tới 14 px. Chưa thử trong game. Tiếp prop2-3.
+
+### Xe prop2-3
+
+[Prompt](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-3/prompt.txt) · [Hai nền](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-3/so-sanh-3x.png) · [Số đo](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-3/kiem-tra.txt). Bản thử 150 × 128 liền khối, hai càng, hai tua, hai túi, một bó, hai hòm và một bánh nhìn thấy. Tâm bánh x 109 → 108,5, đáy y 122 → 125. Còn so chỗ bánh chạm đất và màu gỗ sáng hơn gốc.
+
+### Đối chiếu khung game và va chạm
+
+[37 kích thước](../../../assets/imagegen/hieu-ung/ban-do-1/props/kiem-de/kich-thuoc.tsv) · [Mẫu cắt theo atlas](../../../assets/imagegen/hieu-ung/ban-do-1/props/kiem-de/mau/) · [Đặt trên bản đồ](../../../assets/imagegen/hieu-ung/ban-do-1/props/kiem-de/so.png) · [Tọa độ](../../../assets/imagegen/hieu-ung/ban-do-1/props/kiem-de/moc.txt) · [Script](../../../assets/imagegen/hieu-ung/ban-do-1/props/kiem-de/so.py).
+
+Đọc [atlas](https://github.com/giathanh/van-hon-van-dao/blob/d976f0d7d5d19fa358dc964212af83cbe773af84/src/client/atlas/atlas.json), [vị trí và kích thước đế](https://github.com/giathanh/van-hon-van-dao/blob/d976f0d7d5d19fa358dc964212af83cbe773af84/src/server/scenery.ts) và [lưới 10 px](https://github.com/giathanh/van-hon-van-dao/blob/d976f0d7d5d19fa358dc964212af83cbe773af84/src/server/terrain.ts#L44-L50). Mẫu trong muse đã thu nhỏ. Tiếp các mã sau dùng thêm ảnh trong `kiem-de/mau/` để giữ đúng khoảng trống, nhất là prop3-11, prop4-4, prop4-9. Giữ kích thước gốc của game khi xuất cho atlas.
+
+Cột 1–2 là gốc và V4, cột 3–4 chồng vùng cấm đi riêng của vật. Mô phỏng ở tỉ lệ 0,34 với neo giữa đáy, phóng ảnh kết quả 2×. Đèn lần 1 giữ tâm trên tám ô cấm ở sect, tuyetvuc và dapthien, hai góc đế nhô ra như gốc. Giếng ở dongphugioi và cave có khoảng trống bên phải như gốc, vùng cấm rộng hơn chân giếng. Xe trên sea vẫn có bánh ở mép phải vùng cấm. Chưa chạy game hoặc thử đi quanh vật.
+
+### Thùng gỗ prop2-4
+
+[Prompt](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-4/prompt.txt) · [Hai nền](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-4/so-sanh-3x.png) · [Số đo](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-4/kiem-tra.txt) · [Đế trên sea](../../../assets/imagegen/hieu-ung/ban-do-1/props/kiem-de/thung.png). Đủ ba thùng, nắp, khăn xanh, hai tay nhô và rêu. WebP 150 × 126 liền khối. Đặt vào vùng 215 × 179 tại (0, 1) của khung 217 × 183, đáy y 179 và tâm x 111,5 → 111. Mép phải ở y 153 nhô thêm 9 px. Đã so với 18 ô cấm tại (630, 676), gỗ sáng hơn gốc. Chưa thử khi chơi. Còn 32 mã từ prop2-5, bỏ qua prop4-13.
+
+### Bốn hòm gỗ prop2-5
+
+[Prompt](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-5/prompt.txt) · [Hai nền](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-5/so-sanh-3x.png) · [Số đo](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-5/kiem-tra.txt) · [Biển](../../../assets/imagegen/hieu-ung/ban-do-1/props/kiem-de/sea-5.png). Bốn hòm đủ nẹp và thanh chéo. WebP 150 × 134 và PNG 225 × 201, đáy y 198, tâm x 112,5 → 113,5. Mép trái hàng 170 nhô 10 px, gỗ sáng và rêu xanh hơn. Đã ghép khung atlas tại (162,211) tỉ lệ 0,34 trên 22 ô chặn. Chưa thử trong game.
+
+### Bàn đá prop2-7
+
+[Prompt 1](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-7/prompt.txt) · [Prompt 2](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-7/prompt-2.txt) · [Hai nền](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-7/so-sanh-3x.png) · [Hai bản đồ](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-7/thu-ban-do.png) · [Số đo](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-7/kiem-tra.txt). Lượt hai tách hai ghế trước, thu ngang 10% và dọc 6% rồi căn lại. Đủ một bàn, bốn ghế, ba cụm alpha ở PNG atlas 228 × 175 và WebP 150 × 115. [Tâm ghế tại y 120–159](../../../assets/imagegen/hieu-ung/ban-do-1/props/kiem-de/ghe.txt) lệch ngang khoảng 1,3 và 2,9 px atlas khi đo x 0–74 và 145–227. Chân bàn giữa ngắn hơn 5 px, đá sáng hơn. So trên 18 ô chặn Thiên Vân và 23 ô hang. Chưa thử trong game. Còn 30 mã từ prop2-8, bỏ qua prop4-13.
+
+### Bàn cờ prop2-8
+
+[Prompt](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-8/prompt.txt) · [Hai nền](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-8/so-sanh-3x.png) · [Hai bản đồ](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-8/thu-ban-do.png) · [Số đo](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-8/kiem-tra.txt). Đã đối chiếu bàn đá, hai ghế, bát quân ở ghế phải. PNG atlas 233 × 234 và WebP 149 × 150. Đáy ghế cùng y 198, tâm ngang lệch dưới 2 px, chân bàn giữa ngắn hơn 2 px atlas. Đã chồng 22 ô chặn ở sect và 21 ô Thiên Vân. Đá sáng hơn mẫu, vị trí quân có khác, chưa xác nhận số đường kẻ hay thử va chạm trong game. Tiếp 29 mã từ prop2-9, bỏ qua prop4-13.
+
+### Lư hương prop2-9
+
+[Prompt và mẫu](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-9/prompt.txt) · [Hai nền](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-9/so-sanh-3x.png) · [Hai bản đồ](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-9/thu-ban-do.png) · [Đo](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-9/kiem-tra.txt). PNG atlas 156 × 234, WebP 100 × 150, một cụm alpha mỗi cỡ. Hai quai, ba chân, một chóp nắp. Chân phải dịch trái 5 px atlas tương ứng 1,7 px bản đồ. Đã chồng 8 ô chặn Chu Tước và 12 ô Động Phủ Giới. Đồng sáng và khói dày hơn mẫu, lề trên nguồn chỉ 4,7%, chưa thấy cụt. Chưa chạy game. Tiếp 28 mã từ prop2-10, bỏ qua prop4-13.
+
+### Cờ prop2-10
+
+[Prompt và mẫu](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-10/prompt.txt) · [Hai nền](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-10/so-sanh-3x.png) · [Hai bản đồ](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-10/thu-ban-do.png) · [Đo](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-10/kiem-tra.txt). Đã thử cờ đỏ đế đá, PNG 139 × 255 và WebP 82 × 150, mỗi cỡ một cụm alpha. Tâm đế tại y 252 lệch trái 1,69 px atlas, khoảng 0,57 px bản đồ. Mỗi nơi hai ô chặn ở Chiến Trường và Chu Tước. Vạt cờ và tua ngắn hơn, lề nguồn 3,1%. Chưa kiểm trong game. Còn 27 mã từ prop2-11, bỏ qua prop4-13.
+
+### So màu ở đế 18 ảnh
+
+[Trái lần 1, phải lần 2](../../../assets/imagegen/hieu-ung/lam-sach-2/so-vat-lieu/so.png) · [Đo](../../../assets/imagegen/hieu-ung/lam-sach-2/so-vat-lieu/so.txt) · [Script](../../../assets/imagegen/hieu-ung/lam-sach-2/so-vat-lieu/kiem.py). Bảng ghi tên, số điểm thấy được đã đổi, số trong đó có alpha ≥240, mức giảm đỏ tối đa và trung vị. Cả 18 ảnh giữ nguyên alpha, đổi 1.182 điểm thấy được, gồm 1.051 điểm có alpha ≥240. Đề xuất dùng lần 2 để thử trên bản đồ. Viền tím giảm ở bốn gấu áo và đế gỗ, vẫn phân biệt được men lam của chậu, lá xanh và đá xám. Thùng prop4-4 thay đổi rõ nhất, giảm đỏ trung vị 55 ở 210 điểm. Chân thùng và lư prop4-9 còn viền nâu đỏ, building2-10 và building2-12 còn ánh hồng trên nền kem. Giữ cả hai bản để đối chiếu với nền thật.
+
+### Trống prop2-11
+
+[Prompt và mẫu](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-11/prompt.txt) · [Hai nền](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-11/so-sanh-3x.png) · [Hai bản đồ](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-11/thu-ban-do.png) · [Đo](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-11/kiem-tra.txt). PNG 214 × 248, WebP 129 × 150, mỗi cỡ một cụm alpha. Hai dùi, hai tua, ba chân. Đáy y 232, tâm chân trước lệch trái 1,62 px bản đồ. Dùi nhích lên, da và đồng sáng hơn, lề nguồn 6,3%. Đã so 16 ô chặn Chiến Trường và 17 ô Thiên Cương. Chưa chạy game.
+
+### Lầu chuông prop2-12
+
+[Prompt và mẫu](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-12/prompt.txt) · [Hai nền](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-12/so-sanh-3x.png) · [Bốn vị trí](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-12/thu-ban-do.png) · [Đo](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop2-12/kiem-tra.txt). PNG 208 × 246 và WebP 127 × 150, mỗi cỡ một cụm alpha. Đáy y 244, tâm lệch phải 0,41 px atlas, khoảng 0,14 px bản đồ. Lề nguồn 7,4%. Đủ năm tua, một chuông và một chóp. Chuông ngắn hơn và treo cao hơn mẫu. Gỗ sáng hơn, cỏ chân đế ít hơn. Bảng ma.tsv đếm ba lần trong region.ts, khi đối chiếu scenery.ts có bốn vị trí ở sect, lathien, dapthien và bicanh với 15, 14, 16 và 20 ô chặn. Bí Cảnh dùng nền Lạc Thiên. Chưa chạy game. Còn 25 mã từ prop3-0, bỏ qua prop4-13.
+
+### Độ sáng 12 đạo cụ
+
+[So từng cặp](../../../assets/imagegen/hieu-ung/ban-do-1/props/kiem-mau/so.png) · [Số đo](../../../assets/imagegen/hieu-ung/ban-do-1/props/kiem-mau/do-sang.tsv) · [Script](../../../assets/imagegen/hieu-ung/ban-do-1/props/kiem-mau/doi-chieu.py). So WebP với mẫu muse tại các điểm cùng có alpha ≥240. Trung vị chênh lệch độ sáng có trọng số trên thang 255 đều dương, từ +4,52 ở cờ đến +28,81 ở guồng nước. Xe gỗ +24,83 và đèn đá +24,06. Cần xem các món này chung trên nền trước khi cân màu vì hình dáng và vị trí chi tiết cũng ảnh hưởng phép đo.
+
+### Thử 12 đạo cụ trên hai nền
+
+[Nền tông môn](../../../assets/imagegen/hieu-ung/ban-do-1/props/kiem-nen/sect.png) · [Nền làng](../../../assets/imagegen/hieu-ung/ban-do-1/props/kiem-nen/village.png) · [Đo](../../../assets/imagegen/hieu-ung/ban-do-1/props/kiem-nen/do.tsv) · [Script](../../../assets/imagegen/hieu-ung/ban-do-1/props/kiem-nen/so.py). Trái là muse, phải là V4, đặt thử cùng vị trí ở 62% cỡ WebP để so màu. Hai cột cuối là trung bình hiệu độ sáng vật trừ nền và trung bình trị tuyệt đối của hiệu đó trên phần alpha ≥240. Đèn đá trên cỏ tông môn giảm tương phản từ 54,8 xuống 39,5. Xe gỗ trên đường đất từ 101,8 xuống 81,4 và guồng nước từ 77,6 xuống 57,3 trên nền này. Còn phân biệt được mái, hai càng xe và vành guồng ở cả hai nền. Giữ màu để kiểm cùng cảnh thật. Vị trí thử không dùng để kết luận va chạm.
+
+### Đèn đá prop3-0
+
+[Prompt và mẫu](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-0/prompt.txt) · [Hai nền](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-0/so-sanh-3x.png) · [Ba vị trí](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-0/thu-ban-do.png) · [Đo](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-0/kiem-tra.txt). PNG 178 × 238, WebP 112 × 150, mỗi cỡ một cụm alpha. Hai vòm, hai mặt đèn và một chóp. Mái ít cong, đá sáng hơn, lề nguồn 9,2%. Hai vị trí làng x 2422 và 3000 có 12 ô chặn mỗi vị trí, Thiên Vân x 767 có 13 ô. Tâm đế lệch trái tối đa 0,93 px bản đồ. Đã xem cả nền cũ và nền thử, chưa chạy game.
+
+### Biển chỉ đường prop3-1
+
+[Prompt và mẫu](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-1/prompt.txt) · [Hai nền](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-1/so-sanh-3x.png) · [Bốn vị trí](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-1/thu-ban-do.png) · [Đo](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-1/kiem-tra.txt). PNG 150 × 229, WebP 98 × 150 đều một cụm alpha. Ba mũi trái–phải–trái, mỗi tấm hai đinh. Gỗ nhạt hơn, chân rộng 56 px ở y 221 so với mẫu 34 px. Lề nguồn 13,2%, dưới 15% trong prompt riêng. Đã so ba vị trí làng gồm x 3561 lật ngang và một vị trí trên nền nông trại dựng theo farm.ts. Lệch tâm đế tối đa 1,99 px ngang và 0,47 px dọc. Chưa chạy game. Còn 23 mã từ prop3-2, bỏ qua prop4-13.
+
+### So đế mười đạo cụ
+
+[Ảnh chồng](../../../assets/imagegen/hieu-ung/ban-do-1/props/kiem-chan/de.png) · [Đo](../../../assets/imagegen/hieu-ung/ban-do-1/props/kiem-chan/do.tsv) · [Script](../../../assets/imagegen/hieu-ung/ban-do-1/props/kiem-chan/do.py). So PNG atlas gốc và bản thử đầu mỗi mã có tệp `-atlas.png`, alpha ≥128 ở dải 15% sát đáy vật gốc. Màu kem là phần chung, cam chỉ có ở gốc, xanh chỉ có ở bản thử. Lư hương có độ chồng thấp nhất 71,6%, giếng lần đầu tăng diện tích 24%, bàn đá lệch trọng tâm ngang 3,62 px atlas. Đây là trọng tâm cả dải, khác điểm chạm ba hàng cuối và vị trí va chạm trong game.
+
+### Giếng prop3-2
+
+[Prompt và mẫu](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-2/prompt.txt) · [Hai nền](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-2/so-sanh-3x.png) · [Làng và nông trại](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-2/thu-ban-do.png) · [Đo](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-2/kiem-tra.txt). Một gàu, hai trụ, một xà ngang. PNG 238 × 231 và WebP 150 × 146 đều một cụm alpha. Lề nguồn 13,2%, dưới mục tiêu 15%. Giữ để so. Tâm mép đế lệch phải 1,34 px ở làng (36 ô chặn), trái 3,69 px trên nền dựng lại của nông trại (28 ô). Cần xem lại đá sát đế ở nông trại. Chưa chạy game.
+
+### Xe gỗ prop3-3
+
+[Prompt](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-3/prompt.txt) · [Hai nền](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-3/so-sanh-3x.png) · [Bốn vị trí](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-3/thu-ban-do.png) · [Đo](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-3/kiem-tra.txt). PNG 229 × 204 và WebP 150 × 134 đều một cụm alpha. Hai càng, một bao, một cuộn dây. Thiếu đoạn vành bánh xa ló trên thành xe. Lề nguồn 7,1%, cần 15% theo prompt. Gỗ sáng, kém nổi trên nền đá biển. Đã so hai vị trí làng, nông trại và biển, điểm chạm lệch tối đa 0,48 px ngang và 0,92 px dọc, đáy bánh gần lệch ngang tối đa 1,43 px. Chưa chạy game. Sửa vành ở bản riêng, còn 21 mã mới từ prop3-4, bỏ qua prop4-13.
+
+### Kiểm đá giếng ở cỡ bản đồ
+
+[So đế](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-2/kiem-da/de.png) · [Đo](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-2/kiem-da/do.txt) · [Script](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-2/kiem-da/do.py). Hàng trên là làng, dưới là nông trại. Cam chỉ có ở gốc, xanh chỉ có ở bản thử. Sau khi thu nhỏ bằng Lanczos, alpha ≥128, tâm ba hàng cuối lệch +0,01 px ở làng và +3,04 px ở nông trại. Số −3,69 px trước đây đo ba hàng atlas rồi nhân tỉ lệ. Ở nông trại, viên đá dưới phải làm mép trước rộng hơn, nhưng tâm 15 hàng cuối chỉ lệch +0,06 px, độ chồng 79,3%. Giữ neo, thử thu riêng viên đá này. Chưa chạy game.
+
+### Xe gỗ lần 2
+
+[Prompt và mẫu](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-3/lan-2/prompt.txt) · [Ba bản](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-3/lan-2/so-sanh-3x.png) · [Bản đồ](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-3/lan-2/thu-ban-do.png) · [Đo](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-3/lan-2/kiem-tra.txt). Đã thêm cung vành xa sau thành trái. Càng, bánh gần, bao, dây và điểm chạm giữ nguyên. Qua bốn vị trí, điểm chạm lệch tối đa 0,48 px ngang và 0,92 px dọc so với atlas. Lề nguồn 8,3%, mục tiêu 15%. Gỗ vẫn nhạt trên đá biển.
+
+### Bốn thùng gỗ prop3-4
+
+[Prompt và mẫu](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-4/prompt.txt) · [Hai nền](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-4/so-sanh-3x.png) · [Nền làng](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-4/thu-ban-do.png) · [Đo](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-4/kiem-tra.txt) · [Nguồn thêm lề](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-4/source-le.png). Đủ ba thùng dưới và một trên, bốn nắp, một cụm alpha ở cả PNG 206 × 209 và WebP 148 × 150. Lề nhỏ nhất nguồn 11,2%, sau thêm đệm trong suốt 15,7%. Đã xem hai nền 3× và 27 ô chặn ở làng. Tâm ba hàng đáy atlas quy ra bản đồ lệch trái 1,40 px, không lệch dọc. Chưa chạy game. Đối chiếu ma.tsv còn 20 mã chưa có thư mục từ prop3-5.
+
+### Bốn kiện gỗ prop3-5
+
+[Prompt và mẫu](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-5/prompt.txt) · [Hai nền](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-5/so-sanh-3x.png) · [Ba vị trí](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-5/thu-ban-do.png) · [Kiểm](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-5/kiem-tra.txt) · [Nguồn thêm lề](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-5/source-le.png). Ba kiện dưới, một trên, đủ bốn nắp. Lề nguồn 6,6%, đệm lại 17,2%. PNG 219 × 220 và WebP lossless 149 × 150 mỗi tệp một cụm alpha. Đã so hai atlas village và canh-chung trong main, 27 và 26 ô chặn ở làng, 13 ở nông trại. Tâm ba hàng đáy quy ra bản đồ lệch tối đa 0,52 px ngang và 0,88 px dọc. region.ts liệt kê battlefield và tuyetvuc, chưa thử trên hai nền này, chưa chạy game.
+
+### Lư hương prop3-6
+
+[Prompt và mẫu](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-6/prompt.txt) · [Hai nền](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-6/so-sanh-3x.png) · [Ba nền bản đồ](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-6/thu-ban-do.png) · [Số đo](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-6/kiem-tra.txt) · [Nguồn đệm](../../../assets/imagegen/hieu-ung/ban-do-1/props/prop3-6/source-le.png)
+
+Đủ hai quai, ba chân, khói liền và sáng hơn mẫu. Lề nhỏ nhất nguồn 6,25%, thêm đệm đạt trên 15%. Atlas 147 × 226 và WebP lossless 98 × 150 mỗi tệp một cụm alpha. Chân giữa giữ y223, chân phải lệch trái 4,3 và lên 4 px atlas, tương đương 1,46 và 1,36 px bản đồ. So gốc trái với thử phải ở 0,34 trên nền lần 2. Hàng đầu là lư ở sect, hai hàng sau là kiện prop3-5 ở battlefield và tuyetvuc. Hai hàng đầu thử giữa bản đồ, hàng cuối theo scenery-anchors.txt. Chưa kiểm va chạm hay chạy game.
