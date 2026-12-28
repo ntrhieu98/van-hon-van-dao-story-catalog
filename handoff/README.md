@@ -1,6 +1,6 @@
 # Bàn giao theo ngày
 
-**[Mở bản mới nhất · 28/12/2026 · Phase 1D · Duyệt bảy vũ khí V4](2026-12-28/the-cam-vu-khi.md)** · [Bảng chia phase](2026-12-28/phase-v4.md)
+**[Mở bản mới nhất · 28/12/2026 · Phase 1D · Duyệt tay Cung hướng xuống](2026-12-28/the-cam-vu-khi.md)** · [Bảng chia phase](2026-12-28/phase-v4.md)
 
 ## Việc và trạng thái
 
@@ -8,7 +8,7 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 | Trạng thái | Việc | Người nhận | Đang chờ |
 |---|---|---|---|
-| Chờ duyệt | [Phase 1D: duyệt bảy vũ khí theo nét V4](2026-12-28/the-cam-vu-khi.md), [#58](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/58), [#74](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/74) | Chủ dự án | |
+| Chờ duyệt | [Phase 1D: duyệt bàn tay Cung hướng xuống](2026-12-28/the-cam-vu-khi.md), [#74](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/74) | Chủ dự án | |
 | Bị chặn | [Phase 2–4: nam đi bốn hướng, thi pháp, ngồi thiền](2026-12-28/phase-v4.md), [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) | Codex | Phase 1D được duyệt |
 | Bị chặn | [Phase 5–6: Cuồng Lang, Sa Hạt, Cổ Lôi Giao đổi nét, màu và sửa dáng](2026-12-28/phase-v4.md), [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36) | Codex | Phase 4 được duyệt |
 | Bị chặn | [Phase 7: nữ đứng yên](2026-12-28/phase-v4.md), [#55](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/55) | Codex | Phase 6 được duyệt |
@@ -30,6 +30,12 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 | 2026-12-26 | [Vẽ lại dáng đi Tần Mặc](2026-12-26/handoff-review-do-hoa-codex.md) | [Nhân vật A–E](2026-12-26/ke-hoach-issue-v3.md) · [Thế giới F–M](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | [Kết quả V3](2026-12-26/kiem-tra-v3.txt) |
 
 ## Lịch sử ngày 28/12/2026
+
+- [Codex giao kiểm tay Cung xuống bản 4](2026-12-28/lich-su/167-codex-kiem-tay-cung-ban-4.md)
+
+- [Claude giao sửa tay Cung xuống](2026-12-28/lich-su/166-claude-sua-tay-cung.md)
+
+- [Claude xin duyệt Phase 1D, chủ dự án duyệt trừ tay Cung xuống](2026-12-28/lich-su/165-claude-xin-duyet-1d.md)
 
 - [Codex giao kiểm Cung và Trượng bản 3](2026-12-28/lich-su/164-codex-kiem-cung-truong-ban-3.md)
 

@@ -106,3 +106,7 @@ Nam V4 đứng thở, [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-c
 Nam V4 cầm bảy vũ khí, [#74](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/74). Duyệt trừ ba tư thế Cung phải, Bút phải, Cung xuống: lấy lại tư thế của `v4-nam-cam-2`. Chỉ mở Phase 1D, chưa phải lệnh "merge V4": không đưa hình vào repo, không thay bộ đang dùng.
 
 - `assets/imagegen/sheets/characters/ban-thu/v4-nam-cam-6/` · 28/12/2026 · "tất cả ổn, ngoại trừ cần chọn những tư thế này - trước phải cung/bút - trước xuống cung" · bản `v4-nam-cam-6`
+
+Bảy vũ khí theo nét V4, [#58](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/58), [#74](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/74). Duyệt trừ bàn tay của Cung hướng xuống, đang vẽ lại. Chưa phải lệnh "merge V4": không đưa hình vào repo, không thay bộ đang dùng.
+
+- `assets/imagegen/sheets/characters/ban-thu/v4-vu-khi-3/` · 28/12/2026 · "Ổn hết còn mới xuống cung, bàn tay cầm cung bị ngược, mu bàn tay phải trên" · bản `v4-vu-khi-3`
