@@ -31,7 +31,7 @@ Xem GIF ở cỡ trong game (người cao 90 px), tốc độ thật rồi chậ
 1. **Sống động:** đứng yên có thấy ngay đang thở không, hay cứng như tượng?
 2. **Dáng:** tự nhiên, có thần thái chưa, hay khép nép, đối xứng như ảnh thẻ?
 3. **Chuyển động:** đi, tung chiêu, đánh có lấy đà, dồn lực, thu về không? Chỗ nối giữa các động tác có giật không?
-4. **Trang bị:** phóng to bàn tay, cán có đi xuyên qua lòng tay và ngón có ôm vòng không, hay là nắm đấm đặt cạnh cán? Vũ khí có đi theo tay, tự nhiên ở mọi hướng quay không? Đặt cạnh Đạo Ảnh cùng loại vũ khí: thế cầm có hợp món đó, mũi có hạ theo sức nặng, cỡ và nét có liền với người không, hay như dán vào?
+4. **Trang bị:** phóng to bàn tay, cán có đi xuyên qua lòng tay và ngón có ôm vòng không, hay là nắm đấm đặt cạnh cán? Mu bàn tay có quay đúng phía không: tay buông cầm ngang thì mu ở trên, ngón ôm xuống dưới? Vũ khí có đi theo tay, tự nhiên ở mọi hướng quay không? Đặt cạnh Đạo Ảnh cùng loại vũ khí: thế cầm có hợp món đó, mũi có hạ theo sức nặng, cỡ và nét có liền với người không, hay như dán vào?
 5. **Thú cưỡi:** thân có duỗi và uốn lượn, quay đúng hướng đi, người có ngồi trên lưng không?
 6. **Đồng bộ:** màu, nét, cỡ đầu, ánh sáng có khớp mẫu đã duyệt và các hình đứng cạnh không?
 7. **Nổi bật:** ở cỡ nhỏ có nhận ra ngay là ai, đang làm gì, và tách khỏi nền không?
