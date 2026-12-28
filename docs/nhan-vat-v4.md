@@ -2,6 +2,8 @@
 
 V4 là hướng nâng cấp hình nhân vật, V3 là bản dự phòng, theo [quyết định về V4](adr/0001-thu-phong-cach-nhan-vat-v4.md). Giữ riêng bản thử và bộ đang dùng. Chỉ chủ dự án duyệt hình. Mẫu nam đứng bốn hướng đã duyệt nằm trong `assets/imagegen/sheets/characters/ban-thu/v4-nam-4/`, là chuẩn nét và màu cho mọi hình V4 sau, kể cả quái và boss.
 
+Áp dụng [yêu cầu đồ họa V4](do-hoa-v4.md) cho toàn cảnh, gồm độ nét trong game, nhịp giao tranh và tiêu chí nghiệm thu.
+
 ## Giữ khả năng quay về V3
 
 Giữ V3 pixel art và V4 painted thành hai bộ riêng. Giữ nguyên các sheet, khung đã cắt và gói phát hành V3 khi nâng cấp V4. Trước khi chuyển phiên bản, lưu riêng danh sách tệp và mã SHA-256 của từng bộ. Khi cần quay lại, giải nén bộ V3 vào thư mục riêng, đối chiếu mã rồi mới chọn bộ sử dụng. Nút đổi phiên bản trong demo chỉ thay ảnh xem trước.

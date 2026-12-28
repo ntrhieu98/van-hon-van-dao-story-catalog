@@ -4,6 +4,8 @@ Nguyên tắc chung: art/code/tên gốc; game/film tham chiếu chỉ cảm h�
 
 ### Định hướng mỹ thuật
 
+Áp dụng [yêu cầu đồ họa V4](../../docs/do-hoa-v4.md) cho toàn cảnh, gồm độ nét trong game, nhịp giao tranh và tiêu chí nghiệm thu.
+
 - Dùng màu ngọc sáng, kem và vàng ấm. Giữ tương phản rõ ở cỡ nhỏ và tranh guofeng sắc nét. V3 giữ pixel art hiện có. Nhân vật V4 dùng 2D painted theo [quy cách V4](../../docs/nhan-vat-v4.md#nhất-quán-giữa-giao-diện-và-chuyển-động), đối chiếu giao diện với từng bộ khung và kiểm các điểm chuyển động tác.
 - Giữ UI gỗ ngọc bo góc theo [#56](https://github.com/giathanh/van-hon-van-dao/issues/56), icon vẽ tay đồng bộ, viền rõ và chữ tiếng Việt đủ dấu. Tránh khung quá dày lấn nội dung, chữ giả và hiệu ứng mờ bẩn.
 - Theo số tư thế, số khung và nhịp của từng issue. Khi đứng yên, nhân vật có thể thở nhẹ, tóc và áo chuyển động nhỏ. Hiệu ứng chiêu theo [#155](https://github.com/giathanh/van-hon-van-dao/issues/155) dùng tám khung.
@@ -23,7 +25,8 @@ Nguyên tắc chung: art/code/tên gốc; game/film tham chiếu chỉ cảm h�
 
 | Issue catalog | Phạm vi và điều kiện |
 |---|---|
-| [#36 Quái và boss](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36) | Vẽ theo V4. Chờ chủ dự án chọn tạo hình gốc, rồi chỉ thử Cuồng Lang Sa Mạc, Sa Hạt và Cổ Lôi Giao. Chờ duyệt ba mẫu trước đợt 2. |
+| [#36 Quái và boss](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36) | Vẽ theo V4, tạo hình gốc lấy từ bộ thế giới V3. Chỉ thử Cuồng Lang Sa Mạc, Sa Hạt và Cổ Lôi Giao, chờ duyệt ba mẫu trước đợt 2. |
+| [#54 Đứng và đi của nam V4](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54) | 48 khung, làm sau #10 và đợt 1 của #36. |
 | [#10 Icon nông sản](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/10) | Tám icon cho Túi đồ, làm được ngay. |
 
 ### Liên quan đến repo game

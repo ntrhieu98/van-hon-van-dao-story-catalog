@@ -1,6 +1,6 @@
 # Bàn giao theo ngày
 
-**[Mở bản mới nhất · 27/12/2026 · Vẽ 8 icon nông sản](2026-12-27/handoff-icon-nong-san.md)**
+**[Mở bản mới nhất · 28/12/2026 · Tiếp tục V4 sau khi sửa móng Huyết Nham Tích](2026-12-28/handoff-sau-huyet-nham-tich-v4.md)**
 
 ## Việc và trạng thái
 
@@ -8,16 +8,40 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 | Trạng thái | Việc | Người nhận | Đang chờ |
 |---|---|---|---|
-| Đang làm | [Tám icon nông sản](2026-12-27/handoff-icon-nong-san.md), [#10](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/10) | Codex | |
-| Bị chặn | Quái và boss V4 [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36), thử ba con | Codex | Chủ dự án chọn tạo hình gốc |
+| Đang làm | [Kiểm cánh và nhịp chạy Hỏa Tích Dịch và các tư thế còn lỗi, tiếp khung đi và đánh](2026-12-28/handoff-sau-huyet-nham-tich-v4.md), [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36) | Codex | |
+| Đang làm | [Nam V4 kiểm tóc hướng lên và nhịp bốn hướng](2026-12-28/handoff-sau-huyet-nham-tich-v4.md), [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54) | Codex | |
+| Đang làm | [Người V4 còn lại: nữ, Đạo Ảnh, NPC](2026-12-28/handoff-sau-huyet-nham-tich-v4.md), [#55](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/55) | Codex | |
+| Đang làm | [Nền làng và hang, kiểm các nền đã ghép và các bản đồ còn lại, chân dung và tranh](2026-12-28/handoff-sau-huyet-nham-tich-v4.md), [#56](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/56) | Codex | |
+| Đang làm | [Icon và giao diện](2026-12-28/handoff-sau-huyet-nham-tich-v4.md), [#57](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/57) | Codex | |
+| Đang làm | [Hiệu ứng và vũ khí V4](2026-12-28/handoff-sau-huyet-nham-tich-v4.md), [#58](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/58) | Codex | |
+| Chờ duyệt | [Tám icon nông sản](2026-12-27/cham-v4.md), [#10](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/10) | Chủ dự án | |
+| Chờ duyệt | [Hai đề xuất issue cho repo game](2026-12-27/cham-v4.md) | Chủ dự án | |
 | Chờ duyệt | Chân dung nhân vật V3 | Chủ dự án | |
 | Chờ duyệt | [Bộ thế giới V3](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | Chủ dự án | |
 | Chờ duyệt | Có cần khử ánh hồng tím mảnh ở tóc và gấu áo của Tiêu Chiêu Nguyệt, Lạc Kinh Hồng, Tô Vấn, Cầm Vân Khanh không | Chủ dự án | |
 
 | Ngày | Bàn giao | Kế hoạch issue | Kiểm tra |
 |---|---|---|---|
-| 2026-12-27 | [Vẽ 8 icon nông sản](2026-12-27/handoff-icon-nong-san.md) | [Catalog #25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) · [#35](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/35) | [Script kiểm](2026-12-27/kiem-nhan-vat.py) · [Đo lệch khung](2026-12-27/do-lech-khung.py) · [Khớp màu](2026-12-27/khop-mau.py) · [So với khung đi](2026-12-27/so-voi-khung-di.py) · [Ảnh duyệt](2026-12-27/anh-duyet.py) · [Tách nền chiêu](2026-12-27/tach-nen.py) · [Đưa hình duyệt vào](2026-12-27/dua-hinh-duyet-vao.py) · [Đóng gói hình](2026-12-27/dong-goi-hinh.py) |
+| 2026-12-28 | [Tiếp tục V4 sau khi sửa móng Huyết Nham Tích](2026-12-28/handoff-sau-huyet-nham-tich-v4.md) | Xem các mục trong bàn giao | [Script kiểm](2026-12-27/kiem-thu-v4.py) |
+| 2026-12-27 | [Tiếp tục V4 sau nhóm Vạn Tượng Thành](2026-12-27/lich-su/93-codex-tiep-sau-van-tuong-v4.md) · [Bản chấm](2026-12-27/cham-v4.md) | [Catalog #25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) · [#35](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/35) | [Script kiểm](2026-12-27/kiem-nhan-vat.py) · [Đo lệch khung](2026-12-27/do-lech-khung.py) · [Khớp màu](2026-12-27/khop-mau.py) · [So với khung đi](2026-12-27/so-voi-khung-di.py) · [Ảnh duyệt](2026-12-27/anh-duyet.py) · [Tách nền chiêu](2026-12-27/tach-nen.py) · [Đưa hình duyệt vào](2026-12-27/dua-hinh-duyet-vao.py) · [Đóng gói hình](2026-12-27/dong-goi-hinh.py) |
 | 2026-12-26 | [Vẽ lại dáng đi Tần Mặc](2026-12-26/handoff-review-do-hoa-codex.md) | [Nhân vật A–E](2026-12-26/ke-hoach-issue-v3.md) · [Thế giới F–M](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | [Kết quả V3](2026-12-26/kiem-tra-v3.txt) |
+
+## Lịch sử ngày 28/12/2026
+
+- [Codex giao tiếp sau nhóm Diêu Quang Mộng Cảnh](2026-12-28/lich-su/94-codex-tiep-sau-dieu-quang-v4.md)
+- [Codex giao tiếp sau nhóm Thái Hằng Di Chỉ](2026-12-28/lich-su/95-codex-tiep-sau-thai-hang-v4.md)
+
+- [Codex giao tiếp sau nhóm Vạn Linh Cốc](2026-12-28/lich-su/96-codex-tiep-sau-van-linh-v4.md)
+
+- [Codex giao tiếp sau nhóm Vực Khởi Nguyên](2026-12-28/lich-su/97-codex-tiep-sau-vuc-khoi-nguyen-v4.md)
+
+- [Codex sửa hai khung đánh Bí Cảnh](2026-12-28/lich-su/98-codex-sua-hai-khung-danh-v4.md)
+
+- [Codex sửa hai tư thế Xích Nham Giải](2026-12-28/lich-su/99-codex-xich-nham-giai-v4.md)
+
+- [Codex giao kiểm gai mai và chân xa](2026-12-28/lich-su/100-codex-kiem-mai-v4.md)
+
+- [Codex sửa Nham Giáp Quy](2026-12-28/lich-su/101-codex-sua-nham-giap-quy-v4.md)
 
 ## Lịch sử ngày 27/12/2026
 
@@ -126,6 +150,36 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 - [Claude phát hành #47 và hỏi về issue game](2026-12-27/lich-su/73-claude-hoi-issue-game-47.md)
 - [Claude đã giao game #47](2026-12-27/lich-su/74-claude-da-giao-game-47.md)
 
+- [Claude giao icon và quái V4](2026-12-27/lich-su/75-claude-icon-quai.md)
+- [Codex giao Claude kiểm icon và quái V4](2026-12-27/lich-su/76-codex-giao-kiem-v4.md)
+
+- [Claude giao sửa quái và vẽ nam V4](2026-12-27/lich-su/77-claude-sua-quai-v4.md)
+- [Codex giao Claude kiểm quái bản 2 và nam V4](2026-12-27/lich-su/78-codex-giao-kiem-quai-nam-v4.md)
+
+- [Claude giao sửa quái lần ba và nam hướng phải](2026-12-27/lich-su/79-claude-sua-quai-nam-v4.md)
+- [Codex giao Claude kiểm quái bản 3 và nam V4 bản 2](2026-12-27/lich-su/80-codex-giao-kiem-quai-3-nam-2.md)
+
+- [Claude giao sửa quái bản 4 và nam bản 3](2026-12-27/lich-su/81-claude-sua-quai-4-nam-3.md)
+- [Codex giao Claude kiểm quái bản 4 và nam V4 bản 3](2026-12-27/lich-su/82-codex-giao-kiem-quai-4-nam-3.md)
+
+- [Claude chia V4 thành mười mục và ba luồng](2026-12-27/lich-su/85-claude-ba-luong-v4.md)
+
+- [Claude giao tiếp ba luồng V4](2026-12-27/lich-su/86-claude-tiep-ba-luong-v4.md)
+
+- [Codex giao kiểm và tiếp tục ba luồng V4](2026-12-27/lich-su/87-codex-kiem-ba-luong-v4.md)
+
+- [Codex giao tiếp sau sửa bước nam, quái và battlefield V4](2026-12-27/lich-su/88-codex-tiep-sau-battlefield-v4.md)
+
+- [Codex giao tiếp sau hai quái Bí Cảnh](2026-12-27/lich-su/89-codex-tiep-sau-bi-canh-v4.md)
+
+- [Codex giao tiếp sau nhóm Huyết Nham Hiệp](2026-12-27/lich-su/90-codex-tiep-sau-huyet-nham-v4.md)
+
+- [Codex giao tiếp sau nhóm Thiên Công Thành](2026-12-27/lich-su/91-codex-tiep-sau-thien-cong-v4.md)
+
+- [Codex giao tiếp sau nhóm Bắc Cương](2026-12-27/lich-su/92-codex-tiep-sau-bac-cuong-v4.md)
+
+- [Codex giao tiếp sau nhóm Vạn Tượng Thành](2026-12-27/lich-su/93-codex-tiep-sau-van-tuong-v4.md)
+
 ## Lịch sử ngày 26/12/2026
 
 - [Claude giao Codex kiểm tra đồ họa](2026-12-26/lich-su/01-claude-giao-codex.md)
@@ -140,3 +194,5 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 ## Cập nhật
 
 Tạo thư mục `YYYY-MM-DD/` theo ngày làm việc. Đặt bản đang chỉnh và tài liệu liên quan cùng thư mục. Nếu có nhiều lần bàn giao trong ngày, lưu bản trước vào `lich-su/`. Thêm ngày mới lên đầu bảng và cập nhật liên kết mới nhất.
+- [Claude giao sửa quái bản 5 và nam hướng phải bản 4](2026-12-27/lich-su/83-claude-sua-quai-5-nam-4.md)
+- [Claude giao vẽ tổng V4](2026-12-27/lich-su/84-claude-ve-tong-v4.md)
