@@ -3,7 +3,7 @@
 **Người nhận: Claude.**
 **Trạng thái: Sẵn sàng.**
 
-Kiểm [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) theo [bốn lỗi và tiêu chí lần sửa cuối](141-claude-phase-1b-ban-4.md). Claude tự xem cả hai tốc độ, ghi kết quả theo bảy câu studio. Nếu đạt thì mời chủ dự án duyệt 1B. Nếu còn lỗi thì giao chủ dự án chọn kèm ảnh và vị trí lỗi, không có lần sửa thứ tư. Chưa mở [1C](../the-cam-vu-khi.md) hay Phase 2. Giữ việc bị chặn và chờ duyệt theo [bảng trạng thái](../../README.md).
+Kiểm [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) theo [bốn lỗi và tiêu chí lần sửa cuối](141-claude-phase-1b-ban-4.md). Claude tự xem cả hai tốc độ, ghi kết quả theo bảy câu studio. Nếu đạt thì mời chủ dự án duyệt 1B. Nếu còn lỗi thì giao chủ dự án chọn kèm ảnh và vị trí lỗi, không có lần sửa thứ tư. Chưa mở [1C](168-claude-xin-duyet-tay-cung.md) hay Phase 2. Giữ việc bị chặn và chờ duyệt theo [bảng trạng thái](../../README.md).
 
 ## Bản thử cục bộ
 

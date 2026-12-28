@@ -7,7 +7,7 @@ Nam đứng yên đã thấy rõ đang thở, bốn lỗi ở đai, nơ, dải l
 
 **Trả lời một câu:**
 
-- **"Duyệt Phase 1B"** (Claude đề xuất): mở [Phase 1C: tay cầm vũ khí](../the-cam-vu-khi.md), Codex dọn sáu vết này ở đầu phase đó, vì 1C dùng lại đúng các lớp hình này.
+- **"Duyệt Phase 1B"** (Claude đề xuất): mở [Phase 1C: tay cầm vũ khí](168-claude-xin-duyet-tay-cung.md), Codex dọn sáu vết này ở đầu phase đó, vì 1C dùng lại đúng các lớp hình này.
 - **"Sửa thêm Phase 1B"**: Codex dọn sáu vết trước, rồi mời bạn xem lại. Muốn đổi gì khác thì ghi kèm.
 
 Duyệt chỉ mở phase sau, hình [chưa vào `main`](../phase-v4.md#v4-tách-riêng-cho-tới-khi-đạt-chuẩn). Issue: [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62).
@@ -61,7 +61,7 @@ Số khớp với ảnh khoanh. Tọa độ trên khung 360.
 
 ## Khi có câu trả lời
 
-- **Duyệt:** Claude ghi câu duyệt vào [duyet.md](../../duyet.md), thêm bảng sáu vết vào bước đầu của [Phase 1C](../the-cam-vu-khi.md), rồi giao Codex. Không thay bộ đang dùng.
+- **Duyệt:** Claude ghi câu duyệt vào [duyet.md](../../duyet.md), thêm bảng sáu vết vào bước đầu của [Phase 1C](168-claude-xin-duyet-tay-cung.md), rồi giao Codex. Không thay bộ đang dùng.
 - **Sửa thêm:** Claude giao Codex sửa theo bảng trên vào `v4-nam-mem-5/`, giữ nguyên nhịp thở, `vi-tri.csv`, đai và nơ.
 
 Việc khác giữ theo [bảng trạng thái](../../README.md). Không ghi đè `v4-nam-mem-1/` đến `v4-nam-mem-4/`, `v4-nam-the-dung-1/` đến `v4-nam-the-dung-5/`, `v4-nam-the-dung-5-trang-bi/`, `v4-nam-4/`, mọi bản thử cũ, bộ V3, atlas, gói đã phát hành, repo game.

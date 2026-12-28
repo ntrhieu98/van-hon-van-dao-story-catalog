@@ -14,7 +14,7 @@ Theo bảy câu trong [AGENTS.md](../../../AGENTS.md#studio-game-review-đồ-h�
 | 1. Sống động | Đạt. Vai và đầu nhấc rõ, tóc và tay áo trễ sau ngực |
 | 2. Dáng | Khung 0–2 và 7 đạt. **Chưa đạt ở khung 3–6:** áo phồng ngang đùi làm người như ưỡn hông, rõ nhất ở hướng phải |
 | 3. Chuyển động | Nối 7 về 0 đạt: đổi ít nhất trong cả nhịp. **Chưa đạt:** dải lưng cong giữa thân, như bị gió thổi ngang thay vì rủ xuống |
-| 4. Trang bị | Vũ khí đi theo tay, đạt phần của phase này. Tay chưa nắm cán: [Phase 1C](../the-cam-vu-khi.md) |
+| 4. Trang bị | Vũ khí đi theo tay, đạt phần của phase này. Tay chưa nắm cán: [Phase 1C](168-claude-xin-duyet-tay-cung.md) |
 | 5. Thú cưỡi | Không áp dụng |
 | 6. Đồng bộ | Màu và nét khớp dáng 1A đã duyệt. Khung đi cũ còn ngả nâu ở tóc: Phase 2 |
 | 7. Nổi bật | Đạt, tách khỏi cỏ và đường đất |
@@ -57,7 +57,7 @@ Fill ONLY the green area with what lies behind it: [plain ivory robe with soft v
 Do not add any arm, hand, belt, sash, tassel, pattern or new detail. Everything outside the green area stays identical: face, hair, robe, boots, canvas, position.
 ```
 
-Lưu `ban-thu/v4-nam-mem-4/dung/`, cùng cấu trúc bản 3, và `v4-nam-mem-4/dung-trang-bi/`. Lưu riêng từng lớp trong `dung/lop/`, bắt buộc có `right-tay-phai.png`, `right-than.png`, `down-tay-phai.png`, `down-than.png`: [Phase 1C](../the-cam-vu-khi.md) dùng lại thân không có tay phải.
+Lưu `ban-thu/v4-nam-mem-4/dung/`, cùng cấu trúc bản 3, và `v4-nam-mem-4/dung-trang-bi/`. Lưu riêng từng lớp trong `dung/lop/`, bắt buộc có `right-tay-phai.png`, `right-than.png`, `down-tay-phai.png`, `down-than.png`: [Phase 1C](168-claude-xin-duyet-tay-cung.md) dùng lại thân không có tay phải.
 
 ## Tiêu chí hoàn thành
 
