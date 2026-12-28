@@ -1,66 +1,61 @@
-# Phase 1C · Studio duyệt lại phần ghép vũ khí · 28/12/2026
+# Duyệt Phase 1C · Nam cầm bảy vũ khí · 28/12/2026
 
 **Người nhận: Chủ dự án.**
 **Trạng thái: Chờ duyệt.**
 
-Chủ dự án xem [bản thứ hai](lich-su/148-claude-xin-duyet-phase-1c.md): "chưa ổn, cần studio duyệt lại phần ghép vũ khí (tham khảo thêm)". Claude duyệt lại và **rút kết luận "đạt" ở câu 4 và 6**. Người, tay, tóc và nhịp thở vẫn giữ. Issue: [#74](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/74).
+Bàn tay nam V4 đã được vẽ lại để nắm đúng từng loại cán, như bạn dặn: cán đi xuyên qua lòng tay, các ngón ôm vòng. Claude kiểm [bản thử 6](lich-su/157-codex-kiem-cung-but-quat.md) và thấy đạt. Issue: [#74](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/74).
 
-**Cần bạn chốt hai điều:**
+**Xem hai hình:**
 
-1. **Thế cầm mới** trong [ảnh so sánh](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-cam-2/claude-kiem/the-moi.png) đã đúng ý chưa? Có [bản cỡ trong game](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-cam-2/claude-kiem/the-moi-90px.png).
-2. **Vẽ lại bảy vũ khí ngay trong phase này**, thay vì chờ Phase 10? Claude đề xuất có: chỉ đổi góc thì vũ khí vẫn trông như dán vào.
+- [Ảnh trước và sau](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-cam-6/claude-kiem-6/moi-duyet.png): bảy món, "trước" là bản bạn đã chê.
+- [GIF quay người ở cỡ trong game](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-cam-6/cam/turn-1.gif), có [bản chậm ¼](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-cam-6/cam/turn-4.gif).
 
-Trả lời một câu, ví dụ: **"Duyệt thế mới, vẽ lại vũ khí luôn"**. Ảnh chỉ có trên máy chủ dự án.
+Muốn soi bàn tay thì mở [ảnh phóng to cạnh tay Đạo Ảnh](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-cam-6/claude-kiem-6/tay-canh-dao-anh.png). Hình chỉ có trên máy chủ dự án vì chưa duyệt.
 
-## Sai ở đâu
+## Cần bạn chốt ba điều
 
-| Lỗi | Vì sao | Sửa |
-|---|---|---|
-| Hướng xuống: Kiếm, Đao, Bút chìa ngang như que cắm vào tay | Claude đặt luật "cán lệch tối đa 40 độ so với phương vuông góc cẳng tay" rồi áp cho mọi hướng nhìn. Nhìn từ trước, lưỡi kiếm hướng về phía người xem nên phải ngắn lại và dốc xuống | Bỏ luật 40 độ. Mũi hạ dốc, dài khoảng 85% |
-| Cung nằm ngang như bưng khay, đè lên đai | Xếp Cung chung thế với Kiếm | Dùng cánh tay "Chống": cung dựng đứng bên người, dây quay vào thân |
-| Bút cầm như cầm chùy | Như trên | Dùng cánh tay "Trước ngực": ngòi hướng lên |
-| Quạt hướng xuống khuất sau tay áo | Quạt mở sang bên | Quạt xòe trước ngực, dưới cằm |
-| Thương, Trượng hướng ngang chống lên mu giày | Cán nghiêng 10 độ | Dựng thẳng hơn, chuôi chạm đất ở mũi giày |
-| Tay bám đuôi chuôi kiếm, xa chắn kiếm | Điểm nắm lấy theo game cũ | Nắm gần chắn kiếm hơn |
-| Vũ khí như dán vào | Ảnh gốc chỉ cao 82–230 px, nét pixel thô, viền đen dày. Chắn kiếm rộng gần bằng đầu | Vẽ lại theo nét V4, mảnh hơn: điều 2 ở trên |
+1. **Duyệt thế cầm và bàn tay của Phase 1C?** Chưa đúng thì ghi món và hướng cần sửa.
+2. **Vẽ lại bảy vũ khí ngay bây giờ, hay để Phase 10?** Claude đề xuất vẽ ngay: người và tay đã ổn, chỗ còn lệch rõ nhất là vũ khí vẫn dùng hình pixel cũ, viền đen dày. Vẽ ngay thì Phase 2 lùi lại một phase.
+3. **Cho Claude sửa nội dung [game #319](https://github.com/giathanh/van-hon-van-dao/issues/319)?** Issue đó còn ghi thế cầm và thứ tự lớp cũ, làm theo sẽ ra sai. Nội dung sửa ở [mục dưới](#sẽ-sửa-gì-ở-game-319).
 
-## Tham khảo
+**Trả lời một câu, ví dụ: "Duyệt 1C, vẽ vũ khí luôn, cho sửa #319".**
 
-- **Mười hai Đạo Ảnh trong catalog**, nguồn sát phong cách nhất. [Ảnh trích sáu người](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-cam-2/claude-kiem/dao-anh.png): khi thu chiêu, kiếm mảnh, mũi hạ dốc, tay nắm sát chắn; khi đứng và đi, vũ khí đeo lưng hoặc hông.
-- [Hướng dẫn vẽ người cầm vũ khí của PoseMy.Art](https://posemy.art/blog/drawing-weapon-holding-poses-guide/), đọc qua phần tóm tắt của công cụ tìm kiếm: sức nặng của vũ khí kéo tay xuống.
-- [Ghi chép kiếm Võ Đang](https://www.xiulong.it/wushu/Core/wudang-sword-notes-2/), cũng đọc qua tóm tắt: thế mở đầu cầm ngược kiếm áp cẳng tay trái. Claude đã ghép thử kiểu này với tay phải: lưỡi kiếm dựng sau vai, gần giống bản cũ bạn đã chê, nên không chọn.
-- Chưa tìm được ảnh game tiên hiệp khác cầm vũ khí lúc đứng yên. Bạn có ảnh game nào thích thì gửi, Claude so thêm.
+Duyệt chỉ mở phase sau, hình [chưa vào `main`](phase-v4.md#v4-tách-riêng-cho-tới-khi-đạt-chuẩn).
 
-## Studio game review lại
+## Studio game review bản thử 6
 
 | Câu | Kết quả |
 |---|---|
-| 1, 2, 3, 7 | Giữ kết quả ở [bản 148](lich-su/148-claude-xin-duyet-phase-1c.md) |
-| 4. Trang bị | **Chưa đạt.** Sáu lỗi đầu ở bảng trên |
-| 6. Đồng bộ | **Chưa đạt.** Vũ khí lệch nét với người, lỗi cuối ở bảng trên |
+| 1. Sống động | Đạt trên 32 khung rời: đầu, vai nhấc lên hạ xuống như bản 1B đã duyệt |
+| 2. Dáng | Đạt. Kiếm, Đao hạ mũi; Thương, Trượng, Cung dựng bên người; Bút, Quạt trước ngực |
+| 3. Chuyển động | Đạt trên khung rời: tay và vũ khí đi cùng nhau, quay người không đổi cỡ. Đi, đánh, tung chiêu thuộc phase sau |
+| 4. Trang bị | Đạt. Tay cầm Cung nay cùng cỡ tay cầm Thương, đủ bốn ngón, tên nằm trên ngón cái. Kiểu nắm Kiếm, Đao, Thương giống Đạo Ảnh |
+| 5. Thú cưỡi | Không áp dụng |
+| 6. Đồng bộ | Người, tay, tay áo đạt, ngực áo hết thủng. **Vũ khí còn lệch nét với người**, là câu hỏi 2 |
+| 7. Nổi bật | Đạt. Nhận ra cả bảy món trên cỏ và đường đá |
 
-## Số của thế mới
+## Đã kiểm và chưa kiểm
 
-Tọa độ trên khung 360, góc tính theo kim đồng hồ từ thẳng đứng. Điểm nắm trên vũ khí và tỉ lệ nằm trong [the-moi.py](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-cam-2/claude-kiem/the-moi.py). Hướng trái lật gương hướng phải.
+- Claude tự chạy lại: [nét và màu](do-net-mau.py) 168/168 `ok`; 56 khung trái là ảnh lật của phải; đáy thấp nhất y 318; 128 khung không thuộc phần sửa giống bản 5 từng điểm ảnh.
+- Đã nhìn: đủ 8 khung của Cung hai hướng, Bút và Quạt hướng xuống; cả người bảy món ở khung 0; 32 khung quay người trên nền map.
+- Độ trôi của vũ khí so với tay, tối đa 0,386 px, lấy theo log của Codex.
+- Miếng vải vá sau Quạt hướng xuống bị kéo sọc nếu bỏ quạt ra. Quạt che kín ở cả 8 khung nên không thấy trong game. Vẽ Quạt mới nhỏ hơn thì phải vá lại chỗ này.
+- **Chưa xem GIF phát liên tục và chưa chạy trong game.** Phần chạy trong game chờ #319.
 
-| Vũ khí | Cánh tay có sẵn | Góc hướng phải | Góc hướng xuống |
-|---|---|---:|---:|
-| Kiếm | Hạ kiếm | 142 | −160 |
-| Đao | Hạ kiếm | 142 | −158 |
-| Bút | Trước ngực | 28 | −40 |
-| Cung | Chống | 14, lật | −4 |
-| Thương | Chống | 5 | 0 |
-| Trượng | Chống | 7 | 0 |
-| Quạt | Trước ngực | 14, lật | 62 |
+## Sẽ sửa gì ở game #319
 
-## Chưa kiểm
-
-Ảnh đề xuất chỉ ghép khung 0 bằng vũ khí cũ, Kiếm và Đao bóp hẹp còn 85% để xem dáng mảnh. Chưa có nhịp thở, chưa có GIF, chưa chạy trong game.
+- Bảng thế cầm: Kiếm, Đao buông tay, mũi hạ dốc. Thương, Trượng dựng bên người, chuôi chạm đất. Cung dựng đứng bên người, dây quay vào thân. Bút trước ngực, ngòi hướng lên. Quạt xòe trước ngực, dưới cằm.
+- Thứ tự lớp: thân, tay áo, phần tay sau, vũ khí, các ngón. Issue đang ghi thân, vũ khí, cánh tay.
+- Số đặt vũ khí từng khung lấy từ `vi-tri.csv` của bản thử 6. Phần còn lại của issue giữ nguyên.
 
 ## Khi có câu trả lời
 
-- **Duyệt cả hai:** Claude ghi lại, giao Codex vẽ Kiếm V4 trước. Đạt rồi mới vẽ sáu món còn lại và ghép 168 khung vào `v4-nam-cam-3/`. Phase 10 chỉ còn nam đánh kiếm.
-- **Chỉ duyệt thế:** Codex ghép lại bằng vũ khí cũ, không vẽ gì mới. Câu 6 để Phase 10.
-- **Thế chưa đúng:** ghi món và hướng, Claude ghép thử lại trước khi giao Codex.
+- **Duyệt 1C:** Claude ghi nguyên văn vào [duyet.md](../duyet.md), rồi giao Codex phase tiếp theo.
+- **Vẽ vũ khí ngay:** phase tiếp theo là bảy vũ khí theo nét V4, làm Kiếm trước làm mẫu. Cán giữ độ dày, độ dài và điểm nắm của bản 6 để bàn tay vẫn khớp. Cung lúc đứng yên bỏ mũi tên. Phase 10 chỉ còn nam đánh kiếm. Để sau thì Codex làm [Phase 2](phase-v4.md#các-phase).
+- **Cần sửa:** Claude giao Codex sửa đúng món và hướng đó vào `v4-nam-cam-7/`.
 
-Phase 2 vẫn đóng. Việc khác giữ theo [bảng trạng thái](../README.md). Không ghi đè `v4-nam-cam-1/`, `v4-nam-cam-2/`, `v4-nam-the-dung-5/`, `v4-nam-the-dung-5-trang-bi/`, `v4-nam-mem-3/`, `v4-nam-mem-4/`, mọi bản thử cũ, bộ V3, atlas, gói đã phát hành, repo game.
+Các việc khác giữ theo [bảng trạng thái](../README.md).
+
+## Không được ghi đè
+
+`v4-nam-cam-6/` và [các tệp trong bản 156](lich-su/156-claude-sua-cung-but.md#không-được-ghi-đè). Chưa thay bộ đang dùng hay `ship` hình khi chưa có lệnh "merge V4".

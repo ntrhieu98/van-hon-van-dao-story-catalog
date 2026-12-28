@@ -28,7 +28,7 @@ Chủ dự án dặn 28/12/2026: làm sáu task đã ghim (#36, #54, #55, #56, #
 |---:|---|---:|---|---|
 | 1A · đã duyệt | Nam: một thế đứng tiên hiệp đơn giản hướng phải và xuống, kèm dáng hạ người và ngồi thiền | 4 | Đứng ung dung, không khép nép; đứng, afk và ngồi thiền là một bộ | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) |
 | 1B · đã duyệt | Nhịp thở trên thế đứng đã duyệt, hai hướng | 16 | Nhìn ở cỡ trong game thấy rõ đang thở, vũ khí đi theo tay | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) |
-| **1C · chờ duyệt** | Dọn mép và tóc của 1B, rồi [tay cầm vũ khí tự nhiên](the-cam-vu-khi.md): ba thế cầm, hướng phải và xuống, trái lật gương | 6 | Quay phải, trái nhìn đúng là đang cầm | [#74](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/74) |
+| **1C · chờ duyệt** | Dọn mép và tóc của 1B, rồi [tay cầm vũ khí tự nhiên](the-cam-vu-khi.md): mười bàn tay nắm đúng cán, hướng phải và xuống, trái lật gương | 10 | Quay phải, trái nhìn đúng là đang cầm | [#74](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/74) |
 | 2 | Nam đi hướng phải và xuống: sửa màu giày, tay thiếu, cỡ đầu; màu tóc và áo khớp khung đứng đã duyệt ở Phase 1, nối êm | 16 | Đứng sang đi không nhảy hình, không đổi màu | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54) |
 | 3 | Nam đi hướng trái và lên: sửa tóc tím, áo xám, cỡ đầu | 16 | Bốn hướng là cùng một người | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54) |
 | 4 | Nam thi pháp hướng phải 10 khung, ngồi thiền 4 khung | 14 | Có lấy đà, ra lực, thu về; afk lâu ngồi thở êm; màu không đổi | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) |
@@ -82,7 +82,7 @@ Chủ dự án dặn khi duyệt Phase 1A: "kiểm chứng thêm lúc mang trang
 | Ngồi thiền và hạ người: cầm vũ khí dựng đứng, Thương, Trượng và Cung chọc xuống dưới mặt đất | Phase 4. Đề xuất: cất vũ khí khi ngồi |
 | Ngân Nguyệt Ngọc Quan chồng lên quan hoa sen, thành hai mũ | Phase 10: vẽ ngọc quan ôm búi tóc, hoặc bản tóc không có hoa sen |
 | Vũ khí đeo lưng, cánh, pháp trận, linh châu: đúng chỗ, không che mặt | Đạt |
-| Vũ khí và phụ kiện còn là nét pixel cũ, lệch với người V4 | Phase 10 |
+| Vũ khí và phụ kiện còn là nét pixel cũ, lệch với người V4 | Phase 10. Cán giữ độ dày, độ dài và điểm nắm của [Phase 1C](the-cam-vu-khi.md) để bàn tay vẫn khớp |
 | Đổi màu tóc, y phục, đai, giày: chưa thử được, vì cần bản đồ lớp riêng cho từng khung V4 | Code và script tách lớp, sau Phase 2 |
 
 ## Ghi lại để sau
