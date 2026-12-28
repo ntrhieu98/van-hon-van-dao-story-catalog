@@ -1,6 +1,6 @@
 # Bàn giao theo ngày
 
-**[Mở bản mới nhất · 28/12/2026 · Phase 1C: tóc xòe ít hơn, tay cầm vũ khí tự nhiên](2026-12-28/the-cam-vu-khi.md)** · [Bảng chia phase](2026-12-28/phase-v4.md)
+**[Mở bản mới nhất · 28/12/2026 · Duyệt Phase 1C: nam cầm vũ khí](2026-12-28/the-cam-vu-khi.md)** · [Bảng chia phase](2026-12-28/phase-v4.md)
 
 ## Việc và trạng thái
 
@@ -8,7 +8,7 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 | Trạng thái | Việc | Người nhận | Đang chờ |
 |---|---|---|---|
-| Đang làm | [Phase 1C: tóc xòe ít hơn, tay cầm vũ khí tự nhiên khi quay phải, trái](2026-12-28/the-cam-vu-khi.md), [#74](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/74) | Codex | |
+| Chờ duyệt | [Phase 1C: nam cầm vũ khí, ba thế cầm](2026-12-28/the-cam-vu-khi.md), [#74](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/74) | Chủ dự án | |
 | Bị chặn | [Phase 2–4: nam đi bốn hướng, thi pháp, ngồi thiền](2026-12-28/phase-v4.md), [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) | Codex | Phase 1C được duyệt |
 | Bị chặn | [Phase 5–6: Cuồng Lang, Sa Hạt, Cổ Lôi Giao đổi nét, màu và sửa dáng](2026-12-28/phase-v4.md), [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36) | Codex | Phase 4 được duyệt |
 | Bị chặn | [Phase 7: nữ đứng yên](2026-12-28/phase-v4.md), [#55](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/55) | Codex | Phase 6 được duyệt |
@@ -30,6 +30,14 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 | 2026-12-26 | [Vẽ lại dáng đi Tần Mặc](2026-12-26/handoff-review-do-hoa-codex.md) | [Nhân vật A–E](2026-12-26/ke-hoach-issue-v3.md) · [Thế giới F–M](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | [Kết quả V3](2026-12-26/kiem-tra-v3.txt) |
 
 ## Lịch sử ngày 28/12/2026
+
+- [Codex giao kiểm bản cầm vũ khí thứ hai Phase 1C](2026-12-28/lich-su/147-codex-kiem-phase-1c-ban-2.md)
+
+- [Claude giao sửa năm chỗ Phase 1C](2026-12-28/lich-su/146-claude-sua-phase-1c.md)
+
+- [Codex giao kiểm bản cầm vũ khí thứ nhất Phase 1C](2026-12-28/lich-su/145-codex-kiem-phase-1c.md)
+
+- [Claude giao ba thế cầm Phase 1C](2026-12-28/lich-su/144-claude-phase-1c.md)
 
 - [Claude giao Phase 1A bản 2](2026-12-28/lich-su/130-claude-phase-1a-ban-2.md)
 

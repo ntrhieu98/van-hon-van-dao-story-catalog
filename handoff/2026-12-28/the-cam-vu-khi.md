@@ -1,89 +1,54 @@
-# Phase 1C · Tay cầm vũ khí tự nhiên khi quay phải, trái · 28/12/2026
+# Duyệt Phase 1C · Nam cầm vũ khí · 28/12/2026
 
-**Người nhận: Codex.**
-**Trạng thái: Sẵn sàng.**
+**Người nhận: Chủ dự án.**
+**Trạng thái: Chờ duyệt.**
 
-Chủ dự án đã duyệt [Phase 1B](lich-su/143-claude-xin-duyet-phase-1b.md) kèm yêu cầu **tóc xòe ít hơn**. Làm **Bước 0** trước, rồi mới vẽ tay cầm vũ khí.
+Nam V4 giờ nắm vũ khí thật: tay khép quanh cán, bảy món chia ba thế cầm, quay phải, xuống, trái vẫn giữ một kiểu. Tóc hướng xuống xòe ít hơn như bạn dặn. Claude kiểm [bản thứ hai](lich-su/147-codex-kiem-phase-1c-ban-2.md) và thấy đạt.
 
-Chủ dự án: "nhân vật quay sang phải trái cầm vũ khí chưa tự nhiên lắm (studio game review kỹ chỗ này đi)". Issue vẽ: [#74](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/74). Code: [game #319](https://github.com/giathanh/van-hon-van-dao/issues/319), chờ phase này.
+**Trả lời một câu:** "Duyệt Phase 1C", hoặc ghi món vũ khí và hướng cần sửa.
 
-## Bước 0: dọn nhịp thở đã duyệt
+Duyệt chỉ mở [Phase 2: nam đi hướng phải và xuống](phase-v4.md#các-phase), hình [chưa vào `main`](phase-v4.md#v4-tách-riêng-cho-tới-khi-đạt-chuẩn). Issue: [#74](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/74).
 
-Sửa trên bản sao các lớp của `v4-nam-mem-4/dung/`, lưu 16 khung sạch vào `ban-thu/v4-nam-cam-1/dung/`. Giữ nguyên nhịp, biên độ đầu, vai, ngực, đai, nơ và `vi-tri.csv`.
+## Xem gì
 
-**Tóc hướng xuống xòe ít hơn.** Bề ngang tóc ở y 110–175 đang là 89 px lúc nghỉ, lên 110 px ở khung 5, hở nền giữa tóc và vai. Sửa còn **tối đa 97 px**, mỗi bên ra không quá 4 px. Tóc rủ theo trọng lực, chỉ ngọn lay nhẹ, trễ sau ngực 1–2 khung; gốc và thân lọn áp vào vai. Vẫn phải thấy tóc động, không đứng cứng.
+- [Ảnh trước và sau](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-cam-2/claude-kiem/truoc-sau.png): bảy vũ khí, hàng trên cùng là cách cầm cũ.
+- [GIF quay người ở cỡ trong game](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-cam-2/cam/turn-1.gif) và [bản chậm ¼](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-cam-2/cam/turn-4.gif).
+- [GIF đứng thở trên nền map](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-cam-2/cam/map-1.gif) và [bản chậm ¼](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-cam-2/cam/map-4.gif).
 
-**Sáu vết ở mép**, số khớp [ảnh khoanh](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-mem-4/claude-kiem/vet-con-lai.png), tọa độ trên khung 360:
+Ảnh chỉ có trên máy chủ dự án vì chưa duyệt.
 
-| Số | Hướng, khung | Ở đâu | Phải thành |
-|---:|---|---|---|
-| 1 | Phải, 2–6, rõ nhất 3–5 | x 179–185, y 269: khe hở thấy nền giữa gấu áo và quần, cao 1 px | Vải quần nối kín sau gấu |
-| 2 | Phải, 3–5 | x 205–212, y 249–270: mẩu quần thẳng đứng thò ra sau gấu | Ống quần nằm gọn sau gấu áo |
-| 3 | Phải, 1–7 | Mép trái dải lưng, y 195–240: răng cưa trắng đen | Mép liền như khung 0 |
-| 4 | Xuống, 3–6 | x 150–165, y 262–275 và cạnh trong ống quần kia: miếng vá thấy rõ cạnh | Nếp vải liền, không thấy cạnh miếng vá |
-| 5 | Xuống, 4–7 | Ngọn dải lưng bên trái, x 168–180, y 212–240: nét cũ còn trên áo. Bên phải tua có vệt chấm mờ | Áo sau dải lưng và tua sạch |
-| 6 | Xuống, 3–7 | Mép trong lọn tóc bên phải: viền kem của tay áo dính vào tóc | Mép tóc chỉ có màu tóc |
+## Cần biết khi duyệt
 
-## Vì sao chưa tự nhiên
+- **Kiếm, Đao, Bút chúc mũi xuống**, không dựng lên như trước.
+- **Quạt hướng xuống bị tay áo che một phần.** Vẫn nhận ra là quạt ở cỡ trong game.
+- **Cung hướng xuống đè lên mép nơ đai**, vì cung nằm ngang trước người.
+- **Vũ khí còn là hình pixel cũ của game**, nét chưa hợp với người. Vẽ lại ở Phase 10.
 
-1. **Cán chạy dọc cẳng tay.** Tay buông thì cán trong nắm tay gần vuông góc với cẳng tay. Đổi góc −19 chỉ làm vũ khí tránh mặt, không sửa được lỗi này.
-2. **Bàn tay mở.** Thế đứng đã duyệt có ngón duỗi, tay hơi ra sau. Nam V3 và `v4-nam-4/` có nắm tay khép trước hông nên trước đây đỡ lộ.
-3. **Bảy vũ khí chung một tay.** Thương, Trượng và Quạt cần khuỷu gập.
+## Studio game review bản thứ hai
 
-## Ba thế cầm
+Theo bảy câu trong [AGENTS.md](../../AGENTS.md#studio-game-review-đồ-họa).
 
-[Ảnh mẫu: hàng trên là hiện tại, ba hàng dưới là đề xuất](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-the-dung-5-trang-bi/mau-the-cam.png), dựng bằng `mau-the-cam.py` cùng thư mục. Đường cam là vai, khuỷu, nắm tay. Tọa độ trên khung 360, chân ở y 315. Góc tính từ thẳng đứng, dương là ngả sang phải, theo kim đồng hồ.
+| Câu | Kết quả |
+|---|---|
+| 1. Sống động | Đạt. Đầu nhấc 11–12 px trên khung 360, như bản 1B đã duyệt |
+| 2. Dáng | Đạt. Ba thế khác nhau rõ, ung dung |
+| 3. Chuyển động | Đạt trên từng khung. Đi, đánh và tung chiêu thuộc phase sau |
+| 4. Trang bị | Đạt. Vũ khí nằm trong nắm tay ở ba hướng, dây cung luôn ở trên, quay người không lật |
+| 5. Thú cưỡi | Không áp dụng |
+| 6. Đồng bộ | Người đạt. Vũ khí còn nét cũ, để Phase 10 |
+| 7. Nổi bật | Đạt. Nhận ra bảy món, tách khỏi cỏ và đường đá |
 
-| Thế | Vũ khí | Hướng phải: vai, khuỷu, nắm tay | Góc |
-|---|---|---|---|
-| Hạ kiếm | Kiếm, Đao, Bút, Cung | (168,128) (155,168) (160,203) | Kiếm 130, Đao 125, Bút 130, Cung 112 lật để dây hướng lên |
-| Chống | Thương, Trượng | (168,128) (166,168) (222,176) | 7, chuôi chạm đất |
-| Trước ngực | Quạt | (168,128) (168,170) (203,150) | 20, lật |
+Năm chỗ giao sửa ở [bản 146](lich-su/146-claude-sua-phase-1c.md) đều đã hết: dải lưng đủ màu và liền đai, không còn nét thừa cạnh hông, vải sau tua liền, cung không lật, góc Kiếm, Đao, Bút đúng.
 
-| Thế | Hướng xuống: vai, khuỷu, nắm tay | Góc |
-|---|---|---|
-| Hạ kiếm | (158,122) (148,165) (143,203) | Kiếm, Đao, Bút −140, Cung −150, đều lật |
-| Chống | (158,122) (134,152) (118,176) | 0, lật |
-| Trước ngực | (158,122) (143,165) (166,157) | −10 |
+## Đã kiểm và chưa kiểm
 
-- **Hướng trái lật gương hướng phải**, cả người lẫn vũ khí. Hai hình ngang hiện tại đã gần như đối xứng.
-- **Hướng xuống làm cùng lượt.** Để kiếm dựng khi nhìn xuống mà chúc mũi khi nhìn ngang thì mỗi lần quay người vũ khí sẽ nhảy.
-- Số trên là điểm bắt đầu, được chỉnh tối đa 6 px và 10 độ khi nhìn thấy đẹp hơn. Ghi số cuối vào `vi-tri.csv`.
+- Đã xem: đai, dải lưng, tua ở cả 8 khung hai hướng; gấu áo hướng phải và tóc hướng xuống cạnh bản 1B; nắm tay của bảy món × ba hướng ở khung 0 và 4; ảnh trên nền map và quay người.
+- Đã chạy lại: [nét và màu](do-net-mau.py) 184/184 `ok` (168 khung ghép, 16 khung đứng); script của Codex xác nhận tay và tóc trùng bản thứ nhất, chuôi Thương và Trượng đứng yên.
+- Chưa xem GIF lúc chạy liên tục, chỉ xem từng khung và đọc thời gian mỗi khung. Chưa chạy trong game: [game #319](https://github.com/giathanh/van-hon-van-dao/issues/319) chờ phase này.
 
-## Cách làm
+## Khi có câu trả lời
 
-1. Lấy các lớp đã dọn ở Bước 0, dùng thân không có tay phải (`right-than.png`, `down-than.png`). Không tách lại từ đầu.
-2. Vẽ **sáu cánh tay** bằng ImageGen: ba thế, hai hướng. Ảnh 1 là thế đứng đã duyệt, ảnh 2 là hình que của thế đó. Prompt **Người** trong [prompt chuẩn](../../docs/prompt-imagegen.md) cộng đoạn dưới.
-3. Tách mỗi cánh tay thành hai lớp: tay áo cùng mu bàn tay, và các ngón. Thứ tự: thân, vũ khí, các ngón, tay áo.
-4. Vẽ thế Hạ kiếm hướng phải trước, ghép Kiếm xem đạt rồi mới vẽ năm tay còn lại.
-5. Áp nhịp thở 1B: tay và vũ khí đi cùng nhau. Riêng Thương, Trượng thì chuôi đứng yên, nắm tay trượt dọc cán.
+- **Duyệt:** Claude ghi câu duyệt vào [duyet.md](../duyet.md), viết bản giao Phase 2 cho Codex, dùng khung đứng và tay cầm của `v4-nam-cam-2/` làm mẫu. Số đặt vũ khí cho game #319 lấy từ `v4-nam-cam-2/cam/vi-tri.csv`. Không thay bộ đang dùng.
+- **Cần sửa:** Claude giao Codex sửa đúng món và hướng đó vào `v4-nam-cam-3/`, giữ nguyên phần còn lại.
 
-```text
-Image 1 = locked character. Image 2 = arm guide: orange line is shoulder, elbow, fist.
-Redraw ONLY his right arm to follow the guide. Closed fist gripping an invisible round handle: four fingers wrapped on one side, thumb closing over them, relaxed wrist. The handle axis crosses the fist, never runs along the forearm. [ARM: hanging, elbow slightly bent | elbow bent 90 degrees, forearm forward | elbow bent, fist at chest height].
-Wide sleeve falls from the forearm by gravity, same cloud trim. Exactly one right arm; the left arm stays behind the back. Do not draw any weapon.
-Keep everything else identical: face, hair, robe, legs, colors, line weight, canvas, feet baseline. Uniform solid #FF00FF background.
-```
-
-Lưu `ban-thu/v4-nam-cam-1/`. Vũ khí dùng hình hiện có của game, chỉ để thử. Vũ khí V4 vẽ ở Phase 10; Thương và Trượng khi đó cao khoảng bằng người.
-
-## Tiêu chí hoàn thành
-
-- [ ] Bước 0: tóc hướng xuống rộng tối đa 97 px ở mọi khung, vẫn thấy lay; hết sáu vết; nhịp thở không yếu hơn bản đã duyệt. Có GIF cạnh `v4-nam-mem-4`.
-- [ ] Nắm tay khép quanh cán, cán lệch so với phương vuông góc với cẳng tay tối đa 40 độ. Quạt không tính.
-- [ ] Bảy vũ khí × ba hướng: không món nào che mắt, mũi, miệng; không chọc dưới y 318.
-- [ ] Không thừa tay, không hở ở vai, không còn dấu tay cũ trên áo.
-- [ ] Bóng đen ở cỡ 90 px phân biệt được ba thế cầm.
-- [ ] Quay phải, xuống, trái trong một GIF: vũ khí không đổi kiểu cầm.
-- [ ] Khi thở, vũ khí lệch tối đa 1 px so với nắm tay; chuôi Thương, Trượng lệch 0 px.
-- [ ] Mọi khung `ok` với [script nét màu](do-net-mau.py). Kèm ảnh ghép, GIF ở cỡ trong game và prompt đã dùng.
-
-## Xong thì giao lại
-
-Giao **Claude** kiểm theo [studio game review](../../AGENTS.md#studio-game-review-đồ-họa), rồi chủ dự án duyệt. Chưa mở Phase 2 trước khi phase này đạt, vì khung đi cũng cần tay cầm.
-
-Chưa kiểm: ảnh mẫu là hình que đè lên hình tĩnh, chưa có cánh tay thật và chưa chạy trong game.
-
-## Không được ghi đè
-
-`v4-nam-the-dung-5/`, `v4-nam-the-dung-5-trang-bi/`, `v4-nam-mem-3/`, `v4-nam-mem-4/`, mọi bản thử cũ, bộ V3, atlas, gói đã phát hành, repo game. Hình V4 [chưa vào `main`](phase-v4.md#v4-tách-riêng-cho-tới-khi-đạt-chuẩn).
+Việc khác giữ theo [bảng trạng thái](../README.md). Không ghi đè `v4-nam-cam-1/`, `v4-nam-cam-2/`, `v4-nam-the-dung-5/`, `v4-nam-the-dung-5-trang-bi/`, `v4-nam-mem-3/`, `v4-nam-mem-4/`, mọi bản thử cũ, bộ V3, atlas, gói đã phát hành, repo game.
