@@ -20,6 +20,9 @@ Mỗi lượt vẽ = **khối chung** + **khối của mục** + dòng việc tr
 | Quái viền đen dày, mảng cel cứng, lệch hẳn nhân vật | Image 2 là nam đã duyệt, không lấy quái khác làm mẫu nét. Đo bằng `do-net-mau.py` |
 | Đứng yên như tượng vì chỉ vai nhấc 1–2 px | Đầu, vai, ngực cùng nhấc khoảng 4% chiều cao, tay và tóc trễ 1–2 khung. Xem thử ở cỡ 90 px |
 | Đứng yên nhấp nháy, thi pháp chỉ đổi tay, áo tối đi khi đổi động tác | Mục "Chuyển động mềm", hình que từng khung, khung đứng số 0 ở hai đầu |
+| Tóc, dải lưng, tua cùng đung đưa một nhịp, trông như một khối cứng | Cho lệch đỉnh: tóc trễ 1 khung sau thân, dải lưng và tua trễ 2 khung |
+| Bộ phận vẽ rời rồi ghép vào bị nhạt nét, nhạt da, teo cỡ, lộ viền tròn ở khớp | Đưa đúng bộ phận đã duyệt, phóng lớn, làm mẫu nét. Bỏ câu "thin delicate outlines", không viền ở đầu khớp. Đo tay bằng `do-tay.py` |
+| Hở nền giữa tóc và áo, tay và thân sau khi tách lớp | Vẽ đủ phần bị che, để lớp dưới nằm chồng vào trong. Không khoét lớp dưới theo lớp trên |
 | Đai, tua, ngọc nhân đôi hoặc đổi bên | Ghi vị trí phụ kiện theo bên cơ thể, đếm từng khung |
 
 ## Mẫu nét và màu
@@ -206,6 +209,7 @@ Same camera, scale, light, line weight and shading as image 1; a viewer must not
 - [ ] Đặt cạnh nam đã duyệt trên cùng nền, cỡ game: nhìn như một người vẽ.
 - [ ] Đếm bộ phận và phụ kiện từng khung.
 - [ ] Xem GIF đúng nhịp ở cỡ game, cả chỗ nối vòng.
+- [ ] Hiệu ứng ghép lên cỏ và đá của bản đồ thật, cỡ trong game: thấy rõ hình và hệ, không lẫn với vùng cảnh báo đỏ của boss.
 - [ ] Icon xem ở 24 px. Bản đồ chồng lên bản cũ để soát đường và vật cản.
 - [ ] Vẽ lại tối đa hai lượt trong một lần giao; còn lỗi thì ghi vị trí lỗi.
 - [ ] Lưu prompt thực tế, ảnh tham chiếu, màu nền cạnh bản thử.

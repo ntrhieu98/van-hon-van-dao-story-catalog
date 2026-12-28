@@ -1,6 +1,6 @@
 # Bàn giao theo ngày
 
-**[Mở bản mới nhất · 28/12/2026 · Phase 2 · Chờ duyệt nam đi, chọn bản 8 hay khung xương](2026-12-28/nam-di.md)** · [Bảng chia phase](2026-12-28/phase-v4.md)
+**[Mở bản mới nhất · 28/12/2026 · Phase 2 · Mời duyệt nam đi bản 11](2026-12-28/nam-di.md)** · [Bảng chia phase](2026-12-28/phase-v4.md)
 
 ## Việc và trạng thái
 
@@ -8,7 +8,7 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 | Trạng thái | Việc | Người nhận | Đang chờ |
 |---|---|---|---|
-| Chờ duyệt | [Phase 2: nam đi phải và xuống, chọn bản 8 hay khung xương cho hướng phải](2026-12-28/nam-di.md), [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54) | Chủ dự án | |
+| Chờ duyệt | [Phase 2: nam đi hướng phải và xuống, bản 11, và chọn kiểu chân](2026-12-28/nam-di.md), [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54) | Chủ dự án | |
 | Bị chặn | [Phase 3–4: nam đi hướng trái và lên, thi pháp, ngồi thiền](2026-12-28/phase-v4.md), [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) | Codex | Phase 2 được duyệt |
 | Bị chặn | [Phase 5–6: Cuồng Lang, Sa Hạt, Cổ Lôi Giao đổi nét, màu và sửa dáng](2026-12-28/phase-v4.md), [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36) | Codex | Phase 4 được duyệt |
 | Bị chặn | [Phase 7: nữ đứng yên](2026-12-28/phase-v4.md), [#55](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/55) | Codex | Phase 6 được duyệt |
@@ -25,11 +25,25 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 | Ngày | Bàn giao | Kế hoạch issue | Kiểm tra |
 |---|---|---|---|
-| 2026-12-28 | [Phase 2](2026-12-28/nam-di.md) · [Bảng chia phase](2026-12-28/phase-v4.md) | Xem các mục trong bàn giao | [Script kiểm](2026-12-27/kiem-thu-v4.py) · [Đo nét và màu](2026-12-28/do-net-mau.py) · [Đo độ nét chi tiết](2026-12-28/do-do-net.py) · [Thử trang bị](2026-12-28/thu-trang-bi.py) |
+| 2026-12-28 | [Phase 2](2026-12-28/nam-di.md) · [Bảng chia phase](2026-12-28/phase-v4.md) | Xem các mục trong bàn giao | [Script kiểm](2026-12-27/kiem-thu-v4.py) · [Đo nét và màu](2026-12-28/do-net-mau.py) · [Đo độ nét chi tiết](2026-12-28/do-do-net.py) · [Thử trang bị](2026-12-28/thu-trang-bi.py) · [Đo tay](2026-12-28/do-tay.py) |
 | 2026-12-27 | [Tiếp tục V4 sau nhóm Vạn Tượng Thành](2026-12-27/lich-su/93-codex-tiep-sau-van-tuong-v4.md) · [Bản chấm](2026-12-27/cham-v4.md) | [Catalog #25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) · [#35](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/35) | [Script kiểm](2026-12-27/kiem-nhan-vat.py) · [Đo lệch khung](2026-12-27/do-lech-khung.py) · [Khớp màu](2026-12-27/khop-mau.py) · [So với khung đi](2026-12-27/so-voi-khung-di.py) · [Ảnh duyệt](2026-12-27/anh-duyet.py) · [Tách nền chiêu](2026-12-27/tach-nen.py) · [Đưa hình duyệt vào](2026-12-27/dua-hinh-duyet-vao.py) · [Đóng gói hình](2026-12-27/dong-goi-hinh.py) |
 | 2026-12-26 | [Vẽ lại dáng đi Tần Mặc](2026-12-26/handoff-review-do-hoa-codex.md) | [Nhân vật A–E](2026-12-26/ke-hoach-issue-v3.md) · [Thế giới F–M](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | [Kết quả V3](2026-12-26/kiem-tra-v3.txt) |
 
 ## Lịch sử ngày 28/12/2026
+
+- [Codex giao kiểm tay phải khi đi bản 11](2026-12-28/lich-su/183-codex-kiem-nam-di-ban-11.md)
+
+- [Claude giao sửa script ghép tay bản 11](2026-12-28/lich-su/182-claude-nam-di-ban-11.md)
+
+- [Codex giao kiểm tay phải khi đi bản 10](2026-12-28/lich-su/181-codex-kiem-nam-di-ban-10.md)
+
+- [Claude giao sửa tay phải khi đi bản 10](2026-12-28/lich-su/180-claude-nam-di-ban-10.md)
+
+- [Codex giao kiểm tay phải khi đi bản 9](2026-12-28/lich-su/179-codex-kiem-nam-di-ban-9.md)
+
+- [Claude giao sửa tay phải khi đi bản 9](2026-12-28/lich-su/178-claude-nam-di-ban-9.md)
+
+- [Claude xin duyệt nam đi bản 8, chủ dự án chưa duyệt](2026-12-28/lich-su/177-claude-xin-duyet-nam-di.md)
 
 - [Codex giao kiểm nam đi bản 8 và khung xương bản 2](2026-12-28/lich-su/176-codex-kiem-nam-di-ban-8.md)
 
