@@ -76,7 +76,6 @@ Mỗi phiên nhận bàn giao có từ ba nhân vật hoặc ba chiêu độc l�
 - **Kết quả ngắn:** tối đa năm dòng mỗi phần, chỉ ghi lỗi và đường dẫn, không gửi lại ảnh.
 - **Kiểm lại:** phiên chính tự mở ảnh của phần được báo `ĐẠT` hoặc `NGHI`, vì bỏ sót lỗi tốn thêm cả một vòng vẽ. Phần `CHƯA ĐẠT` có vị trí lỗi rõ ràng thì không cần mở lại.
 - **Tránh ghi đè nhau:** mỗi subagent chỉ ghi vào thư mục của nó. Chỉ phiên chính sửa `handoff/`, tạo issue và chạy `ship`.
-- Tài khoản Codex đang chọn còn dưới 20% thì vẽ lần lượt từng phần, để hết hạn mức giữa chừng không bỏ dở nhiều hình cùng lúc.
 
 ### Vòng tự động
 
@@ -91,7 +90,7 @@ Hai automation của Orca, `Handoff bot: Codex` và `Handoff bot: Claude`, mỗi
 - Chỉ Claude chạy `ship`, vào hai lúc: ngay sau khi viết bản giao Chủ dự án (chỉ tài liệu và script), và khi bộ đã duyệt được thay và kiểm xong (cả hình). Viết commit message tiếng Anh vào một tệp tạm rồi chạy `python3 tools/handoff-bot.py ship TỆP_MESSAGE ĐƯỜNG_DẪN...`, liệt kê đúng đường dẫn mình đã sửa. Lệnh này kéo `main`, dựng catalog, chặn hình chưa duyệt và thông tin riêng tư, rồi commit, mở PR và merge. Nó báo lỗi thì sửa nguyên nhân, không merge bằng cách khác.
 - Merge xong lần cuối thì viết bản `**Người nhận: Không ai.**` và `ship` bản đó. Vòng dừng tại đây.
 
-Trước mỗi lượt Codex, bot xem hạn mức 5 giờ và hạn mức tuần. Tài khoản đang chọn còn dưới 5% thì bot chuyển Orca sang tài khoản Codex còn nhiều nhất rồi gọi tiếp. Mọi tài khoản đều hết thì cả Codex và Claude chờ, bot tự chạy lại khi hạn mức hồi. Codex nhận một bàn giao mà thư mục bản thử đã có tệp dở từ lượt bị ngắt thì kiểm rồi làm tiếp trong thư mục đó, không vẽ lại từ đầu.
+Bot không đọc usage và không đổi tài khoản, vì điều khoản OpenAI cấm cấu hình dịch vụ để né hạn mức. Agent cũng không tự làm hai việc này. Hết hạn mức thì lượt chạy hỏng, bot thử lại một lần rồi dừng; hạn mức hồi thì người dùng chạy `reset`. Codex nhận một bàn giao mà thư mục bản thử đã có tệp dở từ lượt bị ngắt thì kiểm rồi làm tiếp trong thư mục đó, không vẽ lại từ đầu.
 
 Bot tự dừng và đánh dấu workspace trong Orca khi một bản bàn giao được gọi 2 lần mà chưa giao tiếp, hoặc sau 24 lượt liên tiếp chưa tới Chủ dự án. Xem tình trạng bằng `python3 tools/handoff-bot.py status`. Xử lý xong nguyên nhân thì chạy `reset`.
 

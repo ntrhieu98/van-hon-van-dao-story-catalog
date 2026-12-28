@@ -14,7 +14,6 @@ ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / '.git' / 'handoff-bot.json'
 TRIES = 2    # starts for one version of a handoff: more means the agent ends without passing it on
 PAUSE = 600  # seconds before a second try: a new agent takes a while to show up as working
-SPARE = 5    # percent of a Codex limit that must be left to start: a run that dies at once helps nobody
 STARTS = 24  # starts in a row without reaching the owner
 OWNER = 'Chủ dự án'
 HOLD = ('Bị chặn', 'Chờ duyệt', 'Xong')  # states of a handoff that start nobody
@@ -73,42 +72,8 @@ def tell(state, key, message):
     return message
 
 
-def codex_accounts():
-    """[(id, percent left, when it is usable again)] for Orca's Codex accounts, the selected one first."""
-    data = orca('account', 'list')
-    active = data['codex']['activeAccountId']
-    read = {a['accountId']: a['rateLimits'] for a in data['rateLimits'].get('inactiveCodexAccounts') or []}
-    read[active] = data['rateLimits'].get('codex')
-    rows = []
-    for account in [active] + [a['id'] for a in data['codex']['accounts'] if a['id'] != active]:  # None: the system sign-in
-        limits = read.get(account) or {}
-        windows = [w for w in (limits.get(n) for n in ('session', 'weekly', 'monthly')) if w]
-        if limits.get('status') != 'ok' or not windows:
-            rows.append((account, None, 0))  # Orca could not read it
-            continue
-        left = [(100 if w['resetsAt'] and w['resetsAt'] / 1000 < time.time() else 100 - w['usedPercent'], w['resetsAt'] or 0)
-                for w in windows]
-        rows.append((account, min(l for l, _ in left), max([r / 1000 for l, r in left if l < SPARE], default=0)))
-    return rows
-
-
-def codex_ready(state, key):
-    """None when Codex can start, after moving to another account if the selected one is used up."""
-    rows = codex_accounts()
-    if not rows or rows[0][1] is None or rows[0][1] >= SPARE:
-        return None  # an unreadable selected account is tried as it is
-    state['tries'].pop(key, None)  # the last run ended because of the limit, not because of the work
-    others = [r for r in rows[1:] if r[1] is not None and r[1] >= SPARE]
-    if others:
-        orca('account', 'select', '--agent', 'codex', '--account', max(others, key=lambda r: r[1])[0])
-        return None
-    known = [r[2] for r in rows if r[1] is not None]
-    save(state)
-    return tell(state, key + ':limit', 'Bot bàn giao: mọi tài khoản Codex đã hết hạn mức, tự chạy tiếp lúc '
-                + time.strftime('%H:%M ngày %d/%m', time.localtime(min(known))))
-
-
 def due(agent):
+    # Never read usage or switch accounts here: OpenAI's terms forbid configuring the service to avoid usage limits.
     text, receiver = newest()
     state, key = load(), hashlib.sha256(text.encode()).hexdigest()[:16]
     if receiver == 'Không ai':
@@ -128,9 +93,6 @@ def due(agent):
         return f"{', '.join(working)} still open or working here"
     if state['tries'].get(key) and time.time() - state.get('last', 0) < PAUSE:
         return f'{receiver} was started for this handoff moments ago'
-    waiting = codex_ready(state, key) if agent == 'codex' else None
-    if waiting:
-        return waiting
     tries = state['tries'].get(key, 0)
     if tries >= TRIES:
         return tell(state, key, f'Bot bàn giao dừng: {receiver} chạy {tries} lần mà chưa giao tiếp')
@@ -196,8 +158,6 @@ if __name__ == '__main__':
         print('\n'.join(' | '.join(r) for r in tasks(' '.join(rest))) or 'none')
     elif command == 'status':
         print('receiver:', newest()[1], '| working here:', busy() or 'nobody', '|', load())
-        for account, left, _ in codex_accounts():
-            print('codex account', (account or 'system')[:8], 'unknown' if left is None else f'{left}% left')
         print('\n'.join(' | '.join(r) for r in tasks()))
     elif command == 'reset':
         STATE.unlink(missing_ok=True)

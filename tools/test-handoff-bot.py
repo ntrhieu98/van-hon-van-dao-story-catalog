@@ -11,15 +11,6 @@ agents = lambda state: (box / 'agents.json').write_text(json.dumps(
                            {'agent': 'codex', 'state': 'working', 'worktreeId': 'id::/elsewhere'}]}}))
 
 
-def accounts(first, second, resets=3600):
-    """Percent used of the selected Codex account and of the other one."""
-    limits = lambda used: {'status': 'ok' if used is not None else 'error', 'weekly': {'usedPercent': 9, 'resetsAt': None},
-                           'session': {'usedPercent': used, 'resetsAt': (time.time() + resets) * 1000}}
-    (box / 'accounts.json').write_text(json.dumps({'result': {
-        'codex': {'activeAccountId': 'one', 'accounts': [{'id': 'two'}, {'id': 'one'}]},
-        'rateLimits': {'codex': limits(first), 'inactiveCodexAccounts': [{'accountId': 'two', 'rateLimits': limits(second)}]}}}))
-
-
 def bot(*a):
     env = {**os.environ, 'PATH': f"{bin_}:{os.environ['PATH']}"}
     done = subprocess.run(['python3', str(repo / 'tools/handoff-bot.py'), *a], capture_output=True, text=True, env=env)
@@ -39,8 +30,7 @@ def handoff(line):
 try:
     (repo / 'tools').mkdir(parents=True); (repo / 'handoff').mkdir(); bin_.mkdir()
     shutil.copy(Path(__file__).with_name('handoff-bot.py'), repo / 'tools')
-    (bin_ / 'orca').write_text(f'#!/bin/sh\necho "$@" >> {box}/orca.log\n[ "$1" = account ] && cat {box}/accounts.json || cat {box}/agents.json\n')
-    accounts(10, 10)
+    (bin_ / 'orca').write_text(f'#!/bin/sh\necho "$@" >> {box}/orca.log\ncat {box}/agents.json\n')
     # The stand-in for "gh pr merge" merges the pushed branch into main on the remote.
     (bin_ / 'gh').write_text(f'#!/bin/sh\n[ "$2" = create ] && echo https://example.test/pull/1 && exit\n'
                              f'cd {repo} && git push -q origin HEAD:main\n')
@@ -62,16 +52,6 @@ try:
     assert (box / 'orca.log').read_text().count('--unread') == 1, 'the owner is told once'
     handoff('**Người nhận là Claude.** Check.'); assert bot('due', 'claude')[0] == 0, 'a new handoff starts again'
 
-    log = lambda: (box / 'orca.log').read_text()
-    handoff('**Người nhận: Codex.** limits'); accounts(99, 98)
-    assert [bot('due', 'codex')[0] for _ in range(3)] == [1, 1, 1] and bot('due', 'claude')[0] == 1, 'all used up: everyone waits'
-    assert log().count('hết hạn mức') == 1 and 'account select' not in log(), 'told once, nothing to switch to'
-    accounts(99, 98, resets=-1); assert bot('due', 'codex')[0] == 0 and 'account select' not in log(), 'goes on after the reset'
-    later(); accounts(99, 40); assert bot('due', 'codex')[0] == 0 and 'account select --agent codex --account two' in log()
-    later(); assert bot('due', 'codex')[0] == 0, 'a run that hit the limit is not counted as a failed try'
-    later(); accounts(99, None); assert bot('due', 'codex')[0] == 1, 'never moves to an account it cannot read'
-    later(); accounts(None, 10); assert bot('due', 'codex')[0] == 0, 'an unreadable selected account is tried'
-
     for state in ('Bị chặn', 'Chờ duyệt', 'Xong'):
         handoff(f'**Người nhận: Codex.** **Trạng thái: {state}.**'); assert bot('due', 'codex')[0] == 1, 'a held handoff starts nobody'
     handoff('**Người nhận: Codex.** **Trạng thái: Sẵn sàng.**\n\n## Old\n\nTrạng thái: Bị chặn'); assert bot('due', 'codex')[0] == 0
@@ -84,6 +64,8 @@ try:
     handoff('Nothing here'); assert bot('due', 'codex')[0] == 1, 'no receiver, no start'
     for n in range(24): handoff(f'**Người nhận: Codex.** {n}'); assert bot('due', 'codex')[0] == 0
     handoff('**Người nhận: Codex.** last'); assert bot('due', 'codex')[0] == 1, 'the limit of starts in a row'
+
+    assert 'account' not in (box / 'orca.log').read_text(), 'never reads usage or switches accounts'
 
     message = box / 'message'; message.write_text('docs(handoff): x\n\nBody.')
     ship = lambda *p: bot('ship', str(message), *p)

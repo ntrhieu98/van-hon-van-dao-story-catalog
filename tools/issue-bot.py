@@ -27,7 +27,6 @@ LABELS = {'agent-approved', 'wontfix', 'duplicate', 'invalid', 'question'}  # ag
 TRIES = 2
 OPEN = 3      # pull requests of the bot waiting for a person
 PAUSE = 600   # seconds a new run may take to show up as working
-CLAUDE = 85   # percent of a Claude limit: the handoff bot needs the rest
 DAY = 86400
 BLOCKER = re.compile(r'(?<![\w/])([\w.-]+/[\w.-]+)?#(\d+)\b')
 
@@ -120,22 +119,12 @@ def running():
             and a['worktreeId'].split('::')[0] in repos and a['worktreeId'].split('::')[1] != str(GAME)]
 
 
-def claude_used():
-    limits = base.orca('account', 'list')['rateLimits'].get('claude') or {}
-    if limits.get('status') != 'ok':
-        return 0
-    return max((w['usedPercent'] for w in (limits.get('session'), limits.get('weekly'))
-                if w and (w['resetsAt'] or 0) / 1000 > time.time()), default=0)
-
-
 def due():
     state = load()
     if time.time() - state['last'] < PAUSE:
         return 'a run was started moments ago'
     if running():
         return 'an earlier run is still working'
-    if claude_used() >= CLAUDE:
-        return 'the Claude limit is nearly used up'
     rows, waiting = look(state)
     if waiting >= OPEN:
         return f'{waiting} pull requests wait for a person'
@@ -180,7 +169,7 @@ if __name__ == '__main__':
         state = load()
         rows, waiting = look(state)
         print('running:', [a['title'] for a in running()] or 'nobody', '| last issue:', state['now'],
-              '| open pull requests of the bot:', waiting, '| Claude used:', f'{claude_used()}%')
+              '| open pull requests of the bot:', waiting)
         for issue, _, no in rows:
             print(f"#{issue['number']} {no or 'READY'} · {issue['title']}")
     else:
