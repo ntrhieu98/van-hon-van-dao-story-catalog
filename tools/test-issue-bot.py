@@ -38,11 +38,11 @@ assert waits(body.format('#7'), 'open') == 'blocked by #7' and waits(body.format
 seen.clear(); assert waits(body.format('Không có, làm được ngay.'), 'open') is None and not seen, 'numbers elsewhere do not block'
 seen.clear(); assert waits(body.format('Không có.') + '\nLiên quan: #7\n', 'open') is None and not seen, 'a related issue does not block'
 
-world = {'issues': [issue(5), issue(7), issue(3, labels=['bug']), issue(2, labels=['priority']), issue(8, 'NONE', labels=['bug'], talk=1)], 'pulls': [], 'agents': [], 'used': 10}
+world = {'issues': [issue(5), issue(7), issue(3, labels=['bug']), issue(2, labels=['priority']), issue(8, 'NONE', labels=['bug'], talk=1)], 'pulls': [], 'agents': []}
 def orca(*a):
     if a[0] == 'repo': return {'repos': [{'id': 'g', 'path': str(bot.GAME)}, {'id': 'other', 'path': '/x'}]}
     if a[0] == 'agent': return {'agents': world['agents']}
-    return {'rateLimits': {'claude': {'status': 'ok', 'session': {'usedPercent': world['used'], 'resetsAt': (time.time() + 99) * 1000}}}}
+    raise AssertionError(f'the bot must not call orca {a}')
 def gh(*a):
     if a[0] == 'pr': return world['pulls']
     return [say('run this', 5, 'NONE')] if '/comments' in a[1] else world['issues']
@@ -52,7 +52,6 @@ assert bot.comments(world['issues'][3]) == [], 'comments by strangers are droppe
 agent = lambda path, state='working': {'worktreeId': path, 'state': state, 'title': 't'}
 world['agents'] = [agent('g::/tree')]; assert bot.due(), 'one at a time'
 world['agents'] = [agent(f'g::{bot.GAME}'), agent('other::/y'), agent('g::/tree', 'done')]
-world['used'] = 90; assert bot.due(); world['used'] = 10
 world['pulls'] = [pull(n, 'OPEN', f'claude/issue-{n}-x') for n in (90, 91, 92)]; assert bot.due(), 'too many unread pull requests'
 world['pulls'] = []
 def pick():
