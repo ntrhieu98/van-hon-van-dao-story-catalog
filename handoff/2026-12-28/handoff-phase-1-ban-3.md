@@ -1,7 +1,7 @@
 # Phase 1B · Nam đứng yên phải thấy rõ đang thở · bản 3 · 28/12/2026
 
 **Người nhận: Codex.**
-**Trạng thái: Bị chặn.** Chờ chủ dự án chọn thế đứng ở [Phase 1A](handoff-phase-1a.md). Thế được chọn thay `v4-nam-4/` làm khung nghỉ và ảnh gốc.
+**Trạng thái: Bị chặn.** Chờ chủ dự án duyệt thế đứng ở [Phase 1A](handoff-phase-1a.md). Thế được duyệt thay `v4-nam-4/` làm khung nghỉ và ảnh gốc.
 
 Chủ dự án xem bản 2 và **chưa duyệt**: "Phải có nhịp thở của nhân vật, chứ trong nhân vật cứng đơ như tượng quá".
 
@@ -35,6 +35,8 @@ Thở ra hạ sâu hơn mức nghỉ 1–2 px rồi mới về, để có cảm 
 2. Vẽ bằng ImageGen **ba dáng chính** mỗi hướng: nghỉ, đỉnh hít vào, giữa lúc thở ra. Ngực, vai, nếp áo, tay áo và tóc phải vẽ khác nhau thật, không chỉ dịch ảnh. Ảnh gốc `v4-nam-4/`, prompt **Người** cộng câu đứng yên mới trong **Chuyển động mềm** của [prompt chuẩn](../../docs/prompt-imagegen.md).
 3. Các khung giữa dựng bằng script, chia lớp: đầu, thân, tay trái, tay phải, tóc, dải lưng, tua. Mỗi lớp có độ trễ riêng. Xử lý ở 1080 px rồi thu một lần, như bản 2.
 4. Mặt giữ đúng người: dịch cả khối đầu, không vẽ lại mặt.
+
+Tay trái chắp sau lưng thì chỉ khuỷu nhích theo vai; dòng "Cánh tay, bàn tay" áp cho tay phải. Dựng trên khung vuông 1080 px để tay áo và tóc lay không bị cắt.
 
 Làm hướng phải trước, tự kiểm đạt rồi mới làm hướng xuống. Lưu `ban-thu/v4-nam-mem-3/dung/`, cùng cấu trúc bản 2.
 
