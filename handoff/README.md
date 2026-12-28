@@ -1,6 +1,6 @@
 # Bàn giao theo ngày
 
-**[Mở bản mới nhất · 28/12/2026 · Duyệt Phase 1C · Nam cầm bảy vũ khí](2026-12-28/the-cam-vu-khi.md)** · [Bảng chia phase](2026-12-28/phase-v4.md)
+**[Mở bản mới nhất · 28/12/2026 · Phase 1D · Duyệt bảy vũ khí V4](2026-12-28/the-cam-vu-khi.md)** · [Bảng chia phase](2026-12-28/phase-v4.md)
 
 ## Việc và trạng thái
 
@@ -8,13 +8,13 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 | Trạng thái | Việc | Người nhận | Đang chờ |
 |---|---|---|---|
-| Chờ duyệt | [Phase 1C: nam cầm bảy vũ khí, có vẽ lại vũ khí ngay không, cho sửa game #319 không](2026-12-28/the-cam-vu-khi.md), [#74](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/74) | Chủ dự án | |
-| Bị chặn | [Phase 2–4: nam đi bốn hướng, thi pháp, ngồi thiền](2026-12-28/phase-v4.md), [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) | Codex | Phase 1C được duyệt |
+| Chờ duyệt | [Phase 1D: duyệt bảy vũ khí theo nét V4](2026-12-28/the-cam-vu-khi.md), [#58](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/58), [#74](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/74) | Chủ dự án | |
+| Bị chặn | [Phase 2–4: nam đi bốn hướng, thi pháp, ngồi thiền](2026-12-28/phase-v4.md), [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) | Codex | Phase 1D được duyệt |
 | Bị chặn | [Phase 5–6: Cuồng Lang, Sa Hạt, Cổ Lôi Giao đổi nét, màu và sửa dáng](2026-12-28/phase-v4.md), [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36) | Codex | Phase 4 được duyệt |
 | Bị chặn | [Phase 7: nữ đứng yên](2026-12-28/phase-v4.md), [#55](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/55) | Codex | Phase 6 được duyệt |
 | Bị chặn | [Phase 8: Vực Khởi Nguyên và đạo cụ](2026-12-28/phase-v4.md), [#56](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/56) | Codex | Phase 7 được duyệt |
 | Bị chặn | [Phase 9: 16 icon chiêu](2026-12-28/phase-v4.md), [#57](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/57) | Codex | Phase 8 được duyệt |
-| Bị chặn | [Phase 10: vũ khí cầm tay và nam đánh kiếm](2026-12-28/phase-v4.md), [#58](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/58), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) | Codex | Phase 9 được duyệt |
+| Bị chặn | [Phase 10: nam đánh kiếm](2026-12-28/phase-v4.md), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) | Codex | Phase 9 được duyệt |
 | Bị chặn | [Phase 11: rồng cưỡi duỗi dài, uốn lượn](2026-12-28/phase-v4.md), [#63](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/63) | Codex | Phase 10 được duyệt |
 | Bị chặn | [Phase 12 trở đi: phần còn lại theo mẫu đã duyệt](2026-12-28/phase-v4.md), [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36), [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#55](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/55), [#56](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/56), [#57](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/57), [#58](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/58), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62), [#63](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/63) | Codex | Phase 11 được duyệt |
 | Chờ duyệt | [Tám icon nông sản](2026-12-27/cham-v4.md), [#10](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/10) | Chủ dự án | |
@@ -25,11 +25,25 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 | Ngày | Bàn giao | Kế hoạch issue | Kiểm tra |
 |---|---|---|---|
-| 2026-12-28 | [Phase 1C](2026-12-28/the-cam-vu-khi.md) · [Bảng chia phase](2026-12-28/phase-v4.md) | Xem các mục trong bàn giao | [Script kiểm](2026-12-27/kiem-thu-v4.py) · [Đo nét và màu](2026-12-28/do-net-mau.py) · [Đo độ nét chi tiết](2026-12-28/do-do-net.py) · [Thử trang bị](2026-12-28/thu-trang-bi.py) |
+| 2026-12-28 | [Phase 1D](2026-12-28/the-cam-vu-khi.md) · [Bảng chia phase](2026-12-28/phase-v4.md) | Xem các mục trong bàn giao | [Script kiểm](2026-12-27/kiem-thu-v4.py) · [Đo nét và màu](2026-12-28/do-net-mau.py) · [Đo độ nét chi tiết](2026-12-28/do-do-net.py) · [Thử trang bị](2026-12-28/thu-trang-bi.py) |
 | 2026-12-27 | [Tiếp tục V4 sau nhóm Vạn Tượng Thành](2026-12-27/lich-su/93-codex-tiep-sau-van-tuong-v4.md) · [Bản chấm](2026-12-27/cham-v4.md) | [Catalog #25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) · [#35](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/35) | [Script kiểm](2026-12-27/kiem-nhan-vat.py) · [Đo lệch khung](2026-12-27/do-lech-khung.py) · [Khớp màu](2026-12-27/khop-mau.py) · [So với khung đi](2026-12-27/so-voi-khung-di.py) · [Ảnh duyệt](2026-12-27/anh-duyet.py) · [Tách nền chiêu](2026-12-27/tach-nen.py) · [Đưa hình duyệt vào](2026-12-27/dua-hinh-duyet-vao.py) · [Đóng gói hình](2026-12-27/dong-goi-hinh.py) |
 | 2026-12-26 | [Vẽ lại dáng đi Tần Mặc](2026-12-26/handoff-review-do-hoa-codex.md) | [Nhân vật A–E](2026-12-26/ke-hoach-issue-v3.md) · [Thế giới F–M](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | [Kết quả V3](2026-12-26/kiem-tra-v3.txt) |
 
 ## Lịch sử ngày 28/12/2026
+
+- [Codex giao kiểm Cung và Trượng bản 3](2026-12-28/lich-su/164-codex-kiem-cung-truong-ban-3.md)
+
+- [Claude giao sửa dây Cung và vàng Trượng](2026-12-28/lich-su/163-claude-sua-cung-truong.md)
+
+- [Codex giao kiểm bảy vũ khí V4](2026-12-28/lich-su/162-codex-kiem-bay-vu-khi-v4.md)
+
+- [Claude giao vẽ sáu vũ khí theo mẫu Kiếm](2026-12-28/lich-su/161-claude-ve-sau-vu-khi.md)
+
+- [Codex giao kiểm ba tư thế bản 7 và Kiếm V4](2026-12-28/lich-su/160-codex-kiem-ba-tu-the-kiem.md)
+
+- [Claude giao đổi ba tư thế và vẽ Kiếm V4](2026-12-28/lich-su/159-claude-doi-the-kiem-v4.md)
+
+- [Claude xin duyệt Phase 1C bản 6, chủ dự án đã duyệt](2026-12-28/lich-su/158-claude-xin-duyet-1c-ban-6.md)
 
 - [Codex giao kiểm Cung, Bút và Quạt bản 6](2026-12-28/lich-su/157-codex-kiem-cung-but-quat.md)
 
