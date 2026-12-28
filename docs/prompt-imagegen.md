@@ -49,7 +49,7 @@ Accessories by the character's own left/right: [LIST]. Exactly one of each in ev
 Poses, one per cell, in order: [describe each cell by hip, legs, arms, head].
 ```
 
-Dáng đứng của người trẻ, chiến đấu: thêm `Weight on one leg, feet clearly apart, open chest, broad relaxed shoulders, asymmetric silhouette. Not timid, not at attention, arms not hanging straight.` NPC hiền hoặc già thì theo tính cách, vẫn không đối xứng như ảnh thẻ.
+Dáng đứng của người trẻ, chiến đấu: đơn giản, đúng chất tiên hiệp, dùng chung cho afk và khớp với dáng ngồi thiền. Thêm `Simple, serene xianxia bearing: upright back, open chest, relaxed shoulders, one hand behind the lower back, the other hanging naturally, feet slightly apart with flat soles, weight gently on one leg. Not timid, not at attention, no fighting stance, no hand on hip.` Đứng và ngồi thiền của một người thì vẽ chung một sheet. NPC hiền hoặc già thì theo tính cách, vẫn không đối xứng như ảnh thẻ.
 
 Đi: thêm `Follow the stick figure in image 3 exactly, frame by frame: orange limbs are the near side, blue limbs the far side. Paint the far leg and shoe one tone darker with folds. Frames 5-8 are the opposite step of frames 1-4.` Đi bộ, gối không nhấc như chạy; chân trụ lùi đều.
 

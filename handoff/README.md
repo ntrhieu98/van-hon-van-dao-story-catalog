@@ -1,6 +1,6 @@
 # Bàn giao theo ngày
 
-**[Mở bản mới nhất · 28/12/2026 · Phase 1A: thế đứng tự nhiên và ngầu hơn cho nam](2026-12-28/handoff-phase-1a.md)** · [Bảng chia phase](2026-12-28/phase-v4.md)
+**[Mở bản mới nhất · 28/12/2026 · Phase 1A · Chờ chủ dự án duyệt thế đứng](2026-12-28/handoff-phase-1a.md)** · [Bảng chia phase](2026-12-28/phase-v4.md)
 
 ## Việc và trạng thái
 
@@ -8,8 +8,8 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 | Trạng thái | Việc | Người nhận | Đang chờ |
 |---|---|---|---|
-| Đang làm | [Phase 1A: ba phương án thế đứng cho nam](2026-12-28/handoff-phase-1a.md), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) | Codex | |
-| Bị chặn | [Phase 1B: nam đứng yên phải thấy rõ đang thở](2026-12-28/handoff-phase-1-ban-3.md), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) | Codex | Chủ dự án chọn thế đứng |
+| Chờ duyệt | [Phase 1A: thế đứng, hạ người, ngồi thiền của nam](2026-12-28/handoff-phase-1a.md), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) | Chủ dự án | |
+| Bị chặn | [Phase 1B: nam đứng yên phải thấy rõ đang thở](2026-12-28/handoff-phase-1-ban-3.md), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) | Codex | Chủ dự án duyệt thế đứng |
 | Bị chặn | [Phase 2–4: nam đi bốn hướng, thi pháp, ngồi thiền](2026-12-28/phase-v4.md), [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) | Codex | Phase 1B được duyệt |
 | Bị chặn | [Phase 5–6: Cuồng Lang, Sa Hạt, Cổ Lôi Giao đổi nét, màu và sửa dáng](2026-12-28/phase-v4.md), [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36) | Codex | Phase 4 được duyệt |
 | Bị chặn | [Phase 7: nữ đứng yên](2026-12-28/phase-v4.md), [#55](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/55) | Codex | Phase 6 được duyệt |
@@ -31,6 +31,8 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 | 2026-12-26 | [Vẽ lại dáng đi Tần Mặc](2026-12-26/handoff-review-do-hoa-codex.md) | [Nhân vật A–E](2026-12-26/ke-hoach-issue-v3.md) · [Thế giới F–M](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | [Kết quả V3](2026-12-26/kiem-tra-v3.txt) |
 
 ## Lịch sử ngày 28/12/2026
+
+- [Claude giao Phase 1A bản 2](2026-12-28/lich-su/130-claude-phase-1a-ban-2.md)
 
 - [Codex giao tiếp sau nhóm Diêu Quang Mộng Cảnh](2026-12-28/lich-su/94-codex-tiep-sau-dieu-quang-v4.md)
 - [Codex giao tiếp sau nhóm Thái Hằng Di Chỉ](2026-12-28/lich-su/95-codex-tiep-sau-thai-hang-v4.md)
@@ -98,6 +100,24 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 - [Codex giao kiểm Phase 1 bản 2](2026-12-28/lich-su/126-codex-kiem-phase-1-ban-2.md)
 
 - [Claude xin duyệt Phase 1 bản 2, chủ dự án chưa duyệt](2026-12-28/lich-su/127-claude-xin-duyet-phase-1.md)
+
+- [Claude giao ba thế đứng Phase 1A](2026-12-28/lich-su/128-claude-phase-1a.md)
+
+- [Codex giao kiểm ba thế đứng Phase 1A](2026-12-28/lich-su/129-codex-kiem-phase-1a.md)
+
+- [Codex giao kiểm Phase 1A bản 2](2026-12-28/lich-su/131-codex-kiem-phase-1a-ban-2.md)
+
+- [Claude giao Phase 1A bản 3](2026-12-28/lich-su/132-claude-phase-1a-ban-3.md)
+
+- [Codex giao kiểm Phase 1A bản 3](2026-12-28/lich-su/133-codex-kiem-phase-1a-ban-3.md)
+
+- [Claude giao Phase 1A bản 4](2026-12-28/lich-su/134-claude-phase-1a-ban-4.md)
+
+- [Codex giao kiểm Phase 1A bản 4](2026-12-28/lich-su/135-codex-kiem-phase-1a-ban-4.md)
+
+- [Claude giao Phase 1A bản 5](2026-12-28/lich-su/136-claude-phase-1a-ban-5.md)
+
+- [Codex giao kiểm Phase 1A bản 5](2026-12-28/lich-su/137-codex-kiem-phase-1a-ban-5.md)
 
 ## Lịch sử ngày 27/12/2026
 
