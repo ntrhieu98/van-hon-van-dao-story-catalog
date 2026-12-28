@@ -1,7 +1,7 @@
 # Phase 2 · Kiểm tay phải khi đi bản 9 · 28/12/2026
 
 **Người nhận: Claude.**
-**Trạng thái: Xong.** Claude kiểm chưa đạt, giao [bản 10](../nam-di.md).
+**Trạng thái: Xong.** Claude kiểm chưa đạt, giao [bản 10](180-claude-nam-di-ban-10.md).
 
 Lần sửa đầu sau góp ý về tay ở [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54). Claude kiểm theo [yêu cầu và tiêu chí](178-claude-nam-di-ban-9.md#tiêu-chí-hoàn-thành) và mục studio trong AGENTS.md trước khi trình chủ dự án.
 

@@ -1,7 +1,7 @@
 # Phase 2 · Gợi ý cho tay trái khi đi và khi đứng · 28/12/2026
 
 **Người nhận: Chủ dự án.**
-**Trạng thái: Xong.** Chủ dự án chọn 28/12/2026: "A". [Bản 12](../nam-di.md).
+**Trạng thái: Xong.** Chủ dự án chọn 28/12/2026: "A". [Bản 12](186-claude-nam-di-ban-12.md).
 
 Bạn trả lời [bản 11](184-claude-xin-duyet-nam-di-ban-11.md): "ok nhưng xem lại pose lúc afk đi, di chuyển mà tay trái để sau lưng hơi lạ (studio game review cho gợi ý)". Claude hiểu là tay phải và chân của bản 11 đã ổn, còn tay trái lúc đi và dáng đứng afk cần xem lại. Chưa ghi vào `duyet.md` vì Phase 2 còn sửa. Issue: [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62).
 

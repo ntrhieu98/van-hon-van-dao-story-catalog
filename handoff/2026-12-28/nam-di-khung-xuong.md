@@ -1,7 +1,7 @@
 # Phase 2 · Thử vẽ nam đi hướng phải theo khung xương · 28/12/2026
 
 **Người nhận: Codex.**
-**Trạng thái: Xong.** Bản 1 và bản 2 đã vẽ, chủ dự án "ok" bản 11 trên chân bản 8, nên [tiếp tục với chân đó](nam-di.md).
+**Trạng thái: Xong.** Bản 1 và bản 2 đã vẽ, chủ dự án "ok" bản 11 trên chân bản 8, nên [tiếp tục với chân đó](lich-su/190-claude-xin-duyet-nam-di-ban-13.md).
 
 Chủ dự án muốn Codex vẽ lại dáng đi dựa trên khung xương tính bằng máy, rồi tự xem và chọn. Làm **ngay sau khi xong [bản 7](lich-su/173-claude-nam-di-ban-7.md)**, giao Claude cả hai một lượt, **trước khi** mời chủ dự án duyệt Phase 2. Issue: [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54).
 

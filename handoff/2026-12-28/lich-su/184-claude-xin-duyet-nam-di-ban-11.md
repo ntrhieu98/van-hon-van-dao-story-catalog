@@ -1,7 +1,7 @@
 # Duyệt Phase 2 · Nam đi, tay phải vung tự nhiên · 28/12/2026
 
 **Người nhận: Chủ dự án.**
-**Trạng thái: Xong.** Chủ dự án trả lời 28/12/2026: "ok nhưng xem lại pose lúc afk đi, di chuyển mà tay trái để sau lưng hơi lạ (studio game review cho gợi ý)". [Gợi ý của Claude](../nam-di.md).
+**Trạng thái: Xong.** Chủ dự án trả lời 28/12/2026: "ok nhưng xem lại pose lúc afk đi, di chuyển mà tay trái để sau lưng hơi lạ (studio game review cho gợi ý)". [Gợi ý của Claude](185-claude-goi-y-tay-trai.md).
 
 Bạn chê bản 8: "Chưa ổn, dáng đi tay phải tự nhiên". Codex đã vẽ mới tay phải cho cả 16 khung và sửa ba lần, ra bản 11. Tay giờ vung ra sau rồi ra trước thân, ngược nhịp với chân, khuỷu gập và bàn tay thả lỏng. Đầu, thân và chân giữ như bản 8. Issue: [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54).
 
