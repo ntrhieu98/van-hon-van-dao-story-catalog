@@ -18,6 +18,7 @@ Mỗi lượt vẽ = **khối chung** + **khối của mục** + dòng việc tr
 | Đáy bị cắt phẳng, dính mảnh ô bên cạnh, chấm rời | Lề 12% mỗi ô, cắt theo đường viền, ngưỡng alpha |
 | Sửa một ô thì các ô khác bị đổi | ImageGen không giữ nguyên điểm ảnh: chỉ lấy ô đã sửa, ghép vào sheet cũ bằng script |
 | Quái viền đen dày, mảng cel cứng, lệch hẳn nhân vật | Image 2 là nam đã duyệt, không lấy quái khác làm mẫu nét. Đo bằng `do-net-mau.py` |
+| Đứng yên như tượng vì chỉ vai nhấc 1–2 px | Đầu, vai, ngực cùng nhấc khoảng 4% chiều cao, tay và tóc trễ 1–2 khung. Xem thử ở cỡ 90 px |
 | Đứng yên nhấp nháy, thi pháp chỉ đổi tay, áo tối đi khi đổi động tác | Mục "Chuyển động mềm", hình que từng khung, khung đứng số 0 ở hai đầu |
 | Đai, tua, ngọc nhân đôi hoặc đổi bên | Ghi vị trí phụ kiện theo bên cơ thể, đếm từng khung |
 
@@ -60,7 +61,7 @@ One continuous motion, each cell a small step from the previous one: anticipatio
 Same robe color, same shoe color, same light as image 1 in every cell; never darker or greyer. No two neighboring cells with identical legs in an action.
 ```
 
-Đứng yên thì thay hai câu giữa bằng: `Quiet breathing: chest and shoulders rise 1-2 px over four cells and fall over four. Feet, hips and head position do not move. Only hair tips, sleeve hems and tassel drift.`
+Đứng yên thì thay hai câu giữa bằng: `Clearly visible breathing, never a statue: on the inhale the chest swells, shoulders and head rise together about 4 percent of the body height, arms drift slightly outward, knees straighten a little; on the exhale everything sinks and relaxes. Hair tips, sleeves, sash and tassel sway later than the chest, each at its own moment. Feet stay planted.`
 
 Khung đứng số 0 chép bằng script vào đầu và cuối động tác, không nhờ ImageGen vẽ lại. Màu áo, giày lệch thì chỉnh bằng script theo khung đứng.
 
