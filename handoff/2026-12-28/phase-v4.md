@@ -26,8 +26,8 @@ Chủ dự án dặn 28/12/2026: làm sáu task đã ghim (#36, #54, #55, #56, #
 
 | Phase | Làm gì | Số hình | Duyệt điều gì | Issue |
 |---:|---|---:|---|---|
-| **1A · đang mở** | Nam: một thế đứng tiên hiệp đơn giản hướng phải và xuống, kèm dáng hạ người và ngồi thiền | 4 | Đứng ung dung, không khép nép; đứng, afk và ngồi thiền là một bộ | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) |
-| 1B | Nhịp thở trên thế đứng đã duyệt, hai hướng | 16 | Nhìn ở cỡ trong game thấy rõ đang thở | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) |
+| 1A · đã duyệt | Nam: một thế đứng tiên hiệp đơn giản hướng phải và xuống, kèm dáng hạ người và ngồi thiền | 4 | Đứng ung dung, không khép nép; đứng, afk và ngồi thiền là một bộ | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) |
+| **1B · đang mở** | Nhịp thở trên thế đứng đã duyệt, hai hướng | 16 | Nhìn ở cỡ trong game thấy rõ đang thở, vũ khí đi theo tay | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) |
 | 2 | Nam đi hướng phải và xuống: sửa màu giày, tay thiếu, cỡ đầu; màu tóc và áo khớp khung đứng đã duyệt ở Phase 1, nối êm | 16 | Đứng sang đi không nhảy hình, không đổi màu | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54) |
 | 3 | Nam đi hướng trái và lên: sửa tóc tím, áo xám, cỡ đầu | 16 | Bốn hướng là cùng một người | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54) |
 | 4 | Nam thi pháp hướng phải 10 khung, ngồi thiền 4 khung | 14 | Có lấy đà, ra lực, thu về; afk lâu ngồi thở êm; màu không đổi | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) |
@@ -70,8 +70,23 @@ Claude chơi thử trên server test (nhánh PR #294, `?art=v4`), nam cầm ki�
 | Rồng cưỡi: cuộn tròn một ảnh, đi sang phải mà đầu quay trái, người đứng sau lưng rồng | Phase 11 và code |
 | Ngồi thiền thì rồng biến mất ngay, không có động tác chuyển | Chủ dự án chọn ở Phase 11: giữ, hoặc cho rồng nằm cạnh |
 
+## Kiểm mang trang bị 28/12/2026
+
+Chủ dự án dặn khi duyệt Phase 1A: "kiểm chứng thêm lúc mang trang bị". Claude ghép trang bị của game lên bốn dáng đã duyệt bằng [script](thu-trang-bi.py), theo đúng cách đặt của game. Từ đây mỗi phase vẽ nam đều kèm `vi-tri.csv` và ảnh ghép này.
+
+| Thấy gì | Xử lý ở |
+|---|---|
+| Đứng hướng xuống: bảy vũ khí nằm đúng tay, không che mặt | Đạt |
+| Đứng hướng phải: góc nghiêng cũ của game (`lean: 14`) làm Kiếm, Đao, Trượng che mặt. Đổi thành −19 thì cả bảy món đạt | Code, nhánh PR #294. Không phải vẽ lại |
+| Ngồi thiền và hạ người: cầm vũ khí dựng đứng, Thương, Trượng và Cung chọc xuống dưới mặt đất | Phase 4. Đề xuất: cất vũ khí khi ngồi |
+| Ngân Nguyệt Ngọc Quan chồng lên quan hoa sen, thành hai mũ | Phase 10: vẽ ngọc quan ôm búi tóc, hoặc bản tóc không có hoa sen |
+| Vũ khí đeo lưng, cánh, pháp trận, linh châu: đúng chỗ, không che mặt | Đạt |
+| Vũ khí và phụ kiện còn là nét pixel cũ, lệch với người V4 | Phase 10 |
+| Đổi màu tóc, y phục, đai, giày: chưa thử được, vì cần bản đồ lớp riêng cho từng khung V4 | Code và script tách lớp, sau Phase 2 |
+
 ## Ghi lại để sau
 
 - Tiến độ, bản thử và lỗi tồn của ba luồng cũ: [bản 122](lich-su/122-claude-ba-luong-v4.md). Mười danh sách trong `2026-12-27/muc/` giữ làm tra cứu, không phải lệnh vẽ.
 - [PR game #294](https://github.com/giathanh/van-hon-van-dao/pull/294): quái lệch mặt đất khi đổi tư thế vì ảnh cắt sát; script chép hình bỏ qua thư mục `lan-*` và `net-mem/`. Xử lý trước khi thử Phase 5 trong game.
+- Bản xem thử `?art=v4` vẽ nam V4 không có trang bị nào, nên chưa kiểm trang bị trong game được. Đề xuất một issue cho repo game, đang chờ chủ dự án bảo tạo: `feat(v4): vẽ vũ khí và trang phục lên nam V4 trong bản xem thử`, dùng vị trí tay theo từng khung và góc hướng phải −19.
 - Repo game cần hai issue để chạy khung đứng, thi pháp và tọa kỵ mới. Làm trên nhánh V4 sau khi mẫu của phase tương ứng được duyệt, không vào `main`.

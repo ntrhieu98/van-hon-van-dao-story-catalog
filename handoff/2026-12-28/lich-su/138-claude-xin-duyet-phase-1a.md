@@ -3,12 +3,12 @@
 **Người nhận: Chủ dự án.**
 **Trạng thái: Chờ duyệt.**
 
-Claude kiểm [bản 5](lich-su/137-codex-kiem-phase-1a-ban-5.md) của [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) và thấy đạt. Trả lời một câu: **"Duyệt Phase 1A"**, hoặc ghi chỗ cần sửa. Duyệt chỉ mở [Phase 1B: nhịp thở](handoff-phase-1-ban-3.md), hình [chưa vào `main`](phase-v4.md#v4-tách-riêng-cho-tới-khi-đạt-chuẩn).
+Claude kiểm [bản 5](137-codex-kiem-phase-1a-ban-5.md) của [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) và thấy đạt. Trả lời một câu: **"Duyệt Phase 1A"**, hoặc ghi chỗ cần sửa. Duyệt chỉ mở [Phase 1B: nhịp thở](../handoff-phase-1-ban-3.md), hình [chưa vào `main`](../phase-v4.md#v4-tách-riêng-cho-tới-khi-đạt-chuẩn).
 
 ## Xem gì
 
-- [Ảnh so sánh](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-the-dung-5/so-sanh.png): từ trái sang là mẫu gốc, đứng, hạ người, ngồi thiền, đứng hướng phải. Hàng dưới là cỡ 90 px và bóng đen.
-- [GIF đứng, hạ người, ngồi thiền](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-the-dung-5/afk.gif).
+- [Ảnh so sánh](../../../assets/imagegen/sheets/characters/ban-thu/v4-nam-the-dung-5/so-sanh.png): từ trái sang là mẫu gốc, đứng, hạ người, ngồi thiền, đứng hướng phải. Hàng dưới là cỡ 90 px và bóng đen.
+- [GIF đứng, hạ người, ngồi thiền](../../../assets/imagegen/sheets/characters/ban-thu/v4-nam-the-dung-5/afk.gif).
 
 Ảnh chỉ có trên máy chủ dự án vì chưa duyệt.
 
@@ -23,12 +23,12 @@ Claude kiểm [bản 5](lich-su/137-codex-kiem-phase-1a-ban-5.md) của [#62](ht
 
 - Mép áo cạnh tua vàng là một đường liền, tua hết vệt đen. Đốm mờ cạnh bàn tay đã hết, viền tay áo chạm tay. Xem ở mức phóng 12 lần trên nền xanh và nền tối.
 - So với bản 4, hình hạ người chỉ đổi 250 điểm ảnh trong hai vùng cần sửa. Ba hình còn lại trùng từng byte, cả cỡ 800 và 360.
-- [Script nét và màu](do-net-mau.py) đạt 4/4.
+- [Script nét và màu](../do-net-mau.py) đạt 4/4.
 
 ## Khi duyệt xong
 
-Claude ghi câu duyệt vào [duyet.md](../duyet.md), đổi ảnh gốc trong [bản giao Phase 1B](handoff-phase-1-ban-3.md) từ `v4-nam-4/` sang `v4-nam-the-dung-5/dung/`, rồi giao Codex. Không thay bộ đang dùng.
+Claude ghi câu duyệt vào [duyet.md](../../duyet.md), đổi ảnh gốc trong [bản giao Phase 1B](../handoff-phase-1-ban-3.md) từ `v4-nam-4/` sang `v4-nam-the-dung-5/dung/`, rồi giao Codex. Không thay bộ đang dùng.
 
 Ghi lại cho lúc ghép vũ khí: tâm lòng bàn tay phải của `dung/right` khoảng (95, 470), trên bản 360 là (147, 202).
 
-Việc khác giữ nguyên theo [bảng trạng thái](../README.md). Không ghi đè `v4-nam-the-dung-1/` đến `v4-nam-the-dung-5/`, `v4-nam-4/`, `v4-nam-mem-1/` đến `v4-nam-mem-3/`, mọi bản thử cũ, bộ V3, atlas, gói đã phát hành, repo game.
+Việc khác giữ nguyên theo [bảng trạng thái](../../README.md). Không ghi đè `v4-nam-the-dung-1/` đến `v4-nam-the-dung-5/`, `v4-nam-4/`, `v4-nam-mem-1/` đến `v4-nam-mem-3/`, mọi bản thử cũ, bộ V3, atlas, gói đã phát hành, repo game.
