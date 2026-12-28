@@ -102,3 +102,7 @@ Thế đứng, hạ người và ngồi thiền của nam V4, [#62](https://gith
 Nam V4 đứng thở, [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62). Chỉ mở Phase 1C, chưa phải lệnh "merge V4": không đưa hình vào repo, không thay bộ đang dùng.
 
 - `assets/imagegen/sheets/characters/ban-thu/v4-nam-mem-4/` · 28/12/2026 · "Ok", trả lời câu "Bạn có duyệt Phase 1B, kèm yêu cầu tóc xòe ít hơn, để Codex sang phần tay cầm vũ khí không?" · bản `v4-nam-mem-4`
+
+Nam V4 cầm bảy vũ khí, [#74](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/74). Duyệt trừ ba tư thế Cung phải, Bút phải, Cung xuống: lấy lại tư thế của `v4-nam-cam-2`. Chỉ mở Phase 1D, chưa phải lệnh "merge V4": không đưa hình vào repo, không thay bộ đang dùng.
+
+- `assets/imagegen/sheets/characters/ban-thu/v4-nam-cam-6/` · 28/12/2026 · "tất cả ổn, ngoại trừ cần chọn những tư thế này - trước phải cung/bút - trước xuống cung" · bản `v4-nam-cam-6`

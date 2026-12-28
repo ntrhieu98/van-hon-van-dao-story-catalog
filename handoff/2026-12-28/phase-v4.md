@@ -28,7 +28,8 @@ Chủ dự án dặn 28/12/2026: làm sáu task đã ghim (#36, #54, #55, #56, #
 |---:|---|---:|---|---|
 | 1A · đã duyệt | Nam: một thế đứng tiên hiệp đơn giản hướng phải và xuống, kèm dáng hạ người và ngồi thiền | 4 | Đứng ung dung, không khép nép; đứng, afk và ngồi thiền là một bộ | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) |
 | 1B · đã duyệt | Nhịp thở trên thế đứng đã duyệt, hai hướng | 16 | Nhìn ở cỡ trong game thấy rõ đang thở, vũ khí đi theo tay | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) |
-| **1C · chờ duyệt** | Dọn mép và tóc của 1B, rồi [tay cầm vũ khí tự nhiên](the-cam-vu-khi.md): mười bàn tay nắm đúng cán, hướng phải và xuống, trái lật gương | 10 | Quay phải, trái nhìn đúng là đang cầm | [#74](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/74) |
+| 1C · đã duyệt | Dọn mép và tóc của 1B, rồi [tay cầm vũ khí tự nhiên](lich-su/158-claude-xin-duyet-1c-ban-6.md): bàn tay nắm đúng cán, hướng phải và xuống, trái lật gương | 10 | Quay phải, trái nhìn đúng là đang cầm | [#74](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/74) |
+| **1D · chờ duyệt** | [Đổi ba tư thế chủ dự án chọn, vẽ lại bảy vũ khí theo nét V4](the-cam-vu-khi.md). Claude đã kiểm đạt cả bảy món | 8 | Vũ khí và người như cùng một người vẽ | [#74](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/74), [#58](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/58) |
 | 2 | Nam đi hướng phải và xuống: sửa màu giày, tay thiếu, cỡ đầu; màu tóc và áo khớp khung đứng đã duyệt ở Phase 1, nối êm | 16 | Đứng sang đi không nhảy hình, không đổi màu | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54) |
 | 3 | Nam đi hướng trái và lên: sửa tóc tím, áo xám, cỡ đầu | 16 | Bốn hướng là cùng một người | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54) |
 | 4 | Nam thi pháp hướng phải 10 khung, ngồi thiền 4 khung | 14 | Có lấy đà, ra lực, thu về; afk lâu ngồi thở êm; màu không đổi | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) |
@@ -37,7 +38,7 @@ Chủ dự án dặn 28/12/2026: làm sáu task đã ghim (#36, #54, #55, #56, #
 | 7 | Nữ đứng yên hướng phải và xuống, theo nhịp thở đã duyệt ở Phase 1 | 16 | Nữ và nam cùng một bộ | [#55](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/55) |
 | 8 | Vực Khởi Nguyên: nền, lớp mây đảo, tiền cảnh; đá giếng, xe gỗ, lư hương và tối đa 10 đạo cụ từ `prop3-7` | 16 | Người, quái, cảnh đặt chung thấy hợp màu | [#56](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/56) |
 | 9 | 16 icon chiêu đầu tiên, khớp hiệu ứng đã duyệt | 16 | Nhận ra chiêu ở cỡ trong game | [#57](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/57) |
-| 10 | 7 vũ khí cầm tay và nam đánh kiếm 8 khung | 15 | Vũ khí nằm đúng tay, đòn có lực | [#58](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/58), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) |
+| 10 | Nam đánh kiếm 8 khung | 8 | Vũ khí nằm đúng tay, đòn có lực | [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) |
 | 11 | Rồng cưỡi: 12 khung bay và 4 khung nam ngồi | 16 | Thân duỗi dài, uốn lượn, người ngồi đúng lưng | [#63](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/63) |
 
 Lỗi cụ thể của Phase 2, 3, 6 nằm ở bảng "Claude kiểm để thử trong game" trong [bản 122](lich-su/122-claude-ba-luong-v4.md). Phase 2 và 3 giữ khung đang đạt, chỉ sửa khung lỗi.
@@ -82,12 +83,13 @@ Chủ dự án dặn khi duyệt Phase 1A: "kiểm chứng thêm lúc mang trang
 | Ngồi thiền và hạ người: cầm vũ khí dựng đứng, Thương, Trượng và Cung chọc xuống dưới mặt đất | Phase 4. Đề xuất: cất vũ khí khi ngồi |
 | Ngân Nguyệt Ngọc Quan chồng lên quan hoa sen, thành hai mũ | Phase 10: vẽ ngọc quan ôm búi tóc, hoặc bản tóc không có hoa sen |
 | Vũ khí đeo lưng, cánh, pháp trận, linh châu: đúng chỗ, không che mặt | Đạt |
-| Vũ khí và phụ kiện còn là nét pixel cũ, lệch với người V4 | Phase 10. Cán giữ độ dày, độ dài và điểm nắm của [Phase 1C](the-cam-vu-khi.md) để bàn tay vẫn khớp |
+| Vũ khí còn là nét pixel cũ, lệch với người V4 | [Phase 1D](the-cam-vu-khi.md). Cán giữ độ dày, độ dài và điểm nắm của Phase 1C để bàn tay vẫn khớp |
+| Phụ kiện còn là nét pixel cũ | Phase 12 trở đi, phần trang bị |
 | Đổi màu tóc, y phục, đai, giày: chưa thử được, vì cần bản đồ lớp riêng cho từng khung V4 | Code và script tách lớp, sau Phase 2 |
 
 ## Ghi lại để sau
 
 - Tiến độ, bản thử và lỗi tồn của ba luồng cũ: [bản 122](lich-su/122-claude-ba-luong-v4.md). Mười danh sách trong `2026-12-27/muc/` giữ làm tra cứu, không phải lệnh vẽ.
 - [PR game #294](https://github.com/giathanh/van-hon-van-dao/pull/294): quái lệch mặt đất khi đổi tư thế vì ảnh cắt sát; script chép hình bỏ qua thư mục `lan-*` và `net-mem/`. Xử lý trước khi thử Phase 5 trong game.
-- Bản xem thử `?art=v4` vẽ nam V4 không có trang bị nào, nên chưa kiểm trang bị trong game được. Đã giao [game #319](https://github.com/giathanh/van-hon-van-dao/issues/319), chờ Phase 1C.
+- Bản xem thử `?art=v4` vẽ nam V4 không có trang bị nào, nên chưa kiểm trang bị trong game được. Đã giao [game #319](https://github.com/giathanh/van-hon-van-dao/issues/319), chờ [#74](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/74) đóng.
 - Repo game cần hai issue để chạy khung đứng, thi pháp và tọa kỵ mới. Làm trên nhánh V4 sau khi mẫu của phase tương ứng được duyệt, không vào `main`.
