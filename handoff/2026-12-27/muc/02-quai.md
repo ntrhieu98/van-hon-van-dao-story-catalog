@@ -149,3 +149,155 @@ Nham Giáp Quy dùng `mob4-volcano-11/lan-2/`. Một lượt nền trong theo do
 Má gần ở idle và hurt cùng ba gai, gai dưới cùng ở hurt vàng hơn. Giữ theo idle dù prompt gốc ghi hai. Chân sau xa bị thân che ở windup, không xác nhận được số móng. Bản đầu run chỉ thấy ba móng mỗi bàn, attack có bốn móng sau gần và ba trên mỗi bàn trước.
 
 ImageGen nền xanh lá. Dòng đầu dùng run-ref.png. Lần sửa toàn khung còn thiếu móng sau xa nên dùng thêm foot-ref.png. Với attack-wide.png chỉ lấy bàn gần vì bàn xa sinh năm móng, dùng far-ref.png sửa riêng bàn xa. Chạy ghep.py rồi xuat.py trong lan-2. Đã đếm bốn móng trên cả bốn bàn run và ba bàn lộ ở attack. Chân sau xa ở attack vẫn khuất. Bốn PNG khác trùng từng byte với bản đầu. Sáu PNG không điểm rời, sheet sáu cụm không chạm biên ô, ba GIF giải mã đủ. Chưa thử trong game. Tiếp kiểm Hỏa Tích Dịch ở Thiên Công Thành.
+
+### Soát Thiên Công Thành
+
+[Hỏa Tích Dịch](../../../assets/imagegen/hieu-ung/quai-v4-5/mob4-volcano-2/lan-2/doi-chieu-canh-chan.png) · [Nhịp](../../../assets/imagegen/hieu-ung/quai-v4-5/mob4-volcano-2/lan-2/doi-chieu-nhip.png) · [Số đo](../../../assets/imagegen/hieu-ung/quai-v4-5/mob4-volcano-2/lan-2/kiem-tra.txt). Cánh xa còn lộ mép khi chạy, đánh và gục. Chân sau xa khi chùng và tay xa khi gục bị che. Mốc đầu dịch 36,6 px khi lặp ngồi và chạy mỗi ô 150 ms. Bước 3 tách idle khỏi vòng chạy, bổ sung khung đổi chân.
+
+Viêm Giác Câu có bốn móng mỗi ô. Thân duỗi ngang ở attack và down, run cách đế 18 px. Địa Hỏa Khôi Lỗi lộ hai chân khi gục và bốn ngón mỗi tay khi hurt. Chưa xác nhận sai số đầu ở góc ngửa và độ dài thân ngựa khi đổi góc. Không vẽ mới. Đã kiểm 18 PNG liền khối và chín GIF. Chưa thử trong game.
+
+### Soát Bắc Cương
+
+[Ba đoạn nối từ GIF gốc](../../../assets/imagegen/hieu-ung/quai-v4-5/kiem-bac-cuong/nhip.png) · [Diện tích theo alpha ≥ 128](../../../assets/imagegen/hieu-ung/quai-v4-5/kiem-bac-cuong/do.txt). Đã kiểm lại 18 PNG không điểm rời, ba sheet đọc được và chín GIF. Băng Giáp Tượng khi lấy đà và đánh có diện tích lần lượt 106,3% và 102,3% so với đứng, hai ngà và bốn vòng chân thấy rõ khi đánh. Đây là diện tích cả bóng hình, chưa xác nhận kích thước thân theo mốc giải phẫu. Tuyết Lang trúng đòn 180 ms ngửa mõm, nhắm mắt và co một chân trước rồi gục. Khi xem riêng vẫn dễ hiểu là tru. Lần sau thử hạ mõm, ép tai về sau, chỉ sửa hurt trong `mob3-snow-0/lan-2/` theo [prompt gốc](../../../assets/imagegen/hieu-ung/quai-v4-5/mob3-snow-0/prompt.txt).
+
+### Sương Ưng lần 2
+
+[Prompt ImageGen](../../../assets/imagegen/hieu-ung/quai-v4-5/mob3-snow-7/lan-2/prompt.txt) · [Trước](../../../assets/imagegen/hieu-ung/quai-v4-5/mob3-snow-7/lan-2/mong-attack-152434.png) · [Sau](../../../assets/imagegen/hieu-ung/quai-v4-5/mob3-snow-7/lan-2/mong-attack-sua-fff0da.png) · [Bảng kiểm](../../../assets/imagegen/hieu-ung/quai-v4-5/mob3-snow-7/lan-2/soat-sau-o.md). Dùng `mob3-snow-7/lan-2/`. Một lượt vẽ, thay 539 px ở chân bên phải màn hình trong attack. Thấy ba chóp móng trước ở mỗi chân. Năm PNG còn lại giữ nguyên từng byte, sáu PNG liền khối, sheet đủ sáu ô và ba GIF đọc được. Cánh xa còn chồng khi lấy đà và gục. Chưa kiểm trong game.
+
+### Tuyết Lang lần 2
+
+[Trước và sau](../../../assets/imagegen/hieu-ung/quai-v4-5/mob3-snow-0/lan-2/hurt-truoc-sau-fff0da.png) · [Prompt](../../../assets/imagegen/hieu-ung/quai-v4-5/mob3-snow-0/lan-2/prompt.txt) · [Bảng kiểm](../../../assets/imagegen/hieu-ung/quai-v4-5/mob3-snow-0/lan-2/soat-sau-o.md). Dùng `mob3-snow-0/lan-2/`. Mũi hạ dưới mắt, mắt nhắm, chân trước xa co. Đủ bốn chân và một đuôi, tai xa chìm trong bờm. Mắt đến mũi căn 24 px. Sáu PNG liền khối, năm PNG giữ nguyên từng byte. Ba GIF đọc được.
+
+### Soát Vạn Tượng Thành
+
+[Sáu tư thế](../../../assets/imagegen/hieu-ung/quai-v4-5/kiem-van-tuong/soat.png) · [Ba khung từ mỗi GIF đánh](../../../assets/imagegen/hieu-ung/quai-v4-5/kiem-van-tuong/danh.png) · [Kiểm 18 PNG và chín GIF](../../../assets/imagegen/hieu-ung/quai-v4-5/kiem-van-tuong/kiem.txt). U Hồn Quỷ Thị vươn tay gần, tay xa thu về eo. Tà Tu Quỷ Thị giữ bốn mặt tím mỗi ô, tay xa ở bên trái ảnh khi đánh. Ngón tay che nhau, chưa đếm chắc. Ở bước 3 cần thêm chuyển tiếp cho vạt áo chênh 24 px giữa đứng và chạy.
+
+Thiên Cơ Khôi Lỗi có hai nắm tay ở ô đánh, tay xa sát mặt. Đo trực tiếp trên GIF ở y 188, bàn gần từ x 87–128 sang 81–126, tâm lệch 4 px, vượt ngưỡng 2 px. Bàn xa từ 159–202 sang 158–204, tâm lệch 0,5 px. Cần sửa riêng bàn gần ở attack, giữ bàn xa và thân. Chưa xác nhận độc lập ngưỡng đầu 5% hay nhịp trong game.
+
+### Mười xúc tu
+
+[Sơ đồ đứng](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/so-do/idle.png) · [Bốn sơ đồ còn lại](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/so-do/bon-o.png) · [Prompt](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-3/prompt.txt) · [Trước và sau](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-3/idle-truoc-sau-fff0da.png). Mẫu đứng Mộng Thủy Quái `boss4-4/lan-3/idle.png` có đúng mười đầu, mỗi bên ba móc và hai cuộn sát đất. Không điểm rời. Mắt đến cằm căn 15,5 px ở cỡ xem. Ảnh mới 369 × 323, cũ 368 × 298. Lề trên nguồn còn 6 px, chóp vàng đủ. Chưa ghép sheet hay so nhịp.
+
+Tiếp dùng từng ảnh `so-do/<tư thế>.png` làm hướng dẫn cùng PNG gốc, giữ đúng mười đầu được đánh số, bỏ nhánh thừa và mọi dấu số. Kiểm riêng run, windup, hurt, down trong `lan-3/`. Giữ nguyên attack. Kiểm chiều cao và lề trước khi ghép.
+
+### Soát hai boss Diêu Quang
+
+[Khung GIF](../../../assets/imagegen/hieu-ung/quai-v4-5/kiem-dieu-quang/soat.png) · [Giới hạn hình theo pixel](../../../assets/imagegen/hieu-ung/quai-v4-5/kiem-dieu-quang/moc.txt) · [Kiểm PNG và GIF](../../../assets/imagegen/hieu-ung/quai-v4-5/kiem-dieu-quang/kiem.txt). Mỗi bộ theo thứ tự đứng, chạy, lấy đà, đánh, trúng đòn, gục. 12 PNG không điểm rời, sáu GIF giải mã đủ.
+
+Mộng Giao giữ đáy y 189, bề ngang 109 → 187 px từ đứng sang chạy, chóp sừng hạ 45 px. Bước 3 thêm tư thế nửa duỗi giữa hai ô này. Bờm hurt vẫn hồng. Mộng Cốt Vương ở run lệch trái 11 px và nâng cả ngai 3 px so với idle. Khi làm chuyển tiếp cần giữ ngai di chuyển liên tục. Đánh có hai tay, một tay vươn và một tay đặt trên sọ. Chưa xác nhận cỡ đầu 5% khi ngửa, cúi hoặc nhịp trong game.
+
+### Soát Thái Hằng ở cỡ GIF
+
+[So sáu dáng](../../../assets/imagegen/hieu-ung/quai-v4-5/kiem-thai-hang/soat.png) · [Đo](../../../assets/imagegen/hieu-ung/quai-v4-5/kiem-thai-hang/moc.txt) · [Kiểm 18 PNG và chín GIF](../../../assets/imagegen/hieu-ung/quai-v4-5/kiem-thai-hang/kiem.txt). Cốt Ma giữ trượng trong tay khi vung ngang. Cửu Đầu Mãng ở run khó tách các mõm sát ngực, ở windup hai đầu thấp bên trái chồng nhau. Dùng ảnh đếm đầu ở mục Thái Hằng Di Chỉ khi sửa mắt.
+
+Thủ Đài Thạch Linh giữ đáy y 212. **Đổi tay giữa lấy đà và đánh**. Tay gần bên trái ảnh có dây leo đang giơ lên lại hạ xuống hông, tay xa bên phải ảnh đấm ra. Lần sau sửa riêng windup để tay xa lấy đà, giữ tay gần thấp và giữ hai chân. Còn mắt sáng ở hurt và down.
+
+### Thiên Cơ Khôi Lỗi lần 2
+
+[Prompt](../../../assets/imagegen/hieu-ung/quai-v4-5/mob3-snow-3/lan-2/prompt.txt) · [So ba tư thế](../../../assets/imagegen/hieu-ung/quai-v4-5/mob3-snow-3/lan-2/kiem-3x-fff0da.png) · [Kiểm](../../../assets/imagegen/hieu-ung/quai-v4-5/mob3-snow-3/lan-2/kiem-tra.txt). Dùng bản thử `mob3-snow-3/lan-2/`. Ghép riêng phần dưới chân gần vào ô đánh. Đo lại hai khung GIF ở y 188, lấy hai mép khác nền. Tâm bàn gần 107,5 → 109 px, lệch 1,5 px so với 4 px trước đây. Tâm bàn xa 180,5 → 181 px. Cả hai trong ngưỡng 2 px. Năm PNG còn lại trùng từng byte, cả sáu liền khối, sheet có sáu cụm, ba GIF giải mã đủ. Chưa thử trong game.
+
+### Soát Vạn Linh Cốc và Vực Khởi Nguyên
+
+[Vạn Linh Cốc](../../../assets/imagegen/hieu-ung/quai-v4-5/kiem-van-linh/van-linh.png) · [Vực Khởi Nguyên](../../../assets/imagegen/hieu-ung/quai-v4-5/kiem-van-linh/vuc.png) · [Biên từng dáng](../../../assets/imagegen/hieu-ung/quai-v4-5/kiem-van-linh/moc.txt) · [Kiểm 30 PNG và 15 GIF](../../../assets/imagegen/hieu-ung/quai-v4-5/kiem-van-linh/kiem.txt). Mỗi con hai hàng, đọc ngang từ đứng, đi, lấy đà đến đánh, trúng và gục. PNG liền khối. Giữ các lưu ý ở hai mục gốc.
+
+- Thiết Bối Hùng vồ đúng tay gần, bàn chân sau ở run nhấc 9 px. Thanh Xà Đầm đổi đuôi sang phải ở hurt rồi sang trái ở down. Sửa riêng đuôi hurt, giữ đầu ngửa. Lôi Vũ Ưng có hai chân vươn ở attack, kiểm mắt hurt khi phóng to.
+- Cổ Hồn Thủ Vực cần đổi tay cầm châu ở idle và run sang tay gần. Cửu Vĩ Tàn Hồn ở run và attack có bàn sau chồng lên đuôi thấp nhất, chưa thấy tách rời. Còn kiểm ba mốc đầu vượt 5% đã ghi ở trên.
+
+### Mộng Thủy Quái bốn dáng lần 3
+
+[Trước và sau](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-3/bon-o-truoc-sau-fff0da.png) · [Nền tối](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-3/bon-o-truoc-sau-152434.png) · [Số đo](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-3/do-bon-o.txt). Prompt [run](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-3/prompt-run.txt), [sửa run](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-3/prompt-run-2.txt), [windup](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-3/prompt-windup.txt), [sửa windup](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-3/prompt-windup-2.txt), [hurt](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-3/prompt-hurt.txt), [down](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-3/prompt-down.txt). Dùng nguồn trong suốt, ảnh gốc và sơ đồ của từng dáng.
+
+Giữ `boss4-4/lan-3/*-thu.png` riêng. Run, hurt, down đủ mười đầu. Windup hết mỏ hồng ở cuộn 7, còn móc xanh đậm ngay trên cung 4 dưới giáp vai trái ảnh, dễ đọc thành đầu thứ 11. Đã vẽ hai lượt windup. Lượt sau cắt riêng vùng móc để sửa theo sơ đồ, giữ cuộn 7. Mắt–cằm căn tay 31 px ở ảnh 2×, chưa xác nhận ngưỡng 5% theo mốc thứ hai. Nếu đặt mắt run tại x 160 ở cỡ GIF, mép trái sẽ ra ngoài khoảng 19 px. Tăng bề rộng khung xem và giữ chung neo đầu khi ghép. Chưa ghép sheet hoặc GIF, giữ idle lần 3 và attack gốc.
+
+[Chi tiết kiểm bốn ô](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-3/soat-bon-o.md). Run và down thiếu lề 12% trong ô 512 px. Dùng ô 640 px khi ghép thử để giữ cỡ đầu.
+
+### Mộng Thủy Quái lần 4
+
+[Prompt sửa cục bộ](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-4/prompt.txt) · [Trước và sau](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-4/windup-truoc-sau-fff0da.png) · [Đo](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-4/do-windup.txt). Đủ mười đầu, hết móc trên cung 4, cuộn 7 nguyên. Kênh alpha trùng lần 3. Thay 2.663 điểm ảnh ở vùng (64,126)–(131,185).
+
+[Sáu dáng](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/kiem-neo/sau/so.png) · [Lề trái, trên, phải, dưới](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/kiem-neo/le.txt) · [Đi](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/kiem-neo/sau/move.gif) · [Đánh](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/kiem-neo/sau/attack.gif) · [Gục](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/kiem-neo/sau/down.gif). Ghép idle, run, hurt, down lần 3, windup lần 4 và attack gốc. Dùng ô thử 720 px vì khi căn mắt chung, run và attack cần lề ở hai phía đối diện. Lề nhỏ nhất 93 px, run còn 98 px bên trái. Neo mắt ước tính tại x 456, đáy y 570 trên sheet. Sáu ảnh liền khối, ba GIF 2, 4, 3 khung đúng thời lượng gốc. Chưa kiểm độc lập mốc mặt thứ hai, bước 3 hoặc nhịp trong game. Giữ nguyên atlas.
+
+### Thủ Đài Thạch Linh lần 2
+
+[Prompt tay](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/lan-2/prompt.txt) · [Prompt dây leo](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/lan-2/prompt-2.txt) · [Đối chiếu](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/lan-2/so-sanh-fff0da.png) · [GIF](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/lan-2/attack-thu.gif) · [Số đo](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/lan-2/kiem-tra.txt). Tay bên phải ảnh co lấy đà rồi đấm ra, tay gần hạ xuống hông. Hai cổ tay có dây leo. PNG liền khối, từ y 345 xuống trùng chân gốc. GIF bốn khung 1.050 ms. Đầu và thân trên được vẽ lại, còn kiểm cỡ đầu 5% và mắt sáng ở hurt, down. Chưa thay bộ gốc.
+
+### Đo đầu hai boss và thử căn lại Mộng Thủy Quái
+
+Đặt mốc tay trên ảnh phóng, dùng [script đo](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/kiem-dau/do.py) từ thư mục `quai-v4-5/`. Các tọa độ là điểm trong ô 400 × 400 của ảnh so, khoảng cách quy về pixel PNG. Thứ tự là mắt gần, mắt xa, cằm và đỉnh đá hoặc chóp mũ giữa trán. Mắt nhắm và góc ngửa làm mốc khó xác định.
+
+- Thủ Đài Thạch Linh có [sáu mặt](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/kiem-dau/mat.png), [số đo](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/kiem-dau/do.txt) và [bốn khung nối](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/kiem-dau/noi.png). Lấy đà lần 2 lệch −3,4% từ giữa hai mắt đến cằm và −1,9% từ đỉnh đá đến cằm. Tay xa đấm đúng bên, chân trụ đổi vị trí khi đánh. Khi trúng đòn hai mốc lệch −6,9% và −10,5%. Khi gục khoảng cách hai mắt tăng 21%. Còn sửa mắt sáng ở cả hai dáng rồi đo lại.
+- Mộng Thủy Quái có [sáu mặt](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/kiem-neo/moc/mat.png) và [số đo trước chỉnh](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/kiem-neo/moc/do.txt). Down ngắn 15,9% từ giữa hai mắt đến cằm và 10% từ mũ đến cằm. [Thử tăng riêng down 14% từ nguồn](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/kiem-neo/moc/thu.py), giảm x của attack 10 px để căn giữa hai mắt. [So sáu dáng](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/kiem-neo/thu-co/so.png) · [Gục](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/kiem-neo/thu-co/down.gif) · [Đánh](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/kiem-neo/thu-co/attack.gif) · [Đi](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/kiem-neo/thu-co/move.gif). Sáu cụm liền, [lề](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/kiem-neo/moc/le.txt) tối thiểu 100 trên ô 816, đọc đủ 9 khung GIF. Theo tỉ lệ mới, hai mốc down ước lệch −4,1% và +2,6%. [Mắt xa còn vệt xanh sáng](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/kiem-neo/moc/down.png). Kiểm lại mắt xa, thân và xúc tu lớn hơn khi gục, góc ngửa hurt (mũ đến cằm +10,1%) và khoảng cách mắt attack (−9,3%) trước khi chọn giữa `sau/` và `thu-co/`.
+
+### Cửu Đầu Mãng lần 3
+
+[Prompt 1](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-3/prompt.txt) · [Prompt 2](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-3/prompt-2.txt) · [Bản ghép mí](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-3/hurt-ghep-mi.png) · [Chín vùng mắt](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-3/kiem-ghep-chin-mat.png) · [Cỡ game](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-3/kiem-ghep-co-game.png). Dùng `hurt-ghep-mi.png`. Bản vẽ lại toàn ô `lan-3/hurt.png` làm đổi mõm và sừng. Đã dùng [script](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-3/ghep-mi.py) chỉ ghép vùng mắt từ lượt hai vào khung gốc. Đã kiểm lại mắt thứ bảy gần ngực hết sáng xanh, đủ chín đầu, 1.969 pixel đổi màu và kênh alpha trùng gốc. Còn kiểm tương quan cỡ đầu với idle và các đầu chồng ở run, windup.
+
+[GIF ghép mí](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-3/down-ghep-mi.gif) · [Biên bản](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-3/kiem-ghep.txt).
+
+### Thủ Đài Thạch Linh lần 3
+
+[Ảnh mẫu](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/lan-3/mau.png) · [Prompt](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/lan-3/prompt.txt) · [Ghép mí](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/lan-3/ghep.py) · [Trước và sau](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/lan-3/mat.png) · [GIF](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/lan-3/guc.gif) · [Đo lại](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/lan-3/do.txt).
+
+Dùng `lan-3/hurt.png` và `lan-3/down.png`. Cả bốn mắt khép, không còn vàng trên nền #152434. Alpha trùng bản gốc, đổi 635 và 685 pixel. Đã đọc ba khung 380, 180, 660 ms và xem ảnh nối. Mốc thủ công trên ô phóng 800 px, quy về PNG gốc, lần lượt là khoảng cách hai mắt, giữa mắt đến cằm, mắt gần đến cằm và đỉnh đá đến cằm. Hurt lệch +8,8%, −6,2%, +1,5%, −10,4%. Down lệch +25,7%, +2,7%, +3,6%, +3,9%. Chưa đạt đồng thời các mốc. Khi so với lần trước cần tính sai số đặt mốc mí khép và góc mặt. Chưa thử nền sáng và trong game.
+
+### Kiểm nối Cửu Đầu Mãng lần 3
+
+[Ba khung từ GIF ghép mí](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-3/noi-109.png) dài 420, 220, 940 ms. Chín mõm tách được khi trúng đòn, cổ vươn cao, chân bên phải ảnh nhấc lên. Còn đo cỡ đầu. Đếm đủ chín mõm ở cả run và windup. Khi sửa ưu tiên tách sừng khỏi mõm kế bên ở hai cặp hàng dưới, đặc biệt cặp trái run (mắt x 262 và 306) và cặp phải windup (x 306 và 367). Không thêm đầu.
+
+### So góc Thủ Đài và mắt Mộng Thủy Quái
+
+[Thủ Đài trên hai nền](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/kiem-goc/so.png) · [Script](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/kiem-goc/so.py) · [Khoảng tỉ lệ](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/kiem-goc/do.txt). Xoay riêng ảnh kiểm 3× để mắt gần cùng vị trí và hai mắt nằm ngang, giữ tỉ lệ. Đứng, trúng và gục có trục mắt lần lượt 13,7°, −26,6° và 55°. Trúng ngửa mặt, gục gần chính diện hơn. Theo mốc lần 3, thu hurt xuống tối đa 96,7% mới đạt khoảng cách mắt nhưng đỉnh đá đến cằm cần ít nhất 106,1%. Với down hai giới hạn là 83,6% và 91,5%. Không có tỉ lệ chung thỏa cả hai. Giữ bản lần 3, nếu sửa hãy khớp góc mặt và vị trí mí, không thu cả đầu. Không thấy quầng màu trên nền kem ở vùng mặt.
+
+[Mộng Thủy Quái hai bản gục](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/kiem-neo/kiem-mi/so.png) · [Đo](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/kiem-neo/kiem-mi/so.py) · [Kết quả](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/kiem-neo/kiem-mi/do.txt). Cùng tỉ lệ hiển thị, trái là sau, phải là thu-co. Vệt xanh ở mắt xa còn cả hai. Tăng toàn thân từ 444 × 185 lên 507 × 211 khiến diện tích alpha trên 128 tăng 30,2% và xúc tu trái vươn xa hơn. Giữ sau làm mốc thân, thử sửa riêng mặt và mí xa, dùng thu-co so cỡ đầu. Chưa thay sheet.
+
+### Cửu Đầu Mãng lần 4
+
+[Mẫu](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-4/mau.png) · [Vị trí](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-4/vi-tri.png) · [Prompt](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-4/prompt.txt) · [Ghép](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-4/xuat.py) · [Chạy](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-4/so-run-fff0da.png) · [Lấy đà](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-4/so-windup-152434.png) · [Đo](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-4/kiem.txt).
+
+Chỉ ghép vùng sừng trái dưới của run và phải dưới của windup. Alpha giữ nguyên. Mỗi dáng thấy chín mõm, các sừng vẫn sát nhau. Theo mắt đến lỗ mũi so với idle, sau khi đặt lại mốc, run lệch trên 5% ở đầu 3–7, windup ở đầu 5. Đầu 5 ngoài cùng bên phải hàng trên lệch nhiều nhất ở cả hai dáng (+16,4% và +8,6%). Xem cả các đầu sát hoặc vượt 5% trong bảng. Đo thêm mốc khác để phân biệt xoay mõm và thay đổi kích thước trước khi chỉnh. Còn đo hurt lần 3.
+
+### Mộng Thủy Quái lần 5
+
+[Mẫu](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-5/mau.png) · [Prompt](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-5/prompt.txt) · [Nền kem](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-5/so-fff0da.png) · [Nền tối](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-5/so-152434.png) · [GIF](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-5/down-152434.gif) · [Đo](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-5/kiem.txt). Mí xa đã khép, không còn đốm sáng. Đổi 113 điểm RGB, đỉnh độ sáng vùng mắt giảm từ 223,3 xuống 109,1. Giữ alpha, biên dưới y 570 và thân của bản sau. Hai GIF đủ 370, 180, 660 ms. Dùng sheet.png lần 5 cho bước kiểm tiếp. Còn cỡ mặt khi gục và các sai lệch attack, hurt ở trên.
+
+### Mộng Thủy Quái lần 6
+
+[Mẫu gục](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-6/down-ref.png) · [Mẫu đứng](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-6/idle-ref.png) · [Prompt đầu](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-6/prompt.txt) · [Prompt dùng cho bản ghép](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-6/prompt-2.txt) · [So](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-6/so-fff0da.png) · [GIF](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-6/down-152434.gif) · [Mốc](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-6/moc.png) · [Đo](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-6/kiem.txt). Dùng source-2.png ghép vào sheet.png lần 6. Kiểm lại 478 điểm đổi trong ô gục ở cằm, năm ô khác giữ nguyên. Hai mí khép, đáy y 570, hai GIF đọc đủ 370, 180, 660 ms. Giữa mí–cằm từ −15,9% về −4,5%, chóp giáp–cằm từ −10% về +1,8%. Mốc tay sai số khoảng 1 px nên chưa chốt ngưỡng 5%. Thấy mười đầu xúc tu và một cung tím sát mũ đã có ở lần 5. Kiểm lại cung này khi nối tư thế trước khi sửa thêm. Còn attack và hurt.
+
+### Kiểm nối gục Mộng Thủy Quái lần 6
+
+[Nền tối](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-6/kiem-noi/noi-152434.png) · [Nền kem](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-6/kiem-noi/noi-fff0da.png) · [So lần 6 bên trái và lần 5 bên phải ở hàng dưới](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-6/kiem-noi/so-fff0da.png) · [Đo](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-6/kiem-noi/do.txt) · [Script](../../../assets/imagegen/hieu-ung/quai-v4-5/boss4-4/lan-6/kiem-noi/doi-chieu.py). Giải mã hai GIF, đúng 370, 180, 660 ms, biên dưới cả ba ô y 570. Đúng 478 điểm đổi trong hộp x 433–462 y 542–563 ở cằm. Cằm chạm xúc tu trước, vẫn thấy đường viền. Cung tím hẹp nằm giữa hai gờ vàng, cùng hướng với gai giáp ở ô trúng đòn. Đếm được mười đầu xúc tu riêng khi gục. Giữ ô gục lần 6 để thử tiếp, chưa sửa cung tím. Còn sai số mốc tay sát ngưỡng 5%, góc mặt hurt và attack.
+
+### Ba mốc mõm Cửu Đầu Mãng
+
+[Phóng 5×](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/kiem-mom/moc.png) · [Mốc tay](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/kiem-mom/do.py) · [Đo](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/kiem-mom/do.txt). So đầu ngoài cùng bên phải cung trên, theo thứ tự đứng, chạy, lấy đà, trúng đòn. Ba cột là từ giữa mắt đến lỗ mũi, mép trước mõm và nanh trên. Khi chạy, cả ba tăng (+15%, +13,5%, +9%), khi lấy đà tăng (+7,2%, +8,1%, +5,4%). Ưu tiên kiểm chiều dài mõm khi chạy. Khi trúng đòn, lấy đầu ở (339,104) theo vị trí, mõm ngửa lên, mí khép và nanh đổi góc. Ba mốc giảm (−12,6%, −9,8%, −20,6%). Chưa xác nhận cùng cổ khi xoay, không dùng tỉ lệ này để co giãn cả đầu. Sai số đặt từng điểm khoảng 1 px gốc. Còn tám đầu hurt.
+
+### Thủ Đài Thạch Linh lần 4
+
+[Prompt và mẫu](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/lan-4/prompt.txt) · [Prompt thử thêm](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/lan-4/prompt-2.txt) · [Mí trước và sau](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/lan-4/so-fff0da.png) · [Nối](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/lan-4/noi-152434.png) · [Mốc](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/lan-4/moc.png) · [Đo](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/lan-4/kiem-tra.txt). Dùng hurt.png ghép vùng mắt từ ve.png. Bỏ ve-2.png vì mí gần hạ thấp. Hai mí khép, alpha giữ nguyên, đổi 1.271 điểm RGB, đáy y 401. Hai GIF 380, 180, 660 ms. Khoảng cách hai mí và giữa mí đến cằm lần lượt +2,7% và −2,7%. Mí gần–cằm +5,5%, đỉnh đá–cằm −10,4%, sai số khoảng 1 px mỗi mốc. Chưa kết luận cỡ đầu vì ngửa mặt. Dùng chung với down lần 3 để kiểm tiếp. Chưa chạy game.
+
+### Chín mõm khi trúng đòn
+
+[Ảnh đánh dấu](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/kiem-chin-mom/moc.png) · [Số đo](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/kiem-chin-mom/do.tsv) · [Script](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/kiem-chin-mom/do.py). Theo thứ tự chín mí của `lan-3/ghep-mi.py`, chấm vàng là giữa mí, xanh là lỗ mũi, cam là mép mõm. Đầu 5 và 6 ngắn nhất, từ mí đến mũi 17,74 và 17,67 px. Trung vị chín đầu khi trúng đòn 20,24 px, giảm 10,7% so với đứng. Lúc chạy và lấy đà trung vị chỉ lệch +0,6% và −1,6%. Không đánh đồng số thứ tự giữa các dáng vì các cổ đổi vị trí. Mốc đặt tay sai số khoảng 1 px. Ưu tiên sửa riêng mõm ngoài bên phải cung trên khi chạy, so lại ba mốc trước khi sửa các đầu ngửa.
+
+### Thủ Đài Thạch Linh lần 5
+
+[Prompt đầu](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/lan-5/prompt.txt) · [Prompt dùng ghép](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/lan-5/prompt-2.txt) · [Mí gục](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/lan-5/so-fff0da.png) · [Nối](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/lan-5/noi-152434.png) · [Đo](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-12/lan-5/kiem-tra.txt). Dùng `lan-5/down.png` với `lan-4/hurt.png`. Hai mắt khép, chỉ đổi 550 điểm RGB ở mắt, alpha giữ nguyên. Khoảng cách hai mí −1,1%, trung điểm đến cằm +3,0% so với đứng, trong 5% theo mốc tay, sai số khoảng 1 px. Hai GIF đứng → trúng → gục có thời lượng từng ô 380, 180, 660 ms. Chưa chạy game.
+
+### Cửu Đầu Mãng lần 5
+
+[Prompt](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-5/prompt.txt) · [Trước và sau](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-5/so-fff0da.png) · [Số đo](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-5/kiem-tra.txt) · [Khử viền](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-5/khu-vien/tach.py) · [Hai nền](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-5/khu-vien/so.png) · [Khung chạy](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-5/khu-vien/run.png). Rút mõm ngoài phải cung trên khi chạy. Ba mốc mắt đến lỗ mũi, mép mõm và nanh trên lệch −1,4%, −2,7% và −0,8% so với đứng, sai số chấm tay khoảng 1 px. Đủ chín đầu. Đã khử sắc tím ở năm điểm alpha 31–60, giữ nguyên alpha. Tiếp nối chạy với đứng và lấy đà, kiểm đầu 3 và 4 khi chạy, so ba mốc trước khi sửa mõm lấy đà. Chưa chạy game.
+
+### Cửu Đầu Mãng lần 6
+
+[Prompt chạy](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-6/prompt-run.txt) · [Prompt lấy đà](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-6/prompt-windup.txt) · [Mốc](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-6/so-moc-152434.png) · [Nối](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-6/noi-fff0da.png) · [Đo](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-6/do.tsv) · [Kiểm](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-6/kiem-tra.txt). Dùng run.png và windup.png lần 6 để kiểm chuỗi dài. Đủ chín đầu trên hai nền. Độ lệch lớn nhất trong ba mốc mắt đến lỗ mũi, mép mõm và nanh trên giảm từ 7,4% xuống 2,2% ở đầu 3 chạy, 11% xuống 4,4% ở đầu 4 chạy và 11,7% xuống 4,7% ở đầu 5 lấy đà. Hai số cuối sát 5%, mốc tay sai số khoảng 1 px. Sừng dưới mõm đầu 4 hơi bậc ở 8×. Đã đọc hai GIF bốn khung, chưa kiểm neo trong game.
+
+### Góc ngửa đầu 5 và 6
+
+[Lưới](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-7/luoi.png) · [Mốc](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-7/moc.png) · [Đo](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-7/do.tsv) · [Script](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-7/so.py). Hàng trên so đứng 4 với trúng 5, dưới so đứng 5 với trúng 6 theo vị trí cung phải. Đây là cặp tham chiếu tạm vì cổ đổi chỗ. Góc mí tới lỗ mũi so ngang giảm từ 32,9° xuống 7,3° và 25° xuống −4,9°. Ba độ dài tới lỗ mũi, mép mõm, nanh trên giảm 24,0%, 14,2%, 31,1% và 12,8%, 13,4%, 21,6%. Chấm tay sai số khoảng 1 px, nanh khó ghép cặp khi há miệng. Chưa sửa hình. So thêm với đầu ngửa 2 và 8 trong cùng dáng để khóa tỉ lệ trước khi vẽ riêng mõm, không phóng cả đầu.
+
+### So hai cặp đầu ngửa
+
+[Mốc](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-7/moc28.png) · [Đo](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-7/do28.tsv) · [Script](../../../assets/imagegen/hieu-ung/quai-v4-5/boss3-3/lan-7/so28.py)
+
+So trúng 5 với 2 và 6 với 8 trên hurt-ghep-mi lần 3. Mắt đến lỗ mũi, mép mõm, nanh trên ngắn hơn lần lượt 15,4%, 14,1%, 10,8% và 20,1%, 19%, 18,3%. Góc chênh 19,8° và 13,3°. Cặp tạm, mốc tay sai số khoảng 1 px. Chưa vẽ sửa. Dùng cùng lưới để đo bản sửa trước khi ghép.
