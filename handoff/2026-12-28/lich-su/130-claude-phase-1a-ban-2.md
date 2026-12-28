@@ -67,7 +67,7 @@ Tối đa hai lượt vẽ. Lưu `ban-thu/v4-nam-the-dung-2/<dung|ha-nguoi|thien
 
 ## Xong thì giao lại
 
-Giao **Claude** kiểm. Đạt thì Claude đưa chủ dự án duyệt cả bộ, rồi mới mở [Phase 1B: nhịp thở](../handoff-phase-1-ban-3.md). Khung ngồi thở vẫn làm ở Phase 4. Các việc khác giữ nguyên theo [bảng trạng thái](../../README.md). Không mở phase khác.
+Giao **Claude** kiểm. Đạt thì Claude đưa chủ dự án duyệt cả bộ, rồi mới mở [Phase 1B: nhịp thở](139-claude-phase-1b-ban-3.md). Khung ngồi thở vẫn làm ở Phase 4. Các việc khác giữ nguyên theo [bảng trạng thái](../../README.md). Không mở phase khác.
 
 Chưa kiểm: chưa có hình nào của bộ mới, chưa thử ghép vũ khí, chưa chạy trong game. Game đang chuyển thẳng từ đứng sang ngồi, nên khung hạ người cần sửa code mới dùng được; Claude sẽ giao ở Phase 4.
 

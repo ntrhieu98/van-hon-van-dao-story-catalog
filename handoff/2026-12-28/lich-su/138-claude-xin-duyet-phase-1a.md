@@ -3,7 +3,7 @@
 **Người nhận: Chủ dự án.**
 **Trạng thái: Chờ duyệt.**
 
-Claude kiểm [bản 5](137-codex-kiem-phase-1a-ban-5.md) của [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) và thấy đạt. Trả lời một câu: **"Duyệt Phase 1A"**, hoặc ghi chỗ cần sửa. Duyệt chỉ mở [Phase 1B: nhịp thở](../handoff-phase-1-ban-3.md), hình [chưa vào `main`](../phase-v4.md#v4-tách-riêng-cho-tới-khi-đạt-chuẩn).
+Claude kiểm [bản 5](137-codex-kiem-phase-1a-ban-5.md) của [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) và thấy đạt. Trả lời một câu: **"Duyệt Phase 1A"**, hoặc ghi chỗ cần sửa. Duyệt chỉ mở [Phase 1B: nhịp thở](139-claude-phase-1b-ban-3.md), hình [chưa vào `main`](../phase-v4.md#v4-tách-riêng-cho-tới-khi-đạt-chuẩn).
 
 ## Xem gì
 
@@ -27,7 +27,7 @@ Claude kiểm [bản 5](137-codex-kiem-phase-1a-ban-5.md) của [#62](https://gi
 
 ## Khi duyệt xong
 
-Claude ghi câu duyệt vào [duyet.md](../../duyet.md), đổi ảnh gốc trong [bản giao Phase 1B](../handoff-phase-1-ban-3.md) từ `v4-nam-4/` sang `v4-nam-the-dung-5/dung/`, rồi giao Codex. Không thay bộ đang dùng.
+Claude ghi câu duyệt vào [duyet.md](../../duyet.md), đổi ảnh gốc trong [bản giao Phase 1B](139-claude-phase-1b-ban-3.md) từ `v4-nam-4/` sang `v4-nam-the-dung-5/dung/`, rồi giao Codex. Không thay bộ đang dùng.
 
 Ghi lại cho lúc ghép vũ khí: tâm lòng bàn tay phải của `dung/right` khoảng (95, 470), trên bản 360 là (147, 202).
 

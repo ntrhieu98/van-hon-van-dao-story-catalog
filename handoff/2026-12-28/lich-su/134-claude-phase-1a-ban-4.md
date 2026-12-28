@@ -59,7 +59,7 @@ Uniform solid #FF00FF background. No new effects, particles, shadows, text or lo
 
 ## Xong thì giao lại
 
-Giao **Claude** kiểm, kèm prompt đã dùng. Đạt thì Claude xin chủ dự án duyệt cả bộ, rồi mới mở [Phase 1B](../handoff-phase-1-ban-3.md). Đây là lần đầu giao sửa lỗi ngón tay và dải lưng này. Các việc khác giữ nguyên theo [bảng trạng thái](../../README.md) và [luật chia phase](../phase-v4.md).
+Giao **Claude** kiểm, kèm prompt đã dùng. Đạt thì Claude xin chủ dự án duyệt cả bộ, rồi mới mở [Phase 1B](139-claude-phase-1b-ban-3.md). Đây là lần đầu giao sửa lỗi ngón tay và dải lưng này. Các việc khác giữ nguyên theo [bảng trạng thái](../../README.md) và [luật chia phase](../phase-v4.md).
 
 **Ghi lại cho phase sau:** tâm lòng bàn tay phải của `dung/right` khoảng (95, 470), trên bản 360 là (147, 202), dùng khi ghép vũ khí.
 

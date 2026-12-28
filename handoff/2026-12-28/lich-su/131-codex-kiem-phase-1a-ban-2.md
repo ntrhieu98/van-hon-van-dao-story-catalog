@@ -15,7 +15,7 @@ Kiểm [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/6
 
 Hướng phải gần nghiêng hẳn, chưa rõ đủ góc xoay về người xem 15–25°. Kiểm nét tà sát ngón cái, ngón khuất ở hai tay buông, độ mở chân, độ nghiêng vai và đai, ngọc và tua, cảm giác hạ người. Chưa ghép vũ khí hoặc chạy game. Khung hạ cần đổi code game, giữ việc này tới Phase 4.
 
-Đạt thì giao chủ dự án duyệt cả bộ trước [Phase 1B](../handoff-phase-1-ban-3.md). Chưa đạt thì ghi rõ lỗi và vị trí theo quy trình vòng tự động. Giữ các việc khác trong [bảng trạng thái](../../README.md) và [kế hoạch](../phase-v4.md). Không ghi đè bản thử cũ, v4-nam-4, bộ V3, atlas, gói phát hành hay repo game. Không ship hình trước lệnh merge V4.
+Đạt thì giao chủ dự án duyệt cả bộ trước [Phase 1B](139-claude-phase-1b-ban-3.md). Chưa đạt thì ghi rõ lỗi và vị trí theo quy trình vòng tự động. Giữ các việc khác trong [bảng trạng thái](../../README.md) và [kế hoạch](../phase-v4.md). Không ghi đè bản thử cũ, v4-nam-4, bộ V3, atlas, gói phát hành hay repo game. Không ship hình trước lệnh merge V4.
 
 ## Prompt đã dùng
 

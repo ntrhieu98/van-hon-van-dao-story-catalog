@@ -3,7 +3,7 @@
 **Người nhận: Codex.**
 **Trạng thái: Sẵn sàng.**
 
-Chủ dự án: "Ảnh nhân vật trong đứng tự nhiên hơn ngầu hơn chút, đứng khép nép quá". Chốt thế đứng trước, vì [nhịp thở](../handoff-phase-1-ban-3.md) làm trên dáng cũ sẽ phải bỏ. [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62), theo [luật chia phase](../phase-v4.md).
+Chủ dự án: "Ảnh nhân vật trong đứng tự nhiên hơn ngầu hơn chút, đứng khép nép quá". Chốt thế đứng trước, vì [nhịp thở](139-claude-phase-1b-ban-3.md) làm trên dáng cũ sẽ phải bỏ. [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62), theo [luật chia phase](../phase-v4.md).
 
 **Lỗi của [dáng hiện tại](../../../assets/imagegen/sheets/characters/ban-thu/v4-nam-4/down.png):** hai chân khép sát, hai tay buông thẳng sát người, vai hẹp và xuôi, trái phải đối xứng như ảnh thẻ.
 
@@ -49,7 +49,7 @@ Lưu `ban-thu/v4-nam-the-dung-1/<A|B|C>/<down|right>.png`, cỡ như `v4-nam-4/`
 
 ## Xong thì giao lại
 
-Giao **Claude** kiểm. Claude đưa ba phương án cho chủ dự án chọn một, rồi mới mở [Phase 1B: nhịp thở](../handoff-phase-1-ban-3.md). Không tự chọn, không mở phase khác.
+Giao **Claude** kiểm. Claude đưa ba phương án cho chủ dự án chọn một, rồi mới mở [Phase 1B: nhịp thở](139-claude-phase-1b-ban-3.md). Không tự chọn, không mở phase khác.
 
 Chưa kiểm: chưa có hình nào của ba phương án.
 
