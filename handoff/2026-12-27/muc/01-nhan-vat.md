@@ -6,6 +6,7 @@ Prompt: **Người**. Lưu `sheets/characters/ban-thu/`. Mẫu: `v4-nam-4/`.
 
 | Thứ tự | Việc | Số khung |
 |---|---|---:|
+| 0 | Làm trước: đứng yên và tung chiêu mềm hơn, [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62). Mẫu bước 1 và 2 xong mới sang nữ và các việc dưới | 26 mẫu, đủ bộ 114 |
 | 1 | Nam đi hướng phải, `v4-nam-di-4/`, lỗi ở [bản 83](../lich-su/83-claude-sua-quai-5-nam-4.md) | 8 |
 | 2 | Nam ba hướng còn lại (đứng 12, đi 24), lỗi ở [bản 79](../lich-su/79-claude-sua-quai-nam-v4.md) | 36 |
 | 3 | Nam đánh 6, phép 6, trúng 3, gục 6 | 21 |

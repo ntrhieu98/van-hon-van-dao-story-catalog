@@ -5,13 +5,15 @@
 
 Hạn mức gần nhất 7%. Kiểm lại trước khi chia việc. Dưới 20% làm tuần tự. Giữ các lựa chọn của [bản 118](lich-su/118-codex-thung-go-v4.md), gồm hurt-0 nam lần 3 và Thủ Đài lần 5. Chưa duyệt hình.
 
-- A · [Nữ lần 6](../2026-12-27/muc/01-nhan-vat.md#nữ-đi-phải-lần-6). Kiểm mép tóc, cổ chân và chuyển trụ trên sheet và GIF lần 6. Giữ mặt mẫu đứng, y105, trụ ≤2 px và khoảng hở 3 px. Nếu đạt tiếp hướng trái theo prompt mục 1 và guide tương ứng.
+- A · **Nam đứng yên và thi pháp mềm hơn trước**, [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62), bước 1 và 2. Mẫu này là chuẩn chuyển động cho nữ, Đạo Ảnh và NPC, nên tạm dừng bộ nữ. Các lỗi màu, tay, đầu của nam đi trong bảng dưới vẫn sửa. Việc nữ lần 6 ghi ở [bản 121](lich-su/121-claude-dong-bo-mau-v4.md).
 - B · **Đổi nét và màu trước**, theo [bảng trong mục 2](../2026-12-27/muc/02-quai.md#đổi-nét-và-màu--làm-trước-mọi-việc-khác-của-mục-này). Bắt đầu bằng Cuồng Lang `mob4-desert-2`. Mọi việc sửa dáng, mõm, đầu của Cửu Đầu Mãng và các con quá ngưỡng dời đến sau khi đổi nét; chi tiết cũ ở [bản 120](lich-su/120-codex-lu-huong-v4.md).
-- C · [Lư hương và kiện gỗ](../2026-12-27/muc/03-ban-do.md#lư-hương-prop3-6). Kiểm neo thật sect và battlefield. Tiếp props/prop3-7 theo muse cùng mã và bảng region.ts. Giữ việc thu đá phải của giếng và tăng tương phản xe gỗ trên đá biển trong bản riêng.
+- C · **Rồng cưỡi trước**, [#63](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/63): 12 khung di chuyển, thân duỗi dài, uốn lượn từ đầu về đuôi. Đạt rồi mới làm ba con còn lại, sau đó quay lại đạo cụ và lư hương theo [bản 121](lich-su/121-claude-dong-bo-mau-v4.md).
 
 Chủ dự án dặn: studio gom một loạt để Codex vẽ một lượt rồi kiểm; "thiết lập prompt chuẩn để cho codex imagegen nó vẽ mà không mắc những lỗi nữa", "phân cho handoff xử lý từng mục". Các mốc chờ duyệt giữa chừng không chặn việc vẽ bản thử. Đưa hình vào dùng vẫn cần chủ dự án duyệt.
 
 **Chủ dự án chốt 28/12/2026:** quái vẽ mềm, nét mảnh theo nhân vật nam, "cần đồng bộ nhất quán màu vẽ". Áp dụng cho cả ba luồng theo [luật đồng bộ nét và màu](../../docs/nhan-vat-v4.md#đồng-bộ-nét-và-màu-toàn-bộ-v4). Khối chung của prompt đã đổi, đừng dùng lại prompt cũ. Hình người và quái mới phải qua [script đo](do-net-mau.py). Luồng C đặt đạo cụ đã vẽ cạnh nam, ghi mã nào viền đen dày hoặc quá rực rồi sửa cùng kiểu.
+
+**Chủ dự án nhắc thêm 28/12/2026:** "animation với nhân vật chưa nhất quán còn thô cứng lúc afk và tung chiêu", tọa kỵ rồng "phải duỗi ra dài và uốn lượn". Hai việc này đi trước việc vẽ mới khác của luồng A và C. Prompt mới: "Chuyển động mềm" và "Tọa kỵ".
 
 Đọc [prompt chuẩn](../../docs/prompt-imagegen.md) trước, rồi chạy ba luồng dưới đây. Mở mục nào chỉ đọc mục đó.
 
