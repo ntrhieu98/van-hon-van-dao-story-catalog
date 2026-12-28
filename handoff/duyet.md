@@ -114,3 +114,7 @@ Bảy vũ khí theo nét V4, [#58](https://github.com/ntrhieu98/van-hon-van-dao-
 Bàn tay Cung hướng xuống, [#74](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/74). Xong Phase 1D, bộ vũ khí dùng từ đây là `v4-vu-khi-4`. Chỉ mở Phase 2, chưa phải lệnh "merge V4": không đưa hình vào repo, không thay bộ đang dùng.
 
 - `assets/imagegen/sheets/characters/ban-thu/v4-vu-khi-4/` · 28/12/2026 · "Duyệt 1D" · bản `v4-vu-khi-4`
+
+Nam V4 đi hướng phải và xuống, vung cả hai tay, [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54). Chỉ mở Phase 3, chưa phải lệnh "merge V4": không đưa hình vào repo, không thay bộ đang dùng.
+
+- `assets/imagegen/sheets/characters/ban-thu/v4-nam-di-13/` · 28/12/2026 · "Duyệt Phase 2, bản 13" · bản `v4-nam-di-13`

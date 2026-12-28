@@ -1,10 +1,13 @@
 # Chia phase V4
 
+**VFX · 29/12/2026** · [Phong cách đã chốt và demo đối chiếu](../2026-12-29/chot-phong-cach-vfx.md). Việc duyệt từng tệp vẫn theo quy trình hiện hành.
+
+
 Chủ dự án chốt 28/12/2026: "chia phase đi sâu fix từng phần một, tránh tổng hợp không kiểm soát được". Bảng này thay cách chạy ba luồng song song.
 
 ## Luật
 
-1. Mỗi lúc chỉ **một phase** mở. Một phase là một đối tượng, một loại việc, tối đa 16 hình.
+1. Mỗi lúc chỉ **một phase** mở. Một phase là một đối tượng, một loại việc, tối đa 16 hình. **Ngoại lệ chủ dự án đồng ý 28/12/2026:** Phase 5 chạy song song với Phase 3, tối đa hai luồng, mỗi luồng một thư mục và được duyệt riêng. Muốn mở cặp khác thì hỏi chủ dự án.
 2. Thứ tự trong phase: Codex vẽ → Claude kiểm → Codex sửa → chủ dự án duyệt. Được duyệt mới mở phase sau.
 3. Không vẽ trước, không sửa kèm việc của phase khác. Thấy lỗi ngoài phase thì ghi một dòng vào "Ghi lại để sau".
 4. Cùng một lỗi sửa ba lần chưa được thì dừng, giao chủ dự án.
@@ -30,10 +33,10 @@ Chủ dự án dặn 28/12/2026: làm sáu task đã ghim (#36, #54, #55, #56, #
 | 1B · đã duyệt | Nhịp thở trên thế đứng đã duyệt, hai hướng | 16 | Nhìn ở cỡ trong game thấy rõ đang thở, vũ khí đi theo tay | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) |
 | 1C · đã duyệt | Dọn mép và tóc của 1B, rồi [tay cầm vũ khí tự nhiên](lich-su/158-claude-xin-duyet-1c-ban-6.md): bàn tay nắm đúng cán, hướng phải và xuống, trái lật gương | 10 | Quay phải, trái nhìn đúng là đang cầm | [#74](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/74) |
 | 1D · đã duyệt | [Đổi ba tư thế chủ dự án chọn, vẽ lại bảy vũ khí theo nét V4](lich-su/168-claude-xin-duyet-tay-cung.md). Bộ dùng từ đây là `v4-vu-khi-4` | 8 | Vũ khí và người như cùng một người vẽ | [#74](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/74), [#58](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/58) |
-| **2 · đang mở** | [Nam đi hướng phải và xuống](nam-di.md): giữ đầu và thân của thế đứng đã duyệt, vẽ mới chân, vạt áo và hai tay vung. Đứng thì tay trái chắp sau lưng, đi thì thả ra | 16 | Đứng sang đi không nhảy hình, không đổi màu | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54) |
-| 3 | Nam đi hướng trái và lên: sửa tóc tím, áo xám, cỡ đầu | 16 | Bốn hướng là cùng một người | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54) |
+| 2 · đã duyệt | [Nam đi hướng phải và xuống](lich-su/190-claude-xin-duyet-nam-di-ban-13.md), bản `v4-nam-di-13`: giữ đầu và thân của thế đứng đã duyệt, vẽ mới chân, vạt áo và hai tay vung. Đứng thì tay trái chắp sau lưng, đi thì thả ra | 16 | Đứng sang đi không nhảy hình, không đổi màu | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54) |
+| **3 · đang mở** | [Nam đi hướng trái và lên](nam-di-ban-15.md): trái lật gương từ hướng phải, lên vẽ mới theo mẫu nhìn từ sau | 16 | Bốn hướng là cùng một người | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54) |
 | 4 | Nam thi pháp hướng phải 10 khung, ngồi thiền 4 khung | 14 | Có lấy đà, ra lực, thu về; afk lâu ngồi thở êm; màu không đổi | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) |
-| 5 | Cuồng Lang: đổi nét và màu cả sáu tư thế | 6 | Quái và nam nhìn như một người vẽ | [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36) |
+| **5 · đang mở, song song Phase 3** | [Cuồng Lang: đổi nét và màu cả sáu tư thế](cuong-lang.md), vẽ lại trúng đòn cho khỏi giống tru | 6 | Quái và nam nhìn như một người vẽ | [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36) |
 | 6 | Sa Hạt, Cổ Lôi Giao: đổi nét, màu, rồi sửa luôn lỗi dáng và cỡ | 12 | Mẫu quái dùng được cho cả nhóm | [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36) |
 | 7 | Nữ đứng yên hướng phải và xuống, theo nhịp thở đã duyệt ở Phase 1 | 16 | Nữ và nam cùng một bộ | [#55](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/55) |
 | 8 | Vực Khởi Nguyên: nền, lớp mây đảo, tiền cảnh; đá giếng, xe gỗ, lư hương và tối đa 10 đạo cụ từ `prop3-7` | 16 | Người, quái, cảnh đặt chung thấy hợp màu | [#56](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/56) |
@@ -107,6 +110,8 @@ Rút từ nghiên cứu game tiên hiệp khác, chủ dự án đồng ý hư�
 - Nam đi `v4-nam-di-8`, ảnh gốc 1080: đuôi tóc hướng phải khung 2–6 có nét viền rỗng; vai hướng xuống cả 8 khung có đường đen trắng đứt đoạn 1 px; khe tóc hướng xuống khung 0, 1, 3, 7 có đốm xanh sẫm. Gần như không thấy ở ảnh 360 và 120. Dọn trước khi "merge V4", và Phase 3 không lặp lại ba lỗi này.
 - Nam đi `v4-nam-di-11`, chỉ thấy khi phóng to: ngọn tóc sau vai phải 3–6 nhòe, phải 4–5 có vệt tóc sát tay áo; phải 0 có chấm đen dưới đai; xuống 0–1 nếp ngón nhạt và mép đai có nấc; cả hai hướng có vạch trắng 1 px dưới đai. Dọn trước khi "merge V4".
 - Nam đi `v4-nam-di-13`, chỉ thấy khi phóng to: phải 5 có đốm xám giữa các ngón tay trái; xuống 4–5 mép sau của đai thành góc nhọn, cả 8 khung hướng xuống có vệt nhòe ngắn dưới góc đó và vệt ngang nhạt trên bắp tay áo trái. Dọn trước khi "merge V4".
-- Đứng sang đi: nam V4 nên bắt đầu vòng đi từ khung 2, lúc hai tay gần hông, để tay trái không nhảy từ sau lưng ra. Đưa vào issue code nhánh V4 sau khi Phase 2 được duyệt. Hướng trái và lên ở Phase 3 cũng vung hai tay.
+- Nam đi hướng lên `v4-nam-di-14`, chỉ thấy khi ẩn lớp tóc: góc vai áo nhô ra vuông ở mép trên tay áo. Dọn trước khi dùng kiểu tóc khác cho hướng lên.
+- Nam đi hướng lên `v4-nam-di-15`, chỉ thấy khi phóng to: mảng kem hồng ở gấu tay áo, da cổ tay ngả vàng, ngọn tóc và đốm lẻ. Nguyên nhân và cách sửa ở [kết quả kiểm](../2026-12-29/kiem-nam-di-15.md#lỗi-nhỏ-chỉ-ở-hướng-lên-chỉ-thấy-khi-phóng-to). Dọn trước khi "merge V4".
+- Đứng sang đi: nam V4 nên bắt đầu vòng đi từ khung 2, lúc hai tay gần hông, để tay trái không nhảy từ sau lưng ra. Phase 2 đã duyệt; đề xuất issue code sau khi Phase 3 được duyệt, để đưa đủ bốn hướng vào nhánh V4 trong một lần. Bốn hướng cùng nhịp: khung 0 là chân phải ở phía trước.
 - Bản xem thử `?art=v4` vẽ nam V4 không có trang bị nào, nên chưa kiểm trang bị trong game được. Đã giao [game #319](https://github.com/giathanh/van-hon-van-dao/issues/319), chờ [#74](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/74) đóng.
 - Repo game cần hai issue để chạy khung đứng, thi pháp và tọa kỵ mới. Làm trên nhánh V4 sau khi mẫu của phase tương ứng được duyệt, không vào `main`.

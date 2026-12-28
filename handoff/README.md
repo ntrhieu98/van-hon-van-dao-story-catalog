@@ -1,6 +1,6 @@
 # Bàn giao theo ngày
 
-**[Mở bản mới nhất · 28/12/2026 · Phase 2 · Chủ dự án duyệt nam đi bản 13](2026-12-28/nam-di.md)** · [Bảng chia phase](2026-12-28/phase-v4.md)
+**[Mở bản mới nhất · 29/12/2026 · Chốt dáng nam trước khi đi tiếp](2026-12-29/chot-dang-nam.md)** · [Bảng chia phase](2026-12-28/phase-v4.md)
 
 ## Việc và trạng thái
 
@@ -8,15 +8,20 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 | Trạng thái | Việc | Người nhận | Đang chờ |
 |---|---|---|---|
-| Chờ duyệt | [Phase 2: nam đi vung cả hai tay, bản 13](2026-12-28/nam-di.md), [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54) | Chủ dự án | |
-| Bị chặn | [Phase 3–4: nam đi hướng trái và lên, thi pháp, ngồi thiền](2026-12-28/phase-v4.md), [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) | Codex | Phase 2 được duyệt |
-| Bị chặn | [Phase 5–6: Cuồng Lang, Sa Hạt, Cổ Lôi Giao đổi nét, màu và sửa dáng](2026-12-28/phase-v4.md), [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36) | Codex | Phase 4 được duyệt |
+| Chờ duyệt | [Chốt dáng nam: B4 hay dáng cũ](2026-12-29/chot-dang-nam.md), [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54) | Chủ dự án | |
+| Đang làm | [Kiểm dáng nam B4 và độ tương phản](2026-12-29/lich-su/201-codex-nam-b4.md), [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54) | Claude | Chủ dự án nhắn kiểm chung |
+| Chờ duyệt | [Phase 3: nam đi bốn hướng, bản 15](2026-12-29/kiem-nam-di-15.md), [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54) | Chủ dự án | Chốt dáng nam |
+| Đang làm | [Phase 4: kiểm nam thi pháp và thiền](2026-12-29/animation-25d.md), [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) | Claude | Chủ dự án nhắn kiểm chung |
+| Sẵn sàng | [Phase 5: vẽ lại trúng đòn của Cuồng Lang](2026-12-29/kiem-cuong-lang.md), [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36) | Codex | |
+| Bị chặn | [Phase 6: Sa Hạt, Cổ Lôi Giao đổi nét, màu và sửa dáng](2026-12-28/phase-v4.md), [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36) | Codex | Phase 5 được duyệt |
 | Bị chặn | [Phase 7: nữ đứng yên](2026-12-28/phase-v4.md), [#55](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/55) | Codex | Phase 6 được duyệt |
-| Bị chặn | [Phase 8: Vực Khởi Nguyên và đạo cụ](2026-12-28/phase-v4.md), [#56](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/56) | Codex | Phase 7 được duyệt |
-| Bị chặn | [Phase 9: 16 icon chiêu](2026-12-28/phase-v4.md), [#57](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/57) | Codex | Phase 8 được duyệt |
-| Bị chặn | [Phase 10: nam đánh kiếm](2026-12-28/phase-v4.md), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) | Codex | Phase 9 được duyệt |
+| Đang làm | [Phase 8: kiểm nền và chín đạo cụ, còn khớp đường, tách lớp, giếng, xe và lư hương](2026-12-29/map-25d.md), [#56](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/56) | Claude | Chủ dự án nhắn kiểm chung |
+| Đang làm | [Phase 9: kiểm 16 icon](2026-12-29/ui-25d.md), [#57](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/57) | Claude | Chủ dự án nhắn kiểm chung |
+| Đang làm | [Phase 10: kiểm tám khung kiếm](2026-12-29/animation-25d.md), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) | Claude | Chủ dự án nhắn kiểm chung |
 | Bị chặn | [Phase 11: rồng cưỡi duỗi dài, uốn lượn](2026-12-28/phase-v4.md), [#63](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/63) | Codex | Phase 10 được duyệt |
 | Bị chặn | [Phase 12 trở đi: phần còn lại theo mẫu đã duyệt](2026-12-28/phase-v4.md), [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36), [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#55](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/55), [#56](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/56), [#57](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/57), [#58](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/58), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62), [#63](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/63) | Codex | Phase 11 được duyệt |
+| Đang làm | [Kiểm nhịp và độ che map của năm chiêu](2026-12-29/lich-su/198-codex-vfx-van-khi.md) | Claude | Chủ dự án nhắn kiểm chung |
+| Đang làm | [Kiểm Bán Nguyệt và ba chiêu R](2026-12-29/vfx-25d.md), [#89](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/89) | Claude | Chủ dự án nhắn kiểm chung |
 | Chờ duyệt | [Tám icon nông sản](2026-12-27/cham-v4.md), [#10](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/10) | Chủ dự án | |
 | Chờ duyệt | [Hai đề xuất issue cho repo game](2026-12-27/cham-v4.md) | Chủ dự án | |
 | Chờ duyệt | Chân dung nhân vật V3 | Chủ dự án | |
@@ -25,11 +30,22 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 | Ngày | Bàn giao | Kế hoạch issue | Kiểm tra |
 |---|---|---|---|
-| 2026-12-28 | [Phase 2](2026-12-28/nam-di.md) · [Bảng chia phase](2026-12-28/phase-v4.md) | Xem các mục trong bàn giao | [Script kiểm](2026-12-27/kiem-thu-v4.py) · [Đo nét và màu](2026-12-28/do-net-mau.py) · [Đo độ nét chi tiết](2026-12-28/do-do-net.py) · [Thử trang bị](2026-12-28/thu-trang-bi.py) · [Đo tay](2026-12-28/do-tay.py) |
+| 2026-12-29 | [Chốt dáng nam](2026-12-29/chot-dang-nam.md) · [Nam B4](2026-12-29/lich-su/201-codex-nam-b4.md) · [Ba dáng nam](2026-12-29/lich-su/200-codex-ty-le-nam.md) · [Chốt phong cách VFX](2026-12-29/lich-su/199-codex-chot-phong-cach-vfx.md) · [Nhịp chiêu](2026-12-29/lich-su/198-codex-vfx-van-khi.md) · [Độ che map](2026-12-29/lich-su/197-codex-vfx-gon.md) · [Năm chiêu](2026-12-29/lich-su/196-codex-vfx-donghua.md) · [Kiểm chung](2026-12-29/lich-su/195-codex-kiem-25d.md) · [Map](2026-12-29/map-25d.md) · [VFX](2026-12-29/vfx-25d.md) · [UI](2026-12-29/ui-25d.md) · [Animation](2026-12-29/animation-25d.md) | [Ba mẫu R](2026-12-29/ba-chieu-mau.md) | [Nam đi bản 15](2026-12-29/kiem-nam-di-15.md) · [Cuồng Lang](2026-12-29/kiem-cuong-lang.md) · [Đo tương phản](2026-12-29/do-tuong-phan.py) |
+| 2026-12-28 | [Phase 3 và 5](2026-12-28/lich-su/194-codex-kiem-nam-di-ban-15.md) · [Bảng chia phase](2026-12-28/phase-v4.md) | Xem các mục trong bàn giao | [Script kiểm](2026-12-27/kiem-thu-v4.py) · [Đo nét và màu](2026-12-28/do-net-mau.py) · [Đo độ nét chi tiết](2026-12-28/do-do-net.py) · [Thử trang bị](2026-12-28/thu-trang-bi.py) · [Đo tay](2026-12-28/do-tay.py) |
 | 2026-12-27 | [Tiếp tục V4 sau nhóm Vạn Tượng Thành](2026-12-27/lich-su/93-codex-tiep-sau-van-tuong-v4.md) · [Bản chấm](2026-12-27/cham-v4.md) | [Catalog #25](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/25) · [#35](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/35) | [Script kiểm](2026-12-27/kiem-nhan-vat.py) · [Đo lệch khung](2026-12-27/do-lech-khung.py) · [Khớp màu](2026-12-27/khop-mau.py) · [So với khung đi](2026-12-27/so-voi-khung-di.py) · [Ảnh duyệt](2026-12-27/anh-duyet.py) · [Tách nền chiêu](2026-12-27/tach-nen.py) · [Đưa hình duyệt vào](2026-12-27/dua-hinh-duyet-vao.py) · [Đóng gói hình](2026-12-27/dong-goi-hinh.py) |
 | 2026-12-26 | [Vẽ lại dáng đi Tần Mặc](2026-12-26/handoff-review-do-hoa-codex.md) | [Nhân vật A–E](2026-12-26/ke-hoach-issue-v3.md) · [Thế giới F–M](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | [Kết quả V3](2026-12-26/kiem-tra-v3.txt) |
 
 ## Lịch sử ngày 28/12/2026
+
+- [Codex giao kiểm nam đi bản 15 và Cuồng Lang](2026-12-28/lich-su/194-codex-kiem-nam-di-ban-15.md)
+
+- [Claude giao sửa nam đi bản 15 và vẽ Cuồng Lang](2026-12-28/lich-su/193-claude-nam-di-ban-15.md)
+
+- [Codex giao kiểm nam đi bốn hướng bản 14](2026-12-28/lich-su/192-codex-kiem-nam-di-ban-14.md)
+
+- [Claude giao nam đi trái và lên](2026-12-28/lich-su/191-claude-nam-di-trai-len.md)
+
+- [Claude mời duyệt nam đi bản 13, chủ dự án duyệt](2026-12-28/lich-su/190-claude-xin-duyet-nam-di-ban-13.md)
 
 - [Codex giao kiểm lọn tóc, viền thân và cửa tay bản 13](2026-12-28/lich-su/189-codex-kiem-nam-di-ban-13.md)
 

@@ -1,7 +1,7 @@
 # Phase 2 · Kiểm nam đi bản 13 · 28/12/2026
 
 **Người nhận: Claude.**
-**Trạng thái: Xong.** Claude kiểm đạt 28/12/2026. [Bản giao chủ dự án](../nam-di.md).
+**Trạng thái: Xong.** Claude kiểm đạt 28/12/2026. [Bản giao chủ dự án](190-claude-xin-duyet-nam-di-ban-13.md).
 
 Kiểm lại ba lỗi ghép theo [yêu cầu lần hai](188-claude-nam-di-ban-13.md) của [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54). Nếu đạt, giao chủ dự án duyệt Phase 2. Nếu còn lỗi, chỉ rõ hướng và khung cho Codex. Giữ [việc các phase sau và danh sách dọn](../phase-v4.md) cùng [các việc chờ duyệt](../../README.md#việc-và-trạng-thái).
 

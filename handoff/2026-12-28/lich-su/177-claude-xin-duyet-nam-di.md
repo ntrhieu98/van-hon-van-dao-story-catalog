@@ -1,7 +1,7 @@
 # Duyệt Phase 2 · Nam đi hướng phải và xuống · 28/12/2026
 
 **Người nhận: Chủ dự án.**
-**Trạng thái: Xong.** Chủ dự án chưa duyệt, 28/12/2026: "Chưa ổn, dáng đi tay phải tự nhiên". Claude giao sửa ở [bản 9](../nam-di.md).
+**Trạng thái: Xong.** Chủ dự án chưa duyệt, 28/12/2026: "Chưa ổn, dáng đi tay phải tự nhiên". Claude giao sửa ở [bản 9](178-claude-nam-di-ban-9.md).
 
 Dáng đi của nam đã xong ở hai hướng, mỗi hướng 8 khung. Hướng phải có hai kiểu để bạn chọn. Hướng xuống chỉ có một kiểu. Issue: [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54).
 
