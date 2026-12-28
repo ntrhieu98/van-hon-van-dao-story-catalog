@@ -1,6 +1,6 @@
 # Bàn giao theo ngày
 
-**[Mở bản mới nhất · 28/12/2026 · Phase 1C: studio duyệt lại phần ghép vũ khí](2026-12-28/the-cam-vu-khi.md)** · [Bảng chia phase](2026-12-28/phase-v4.md)
+**[Mở bản mới nhất · 28/12/2026 · Duyệt Phase 1C · Nam cầm bảy vũ khí](2026-12-28/the-cam-vu-khi.md)** · [Bảng chia phase](2026-12-28/phase-v4.md)
 
 ## Việc và trạng thái
 
@@ -8,7 +8,7 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 | Trạng thái | Việc | Người nhận | Đang chờ |
 |---|---|---|---|
-| Chờ duyệt | [Phase 1C: thế cầm vũ khí mới, có vẽ lại vũ khí luôn không](2026-12-28/the-cam-vu-khi.md), [#74](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/74) | Chủ dự án | |
+| Chờ duyệt | [Phase 1C: nam cầm bảy vũ khí, có vẽ lại vũ khí ngay không, cho sửa game #319 không](2026-12-28/the-cam-vu-khi.md), [#74](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/74) | Chủ dự án | |
 | Bị chặn | [Phase 2–4: nam đi bốn hướng, thi pháp, ngồi thiền](2026-12-28/phase-v4.md), [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) | Codex | Phase 1C được duyệt |
 | Bị chặn | [Phase 5–6: Cuồng Lang, Sa Hạt, Cổ Lôi Giao đổi nét, màu và sửa dáng](2026-12-28/phase-v4.md), [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36) | Codex | Phase 4 được duyệt |
 | Bị chặn | [Phase 7: nữ đứng yên](2026-12-28/phase-v4.md), [#55](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/55) | Codex | Phase 6 được duyệt |
@@ -30,6 +30,24 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 | 2026-12-26 | [Vẽ lại dáng đi Tần Mặc](2026-12-26/handoff-review-do-hoa-codex.md) | [Nhân vật A–E](2026-12-26/ke-hoach-issue-v3.md) · [Thế giới F–M](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | [Kết quả V3](2026-12-26/kiem-tra-v3.txt) |
 
 ## Lịch sử ngày 28/12/2026
+
+- [Codex giao kiểm Cung, Bút và Quạt bản 6](2026-12-28/lich-su/157-codex-kiem-cung-but-quat.md)
+
+- [Claude giao sửa Cung và ngực áo](2026-12-28/lich-su/156-claude-sua-cung-but.md)
+
+- [Codex giao kiểm bản 5 cầm bảy vũ khí](2026-12-28/lich-su/155-codex-kiem-bay-vu-khi.md)
+
+- [Claude giao sửa vai và vẽ tám bàn tay](2026-12-28/lich-su/154-claude-vai-va-tam-tay.md)
+
+- [Codex giao kiểm bản 4 cầm Kiếm và Đao](2026-12-28/lich-su/153-codex-kiem-tay-kiem-ban-4.md)
+
+- [Claude giao sửa phần ghép hai bàn tay](2026-12-28/lich-su/152-claude-sua-ghep-tay.md)
+
+- [Codex giao kiểm hai bàn tay cầm Kiếm và Đao](2026-12-28/lich-su/151-codex-kiem-tay-kiem.md)
+
+- [Claude giao vẽ hai bàn tay cầm Kiếm](2026-12-28/lich-su/150-claude-tay-kiem.md)
+
+- [Claude duyệt lại phần ghép vũ khí, đề xuất thế cầm mới](2026-12-28/lich-su/149-claude-duyet-lai-ghep-vu-khi.md)
 
 - [Claude mời duyệt Phase 1C, chủ dự án chưa duyệt](2026-12-28/lich-su/148-claude-xin-duyet-phase-1c.md)
 
