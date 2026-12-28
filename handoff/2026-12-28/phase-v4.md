@@ -26,10 +26,10 @@ Chủ dự án dặn 28/12/2026: làm sáu task đã ghim (#36, #54, #55, #56, #
 
 | Phase | Làm gì | Số hình | Duyệt điều gì | Issue |
 |---:|---|---:|---|---|
-| **1 · đang mở** | Nam đứng yên: hướng phải, rồi hướng xuống | 16 | Nhịp thở mềm, không nhấp nháy | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) |
-| 2 | Nam đi hướng phải và xuống: sửa màu giày, tay thiếu, cỡ đầu; nối êm với khung đứng mới | 16 | Đứng sang đi không nhảy hình, không đổi màu | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54) |
+| **1 · chờ duyệt** | Nam đứng yên: hướng phải, rồi hướng xuống | 16 | Nhịp thở mềm, không nhấp nháy | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) |
+| 2 | Nam đi hướng phải và xuống: sửa màu giày, tay thiếu, cỡ đầu; màu tóc và áo khớp khung đứng `v4-nam-mem-2`, nối êm | 16 | Đứng sang đi không nhảy hình, không đổi màu | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54) |
 | 3 | Nam đi hướng trái và lên: sửa tóc tím, áo xám, cỡ đầu | 16 | Bốn hướng là cùng một người | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54) |
-| 4 | Nam thi pháp hướng phải 10 khung, sửa mặt lúc gục 6 khung | 16 | Có lấy đà, ra lực, thu về; màu không đổi | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) |
+| 4 | Nam thi pháp hướng phải 10 khung, ngồi thiền 4 khung | 14 | Có lấy đà, ra lực, thu về; afk lâu ngồi thở êm; màu không đổi | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) |
 | 5 | Cuồng Lang: đổi nét và màu cả sáu tư thế | 6 | Quái và nam nhìn như một người vẽ | [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36) |
 | 6 | Sa Hạt, Cổ Lôi Giao: đổi nét, màu, rồi sửa luôn lỗi dáng và cỡ | 12 | Mẫu quái dùng được cho cả nhóm | [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36) |
 | 7 | Nữ đứng yên hướng phải và xuống, theo nhịp thở đã duyệt ở Phase 1 | 16 | Nữ và nam cùng một bộ | [#55](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/55) |
@@ -44,12 +44,26 @@ Lỗi cụ thể của Phase 2, 3, 6 nằm ở bảng "Claude kiểm để thử
 
 | Thứ tự | Phần còn lại | Issue |
 |---:|---|---|
-| 1 | Nam: đứng và thi pháp các hướng khác, đánh theo vũ khí, cử chỉ khi afk | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) |
+| 1 | Nam: đứng và thi pháp các hướng khác, đánh theo vũ khí, sửa mặt lúc gục, cử chỉ khi afk | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) |
 | 2 | 14 quái quá ngưỡng nét, linh thú | [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36) |
 | 3 | Nữ đủ bộ, NPC, dân làng | [#55](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/55) |
 | 4 | Bản đồ và đạo cụ còn lại, icon, giao diện, vật phẩm, trang bị, hiệu ứng | [#56](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/56), [#57](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/57), [#58](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/58) |
 | 5 | Rồng đứng yên, phượng, hạc, hồ ly | [#63](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/63) |
 | 6 | Chân dung, tranh, 12 Đạo Ảnh (làm cuối vì nhiều nhất, 937 hình) | [#55](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/55), [#56](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/56) |
+
+## Kiểm trong game 28/12/2026
+
+Claude chơi thử trên server test (nhánh PR #294, `?art=v4`), nam cầm kiếm. Ảnh nằm ở `ban-thu/v4-nam-mem-2/kiem-trong-game/` trên máy chủ dự án.
+
+| Thấy gì | Xử lý ở |
+|---|---|
+| Tung chiêu: từ đứng nghiêm bật thẳng sang dang chân, hai chân y nguyên suốt chiêu, khoảng 0,3 giây rồi bật về. Áo tối hẳn đi | Phase 4 |
+| Quay mặt xuống mà tung chiêu thì người bật sang phải | Phase 12, thi pháp hướng xuống và lên |
+| Hiệu ứng bay ra khoảng 0,1 giây sau khi bấm. Lấy đà quá dài thì chiêu bay trước khi tay đẩy | Phase 4: năm khung đầu tối đa 200 ms |
+| Đứng yên 12 giây thì game cho ngồi thiền, nhưng nam V4 chưa có hình ngồi nên vẫn đứng | Phase 4, thêm 4 khung ngồi |
+| Cuồng Lang gục lơ lửng trên không, cách bóng dưới đất gần bằng nửa thân | Code, nhánh PR #294, trước Phase 5 |
+| Rồng cưỡi: cuộn tròn một ảnh, đi sang phải mà đầu quay trái, người đứng sau lưng rồng | Phase 11 và code |
+| Ngồi thiền thì rồng biến mất ngay, không có động tác chuyển | Chủ dự án chọn ở Phase 11: giữ, hoặc cho rồng nằm cạnh |
 
 ## Ghi lại để sau
 
