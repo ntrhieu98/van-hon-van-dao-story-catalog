@@ -3,7 +3,7 @@
 **Người nhận: Codex.**
 **Trạng thái: Sẵn sàng.**
 
-Chỉ làm phase này, theo [luật chia phase](phase-v4.md). Không mở ba luồng, không chia subagent, không làm tiếp việc trong các bàn giao cũ.
+Chỉ làm phase này, theo [luật chia phase](../phase-v4.md). Không mở ba luồng, không chia subagent, không làm tiếp việc trong các bàn giao cũ.
 
 ## Việc cần làm
 
@@ -27,7 +27,7 @@ Số px tính trên khung 120. Mỗi khung 300 ms, một lượt 2.400 ms.
 ## Cách vẽ
 
 - Ảnh mẫu đã duyệt: `assets/imagegen/sheets/characters/ban-thu/v4-nam-4/right.png` và `down.png`.
-- Prompt: khối chung + **Người** + câu đứng yên trong **Chuyển động mềm** của [prompt chuẩn](../../docs/prompt-imagegen.md). Đính kèm hình que 8 ô dựng bằng script, có mốc ngực, vai và chân.
+- Prompt: khối chung + **Người** + câu đứng yên trong **Chuyển động mềm** của [prompt chuẩn](../../../docs/prompt-imagegen.md). Đính kèm hình que 8 ô dựng bằng script, có mốc ngực, vai và chân.
 - Để khỏi nhấp nháy: mặt, chân và phần không chuyển động chép từ khung 0 bằng script. Chỉ lấy ngực, vai, tay áo, tóc và tua từ hình ImageGen.
 - Xuất 360 × 360, người cao khoảng 267 px, thêm bản 120 × 120. Lưu `assets/imagegen/sheets/characters/ban-thu/v4-nam-mem-1/dung/<right|down>/`.
 - Tối đa hai lượt vẽ mỗi hướng. Còn lỗi thì ghi vị trí lỗi và giao Claude.
@@ -38,7 +38,7 @@ Số px tính trên khung 120. Mỗi khung 300 ms, một lượt 2.400 ms.
 - [ ] Nhìn GIF ở cỡ 90 px thấy người thở; không thấy nét nhấp nháy hay giật ở chỗ nối vòng.
 - [ ] Chân lệch 0 px, đầu lắc ngang tối đa 1 px, cỡ đầu lệch tối đa 3% (đo ở khung 120).
 - [ ] Áo và giày lệch độ sáng tối đa 3% so với khung 0.
-- [ ] Mọi khung `ok` khi chạy [script đo](do-net-mau.py).
+- [ ] Mọi khung `ok` khi chạy [script đo](../do-net-mau.py).
 - [ ] Một ảnh so bộ cũ và bộ mới cạnh nhau, trên nền sáng, tối và nền bản đồ.
 
 ## Xong thì giao lại
@@ -49,4 +49,4 @@ Chưa kiểm: chưa có khung nào của bộ mới, và nhịp thở chưa xem 
 
 ## Không được ghi đè
 
-Mọi bản thử cũ, `v4-nam-4/`, bộ V3, atlas, gói đã phát hành, repo game. Không tự duyệt, commit hay phát hành. Kể cả khi được duyệt, hình V4 [chưa vào `main`](phase-v4.md#v4-tách-riêng-cho-tới-khi-đạt-chuẩn).
+Mọi bản thử cũ, `v4-nam-4/`, bộ V3, atlas, gói đã phát hành, repo game. Không tự duyệt, commit hay phát hành. Kể cả khi được duyệt, hình V4 [chưa vào `main`](../phase-v4.md#v4-tách-riêng-cho-tới-khi-đạt-chuẩn).
