@@ -3,21 +3,21 @@
 **Người nhận: Chủ dự án.**
 **Trạng thái: Chờ duyệt.**
 
-Nam đứng yên đã thấy rõ đang thở, bốn lỗi ở đai, nơ, dải lưng và thân áo của bản 3 đã hết. Còn sáu vết nhỏ ở mép vải và tóc, gần như không thấy ở cỡ trong game. Đây là lần sửa thứ ba nên theo [luật phase](phase-v4.md#luật) Claude không tự giao sửa tiếp, mà chờ bạn chọn.
+Nam đứng yên đã thấy rõ đang thở, bốn lỗi ở đai, nơ, dải lưng và thân áo của bản 3 đã hết. Còn sáu vết nhỏ ở mép vải và tóc, gần như không thấy ở cỡ trong game. Đây là lần sửa thứ ba nên theo [luật phase](../phase-v4.md#luật) Claude không tự giao sửa tiếp, mà chờ bạn chọn.
 
 **Trả lời một câu:**
 
-- **"Duyệt Phase 1B"** (Claude đề xuất): mở [Phase 1C: tay cầm vũ khí](the-cam-vu-khi.md), Codex dọn sáu vết này ở đầu phase đó, vì 1C dùng lại đúng các lớp hình này.
+- **"Duyệt Phase 1B"** (Claude đề xuất): mở [Phase 1C: tay cầm vũ khí](../the-cam-vu-khi.md), Codex dọn sáu vết này ở đầu phase đó, vì 1C dùng lại đúng các lớp hình này.
 - **"Sửa thêm Phase 1B"**: Codex dọn sáu vết trước, rồi mời bạn xem lại. Muốn đổi gì khác thì ghi kèm.
 
-Duyệt chỉ mở phase sau, hình [chưa vào `main`](phase-v4.md#v4-tách-riêng-cho-tới-khi-đạt-chuẩn). Issue: [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62).
+Duyệt chỉ mở phase sau, hình [chưa vào `main`](../phase-v4.md#v4-tách-riêng-cho-tới-khi-đạt-chuẩn). Issue: [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62).
 
 ## Xem gì
 
-- [GIF bản 3 cạnh bản 4](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-mem-4/claude-kiem/so-sanh.gif): hai hướng, có cỡ trong game và cỡ phóng 2 lần.
-- [GIF trên nền tông môn](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-mem-4/dung/map-1.gif) và [bản chậm ¼](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-mem-4/dung/map-4.gif).
-- [Ảnh khoanh sáu vết còn lại](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-mem-4/claude-kiem/vet-con-lai.png), phóng 6 lần.
-- [GIF cầm Kiếm và Thương](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-mem-4/dung-trang-bi/kiem-thuong-1.gif).
+- [GIF bản 3 cạnh bản 4](../../../assets/imagegen/sheets/characters/ban-thu/v4-nam-mem-4/claude-kiem/so-sanh.gif): hai hướng, có cỡ trong game và cỡ phóng 2 lần.
+- [GIF trên nền tông môn](../../../assets/imagegen/sheets/characters/ban-thu/v4-nam-mem-4/dung/map-1.gif) và [bản chậm ¼](../../../assets/imagegen/sheets/characters/ban-thu/v4-nam-mem-4/dung/map-4.gif).
+- [Ảnh khoanh sáu vết còn lại](../../../assets/imagegen/sheets/characters/ban-thu/v4-nam-mem-4/claude-kiem/vet-con-lai.png), phóng 6 lần.
+- [GIF cầm Kiếm và Thương](../../../assets/imagegen/sheets/characters/ban-thu/v4-nam-mem-4/dung-trang-bi/kiem-thuong-1.gif).
 
 Ảnh chỉ có trên máy chủ dự án vì chưa duyệt.
 
@@ -28,7 +28,7 @@ Duyệt chỉ mở phase sau, hình [chưa vào `main`](phase-v4.md#v4-tách-ri�
 
 ## Studio game review bản 4
 
-Theo bảy câu trong [AGENTS.md](../../AGENTS.md#studio-game-review-đồ-họa).
+Theo bảy câu trong [AGENTS.md](../../../AGENTS.md#studio-game-review-đồ-họa).
 
 | Câu | Kết quả |
 |---|---|
@@ -61,7 +61,7 @@ Số khớp với ảnh khoanh. Tọa độ trên khung 360.
 
 ## Khi có câu trả lời
 
-- **Duyệt:** Claude ghi câu duyệt vào [duyet.md](../duyet.md), thêm bảng sáu vết vào bước đầu của [Phase 1C](the-cam-vu-khi.md), rồi giao Codex. Không thay bộ đang dùng.
+- **Duyệt:** Claude ghi câu duyệt vào [duyet.md](../../duyet.md), thêm bảng sáu vết vào bước đầu của [Phase 1C](../the-cam-vu-khi.md), rồi giao Codex. Không thay bộ đang dùng.
 - **Sửa thêm:** Claude giao Codex sửa theo bảng trên vào `v4-nam-mem-5/`, giữ nguyên nhịp thở, `vi-tri.csv`, đai và nơ.
 
-Việc khác giữ theo [bảng trạng thái](../README.md). Không ghi đè `v4-nam-mem-1/` đến `v4-nam-mem-4/`, `v4-nam-the-dung-1/` đến `v4-nam-the-dung-5/`, `v4-nam-the-dung-5-trang-bi/`, `v4-nam-4/`, mọi bản thử cũ, bộ V3, atlas, gói đã phát hành, repo game.
+Việc khác giữ theo [bảng trạng thái](../../README.md). Không ghi đè `v4-nam-mem-1/` đến `v4-nam-mem-4/`, `v4-nam-the-dung-1/` đến `v4-nam-the-dung-5/`, `v4-nam-the-dung-5-trang-bi/`, `v4-nam-4/`, mọi bản thử cũ, bộ V3, atlas, gói đã phát hành, repo game.

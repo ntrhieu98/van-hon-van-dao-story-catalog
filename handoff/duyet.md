@@ -98,3 +98,7 @@ Khung ra đòn và thi pháp của người chơi nữ, [#47](https://github.com
 Thế đứng, hạ người và ngồi thiền của nam V4, [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62). Chỉ mở Phase 1B, chưa phải lệnh "merge V4": không đưa hình vào repo, không thay bộ đang dùng.
 
 - `assets/imagegen/sheets/characters/ban-thu/v4-nam-the-dung-5/` · 28/12/2026 · "Duyệt, kiểm chứng thêm lúc mang trang bị" · bản `v4-nam-the-dung-5`
+
+Nam V4 đứng thở, [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62). Chỉ mở Phase 1C, chưa phải lệnh "merge V4": không đưa hình vào repo, không thay bộ đang dùng.
+
+- `assets/imagegen/sheets/characters/ban-thu/v4-nam-mem-4/` · 28/12/2026 · "Ok", trả lời câu "Bạn có duyệt Phase 1B, kèm yêu cầu tóc xòe ít hơn, để Codex sang phần tay cầm vũ khí không?" · bản `v4-nam-mem-4`
