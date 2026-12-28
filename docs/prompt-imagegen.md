@@ -17,7 +17,12 @@ Mỗi lượt vẽ = **khối chung** + **khối của mục** + dòng việc tr
 | Tự thêm sét, lửa, hạt, chữ | Liệt kê điều cấm |
 | Đáy bị cắt phẳng, dính mảnh ô bên cạnh, chấm rời | Lề 12% mỗi ô, cắt theo đường viền, ngưỡng alpha |
 | Sửa một ô thì các ô khác bị đổi | ImageGen không giữ nguyên điểm ảnh: chỉ lấy ô đã sửa, ghép vào sheet cũ bằng script |
+| Quái viền đen dày, mảng cel cứng, lệch hẳn nhân vật | Image 2 là nam đã duyệt, không lấy quái khác làm mẫu nét. Đo bằng `do-net-mau.py` |
 | Đai, tua, ngọc nhân đôi hoặc đổi bên | Ghi vị trí phụ kiện theo bên cơ thể, đếm từng khung |
+
+## Mẫu nét và màu
+
+Image 2 luôn là nam đã duyệt trong `assets/imagegen/sheets/characters/ban-thu/v4-nam-4/`, theo [luật đồng bộ nét và màu](nhan-vat-v4.md#đồng-bộ-nét-và-màu-toàn-bộ-v4). Quái đính thêm Linh Hồ `hieu-ung/quai-v4-5/mob-fox/idle.png` để xem cách vẽ lông mềm (bản thử, chưa duyệt). Bỏ các câu cũ "bold", "hard cel", "heavy outline", "ink line thickness of the scorpion".
 
 ## Nền
 
@@ -27,7 +32,8 @@ Mỗi lượt vẽ = **khối chung** + **khối của mục** + dòng việc tr
 
 ```text
 Image 1 = identity reference (copy the subject exactly). Image 2 = approved V4 style reference (line weight, shading, light only). Image 3 = pose or layout guide if given.
-Hand-painted 2D xianxia game art, fine dark outlines, clean cel shapes with soft transitions, warm light from upper left. Not pixel art, not 3D, not chibi.
+Hand-painted 2D xianxia game art, thin delicate outlines in smoky indigo #292536 that lighten on the lit side, soft painted transitions, warm ivory light #FFF3D6 from upper left. Not pixel art, not 3D, not chibi.
+One shared palette treatment with image 2: shadows are the local color shifted cool toward indigo, never solid black or dark brown. Muted body colors; strong saturation only on small accents. No thick outlines, no hard-edged cel shadows.
 Keep identical: face, hair, colors, costume, accessories, weapon, proportions, size, camera.
 Every figure fully inside its own cell with at least 12% empty margin, nothing cropped.
 [BACKGROUND]. No text, letters, watermark, grid lines, ground, drop shadow, smoke, glow, particles or loose fragments. No background color on the subject.
@@ -53,11 +59,20 @@ idle: [..]. move: [widest stride]. windup: [weight back, head low, weapon drawn 
 No lightning, fire or sparks unless part of the body and drawn solid.
 ```
 
+Đổi nét cho con đã có dáng đạt, khỏi vẽ lại dáng:
+
+```text
+Image 1 = the current sprite sheet: keep every pose, position, size, anatomy and count exactly. Image 2 = approved V4 male. Image 3 = soft fur and volume sample.
+Repaint ONLY the rendering of image 1 to match image 2: replace thick black or brown outlines with thin smoky indigo #292536 lines, replace hard-edged cel shadows with soft painted transitions cooled toward indigo. Keep the species' own hues, slightly muted; strong color only on eyes, gems, fire or cracks.
+[BACKGROUND]. No new effects, particles, shadows, text or loose fragments.
+```
+
 ## Bản đồ, lớp cảnh, đạo cụ
 
 ```text
 Image 1 = the current map: keep every path, water edge, gate and obstacle at the same position and size. Top-down three-quarter game ground, one continuous painting, [REGION materials and landmarks].
 Break up repetition: no tiled stamps, no parallel diagonal stripes, no ruler-straight walls or road edges; grass and dirt blend irregularly into stone.
+Muted colors, softer than the characters, shadows cooled toward indigo, no outlines around ground areas.
 Calm, lower contrast around paths and fighting areas. No characters, no UI, no text, no baked character shadows.
 ```
 
@@ -67,7 +82,7 @@ Lớp xa: chỉ trời, mây, đảo, dịu màu, mép trái phải nối đư�
 
 ```text
 [ITEM] as a single object, three-quarter view, same angle and light for the whole set. Grade shown by material and one trim color: [GRADE]. Upgrade levels of the same item share one silhouette and get richer in detail.
-Fills 70% of the cell, clear dark outline, recognisable at 24 px. No hands, no wearer, no pedestal.
+Fills 70% of the cell, thin smoky indigo outline, clear silhouette, recognisable at 24 px. No hands, no wearer, no pedestal.
 ```
 
 Vũ khí cầm tay: đính kèm ảnh tay nam V4, giữ cùng chiều, chỗ nắm nằm ở cùng một điểm, không vẽ bàn tay.
@@ -76,7 +91,7 @@ Vũ khí cầm tay: đính kèm ảnh tay nam V4, giữ cùng chiều, chỗ n�
 
 ```text
 Grid [C]x[R] of inventory icons in the style of image 2, one object per cell: [LIST with a DIFFERENT silhouette and main color for each].
-Fills 70% of the cell, clear dark outline, readable at 24 px with a number badge over the lower right corner.
+Fills 70% of the cell, thin smoky indigo outline, clear silhouette, readable at 24 px with a number badge over the lower right corner.
 ```
 
 ## Giao diện
@@ -158,6 +173,8 @@ Same camera, scale, light, line weight and shading as image 1; a viewer must not
 
 - [ ] Đo bằng script: số khung, cỡ đầu (≤ 3% người, ≤ 5% quái), chiều cao đứng (≤ 2%), đầu lệch ngang và chân trụ trượt (≤ 2 px).
 - [ ] Cắt ngưỡng alpha, bỏ cụm rời. Phóng 3× trên `#152434` và `#fff0da`: không viền màu, không cụt.
+- [ ] Người, quái: chạy `python3 handoff/2026-12-28/do-net-mau.py KHUNG.png...`, mọi khung `ok`. Màu viền và độ rực giữa các khung cùng bộ không nhảy.
+- [ ] Đặt cạnh nam đã duyệt trên cùng nền, cỡ game: nhìn như một người vẽ.
 - [ ] Đếm bộ phận và phụ kiện từng khung.
 - [ ] Xem GIF đúng nhịp ở cỡ game, cả chỗ nối vòng.
 - [ ] Icon xem ở 24 px. Bản đồ chồng lên bản cũ để soát đường và vật cản.

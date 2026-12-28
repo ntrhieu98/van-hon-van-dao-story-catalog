@@ -6,10 +6,12 @@
 Hạn mức gần nhất 7%. Kiểm lại trước khi chia việc. Dưới 20% làm tuần tự. Giữ các lựa chọn của [bản 118](lich-su/118-codex-thung-go-v4.md), gồm hurt-0 nam lần 3 và Thủ Đài lần 5. Chưa duyệt hình.
 
 - A · [Nữ lần 6](../2026-12-27/muc/01-nhan-vat.md#nữ-đi-phải-lần-6). Kiểm mép tóc, cổ chân và chuyển trụ trên sheet và GIF lần 6. Giữ mặt mẫu đứng, y105, trụ ≤2 px và khoảng hở 3 px. Nếu đạt tiếp hướng trái theo prompt mục 1 và guide tương ứng.
-- B · [Hai cặp đầu](../2026-12-27/muc/02-quai.md#so-hai-cặp-đầu-ngửa). Dùng lưới lan-7 và lan-3/hurt-ghep-mi.png trong boss3-3. Thử riêng mõm 5 và 6 trong lan-8 theo prompt Sửa, giữ mí khép và chín đầu, ba mốc trong 5%. Giữ chạy và lấy đà lần 6.
+- B · **Đổi nét và màu trước**, theo [bảng trong mục 2](../2026-12-27/muc/02-quai.md#đổi-nét-và-màu--làm-trước-mọi-việc-khác-của-mục-này). Bắt đầu bằng Cuồng Lang `mob4-desert-2`. Mọi việc sửa dáng, mõm, đầu của Cửu Đầu Mãng và các con quá ngưỡng dời đến sau khi đổi nét; chi tiết cũ ở [bản 120](lich-su/120-codex-lu-huong-v4.md).
 - C · [Lư hương và kiện gỗ](../2026-12-27/muc/03-ban-do.md#lư-hương-prop3-6). Kiểm neo thật sect và battlefield. Tiếp props/prop3-7 theo muse cùng mã và bảng region.ts. Giữ việc thu đá phải của giếng và tăng tương phản xe gỗ trên đá biển trong bản riêng.
 
 Chủ dự án dặn: studio gom một loạt để Codex vẽ một lượt rồi kiểm; "thiết lập prompt chuẩn để cho codex imagegen nó vẽ mà không mắc những lỗi nữa", "phân cho handoff xử lý từng mục". Các mốc chờ duyệt giữa chừng không chặn việc vẽ bản thử. Đưa hình vào dùng vẫn cần chủ dự án duyệt.
+
+**Chủ dự án chốt 28/12/2026:** quái vẽ mềm, nét mảnh theo nhân vật nam, "cần đồng bộ nhất quán màu vẽ". Áp dụng cho cả ba luồng theo [luật đồng bộ nét và màu](../../docs/nhan-vat-v4.md#đồng-bộ-nét-và-màu-toàn-bộ-v4). Khối chung của prompt đã đổi, đừng dùng lại prompt cũ. Hình người và quái mới phải qua [script đo](do-net-mau.py). Luồng C đặt đạo cụ đã vẽ cạnh nam, ghi mã nào viền đen dày hoặc quá rực rồi sửa cùng kiểu.
 
 Đọc [prompt chuẩn](../../docs/prompt-imagegen.md) trước, rồi chạy ba luồng dưới đây. Mở mục nào chỉ đọc mục đó.
 
@@ -65,7 +67,7 @@ Claude kiểm khung tĩnh nam đi bốn hướng và ba quái đợt 1 cho [ch�
 | Sa Hạt | PNG lẻ lệch cỡ (xuất cùng một tỉ lệ); windup, attack, down nét dày hơn idle, run; mẩu chân nâu sót dưới bụng |
 | Cổ Lôi Giao | windup đọc như gầm, cần thu cổ lấy đà rõ hơn |
 
-Cuồng Lang đạt. **Chờ chủ dự án:** ba quái nét đậm, mảng cel cứng, khác nét mảnh mềm của nam V4; chưa chốt theo kiểu nào thì không vẽ lại quái chỉ vì nét.
+Cuồng Lang đạt về dáng, chưa đạt về nét và màu. Cả ba con đổi sang nét mềm theo luật đã chốt ở trên, rồi mới sửa các lỗi dáng trong bảng.
 
 ## Điểm tiếp tục
 
@@ -81,7 +83,7 @@ Chưa mục nào hoàn tất. Giữ [việc chờ duyệt](../README.md) và [to
 
 [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36). Dùng [Mộng Thủy Quái lần 4](../2026-12-27/muc/02-quai.md#mộng-thủy-quái-lần-4) và `boss4-4/kiem-neo/sau/` để kiểm. Đủ mười đầu xúc tu khi lấy đà. Đã ghép thử sáu khung với lề trên 12%, đọc đủ ba GIF. Đã [đo thêm mốc và thử căn lại](../2026-12-27/muc/02-quai.md#đo-đầu-hai-boss-và-thử-căn-lại-mộng-thủy-quái). [Đã so hai bản gục và góc mặt Thủ Đài](../2026-12-27/muc/02-quai.md#so-góc-thủ-đài-và-mắt-mộng-thủy-quái). Giữ thân trong `sau/`, giữ [ô gục lần 6 đã kiểm nối](../2026-12-27/muc/02-quai.md#kiểm-nối-gục-mộng-thủy-quái-lần-6). Còn sai lệch hurt và attack trong mục 2.
 
-Đã [sửa tay lấy đà và dây leo Thủ Đài Thạch Linh](../2026-12-27/muc/02-quai.md#thủ-đài-thạch-linh-lần-2). Dùng `boss3-12/lan-2/windup.png`. Đã kiểm bốn khung, lấy đà trong ngưỡng theo hai mốc. Đã [khép bốn mắt và đo lại](../2026-12-27/muc/02-quai.md#thủ-đài-thạch-linh-lần-3). Giữ hurt lần 4 và down lần 5, không co cả đầu. [Cửu Đầu Mãng lần 3](../2026-12-27/muc/02-quai.md#cửu-đầu-mãng-lần-3) có bản hurt mới, đã [kiểm GIF](../2026-12-27/muc/02-quai.md#kiểm-nối-cửu-đầu-mãng-lần-3), đã [thử tách sừng lần 4](../2026-12-27/muc/02-quai.md#cửu-đầu-mãng-lần-4). Đã [đo thêm ba mốc mõm](../2026-12-27/muc/02-quai.md#ba-mốc-mõm-cửu-đầu-mãng). Kiểm tiếp cỡ đầu và nối các dáng. Giữ [các bản từng vùng](lich-su/107-codex-buoc-dap-v4.md#điểm-tiếp-tục), gồm Sa Hạt tách lại và ghi chú sự cố tái xuất lần 3. Tiếp đuôi Thanh Xà Đầm, tay cầm châu Cổ Hồn Thủ Vực, đầu Cửu Vĩ và các lỗi tồn trước khi thêm bước 3. Tham chiếu đúng mã trong `assets/muse/reference/beasts/` và nét Sa Hạt, chọn nền theo màu từng con, lưu riêng trong `assets/imagegen/hieu-ung/quai-v4-5/<mã>/`. Sau đó [#58](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/58).
+Đã [sửa tay lấy đà và dây leo Thủ Đài Thạch Linh](../2026-12-27/muc/02-quai.md#thủ-đài-thạch-linh-lần-2). Dùng `boss3-12/lan-2/windup.png`. Đã kiểm bốn khung, lấy đà trong ngưỡng theo hai mốc. Đã [khép bốn mắt và đo lại](../2026-12-27/muc/02-quai.md#thủ-đài-thạch-linh-lần-3). Giữ hurt lần 4 và down lần 5, không co cả đầu. [Cửu Đầu Mãng lần 3](../2026-12-27/muc/02-quai.md#cửu-đầu-mãng-lần-3) có bản hurt mới, đã [kiểm GIF](../2026-12-27/muc/02-quai.md#kiểm-nối-cửu-đầu-mãng-lần-3), đã [thử tách sừng lần 4](../2026-12-27/muc/02-quai.md#cửu-đầu-mãng-lần-4). Đã [đo thêm ba mốc mõm](../2026-12-27/muc/02-quai.md#ba-mốc-mõm-cửu-đầu-mãng). Kiểm tiếp cỡ đầu và nối các dáng. Giữ [các bản từng vùng](lich-su/107-codex-buoc-dap-v4.md#điểm-tiếp-tục), gồm Sa Hạt tách lại và ghi chú sự cố tái xuất lần 3. Tiếp đuôi Thanh Xà Đầm, tay cầm châu Cổ Hồn Thủ Vực, đầu Cửu Vĩ và các lỗi tồn trước khi thêm bước 3. Tham chiếu đúng mã trong `assets/muse/reference/beasts/` và nét nam đã duyệt, chọn nền theo màu từng con, lưu riêng trong `assets/imagegen/hieu-ung/quai-v4-5/<mã>/`. Sau đó [#58](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/58).
 
 ### C · Cảnh và đồ
 

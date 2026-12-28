@@ -2,16 +2,29 @@
 
 **Người nhận: Codex.** Luật chung và prompt: [prompt chuẩn](../../../docs/prompt-imagegen.md). Thư mục lưu nằm dưới `assets/imagegen/`, bản thử mới, không ghi đè.
 
-Prompt: **Thú, quái, boss**. Danh sách con theo [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36). Nét theo Sa Hạt.
+Prompt: **Thú, quái, boss**. Danh sách con theo [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36). Nét và màu theo nam đã duyệt `v4-nam-4/`, xem [luật đồng bộ](../../../docs/nhan-vat-v4.md#đồng-bộ-nét-và-màu-toàn-bộ-v4). Không theo Sa Hạt.
 
 | Thứ tự | Việc | Số hình |
 |---|---|---:|
+| 0 | [Đổi nét và màu](#đổi-nét-và-màu--làm-trước-mọi-việc-khác-của-mục-này) cho các con đã vẽ | 17 con × 6 |
 | 1 | Ba quái thử `hieu-ung/quai-v4-5/`, bảng lỗi ở [bản 83](../lich-su/83-claude-sua-quai-5-nam-4.md) | 18 |
 | 2 | 29 con đủ sáu tư thế và Linh Hồ đủ sáu | 180 |
 | 3 | 11 boss đi 4, đánh 3; 21 quái thường thêm 1 khung đi | 76 |
 | 4 | Linh thú trang trí game đang dùng (khóa `beast*` trong `src/client`), hết chibi | 30 |
 
 Không lặp lỗi cũ: vũng tím dưới `mob4-volcano-11, -13`, đáy phẳng và viền hồng `-2, -3`, mảnh rời `mob3-forest-2`.
+
+## Đổi nét và màu · làm trước mọi việc khác của mục này
+
+Đo khung đứng của 33 con đã vẽ, 28/12/2026. Mảng gần đen: nam 1,0–1,4%, ngưỡng 3%.
+
+| Nhóm | Con | Việc |
+|---|---|---|
+| Mẫu đầu | `mob4-desert-2` (16,5%) | Đổi nét bằng prompt "Đổi nét cho con đã có dáng đạt". Đạt bảng kiểm rồi mới làm con khác |
+| Quá ngưỡng, 16 con | `mob4-ghost-6` 15,8 · `boss4-11` 13,4 · `mob4-volcano-1` 12,2 · `mob4-volcano-13` 11,7 · `mob4-desert-0` 10,9 · `mob4-ghost-13` 10,4 · `mob4-volcano-11` 7,0 · `boss2-4` 7,0 · `mob4-volcano-2` 6,5 · `mob-forest-4` 5,8 · `boss3-3` 5,6 · `boss4-4` 4,4–5,2 · `mob3-snow-3` 4,4 · `mob-element-4` 4,3 · `mob4-desert-12` 4,0 · `boss3-12` 3,9 | Đổi nét cả sáu tư thế, theo thứ tự này |
+| Dưới ngưỡng, 16 con | Các con còn lại, gồm Linh Hồ | Đo đủ sáu tư thế, đặt cạnh nam. Chỉ đổi con còn nét dày, mảng cứng hoặc màu quá rực (`mob4-volcano-3` bão hòa 0,94) |
+
+Lưu vào `quai-v4-5/<mã>/net-mem/`, giữ bản cũ. Lỗi dáng của từng con sửa sau khi đổi nét, để khỏi sửa hai lần.
 
 ## Tiến độ #36
 
