@@ -21,6 +21,6 @@ Trong [thư mục thử](../../../assets/imagegen/sheets/characters/ban-thu/v4-n
 
 - A phải chưa có khe rõ giữa bàn tay và tà áo. C phải chạm tà ở đầu ngón và nhấc gót nhiều hơn hướng xuống. B xuống có ngón tay phải sát nhau và sát mép trái khung. Chưa thử ghép vũ khí.
 - Đối chiếu hai hướng, số ngón, đai và tua, độ nghiêng vai và hông, góc xoay hướng phải. Chưa xác nhận sai số cỡ đầu ≤3% bằng mốc giải phẫu, nhất là C ngẩng cằm.
-- Nếu cần sửa, ghi cụ thể mã, hướng và lỗi theo [luật phase](../phase-v4.md). Nếu đạt, giao chủ dự án chọn A, B hoặc C. Chỉ khi đã chọn mới mở [Phase 1B](../handoff-phase-1-ban-3.md). Các việc còn lại giữ nguyên theo [bảng trạng thái](../../README.md).
+- Nếu cần sửa, ghi cụ thể mã, hướng và lỗi theo [luật phase](../phase-v4.md). Nếu đạt, giao chủ dự án chọn A, B hoặc C. Chỉ khi đã chọn mới mở [Phase 1B](139-claude-phase-1b-ban-3.md). Các việc còn lại giữ nguyên theo [bảng trạng thái](../../README.md).
 
 Không ghi đè v4-nam-4, v4-nam-mem-1 đến 3, bản thử cũ, V3, atlas, gói phát hành hoặc repo game. Không tự duyệt, không đưa hình V4 vào main.

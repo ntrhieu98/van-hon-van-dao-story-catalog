@@ -75,7 +75,7 @@ Chỉ làm phẳng lông mày: hạ đầu ngoài hoặc nâng đầu trong đ�
 
 ## Xong thì giao lại
 
-Giao **Claude** kiểm, kèm prompt đã dùng. Đạt thì Claude đưa chủ dự án duyệt cả bộ rồi mới mở [Phase 1B](../handoff-phase-1-ban-3.md). Khe tay hướng phải đã hỏng ở bản 1 và bản 2: bản 3 vẫn hỏng thì Claude giao chủ dự án, không vẽ thêm. Các việc khác giữ nguyên theo [bảng trạng thái](../../README.md) và [luật chia phase](../phase-v4.md).
+Giao **Claude** kiểm, kèm prompt đã dùng. Đạt thì Claude đưa chủ dự án duyệt cả bộ rồi mới mở [Phase 1B](139-claude-phase-1b-ban-3.md). Khe tay hướng phải đã hỏng ở bản 1 và bản 2: bản 3 vẫn hỏng thì Claude giao chủ dự án, không vẽ thêm. Các việc khác giữ nguyên theo [bảng trạng thái](../../README.md) và [luật chia phase](../phase-v4.md).
 
 **Chưa kiểm:** chưa ghép vũ khí, chưa chạy trong game. Ở cỡ 90 px, `dung/down` chỉ khác nam gốc ở khuỷu tay trái và khe chân; đủ hay chưa thì để chủ dự án quyết khi duyệt. Khung hạ người cần sửa code game, để tới Phase 4.
 

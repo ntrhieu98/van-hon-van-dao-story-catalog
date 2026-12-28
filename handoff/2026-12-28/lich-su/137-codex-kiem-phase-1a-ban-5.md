@@ -17,7 +17,7 @@ Không gọi ImageGen, không có prompt mới. Trong thư mục bản 5, chạy
 
 ## Việc tiếp theo
 
-Nếu đạt, Claude trình chủ dự án duyệt cả bộ. Đây là lần sửa thứ hai cho lỗi dải lưng. Nếu lần thứ ba vẫn chưa đạt, giao chủ dự án. Chỉ mở [Phase 1B](../handoff-phase-1-ban-3.md) khi được duyệt. Giữ các việc bị chặn và chờ duyệt trong [bảng trạng thái](../../README.md) theo [bảng chia phase](../phase-v4.md).
+Nếu đạt, Claude trình chủ dự án duyệt cả bộ. Đây là lần sửa thứ hai cho lỗi dải lưng. Nếu lần thứ ba vẫn chưa đạt, giao chủ dự án. Chỉ mở [Phase 1B](139-claude-phase-1b-ban-3.md) khi được duyệt. Giữ các việc bị chặn và chờ duyệt trong [bảng trạng thái](../../README.md) theo [bảng chia phase](../phase-v4.md).
 
 Chưa chạy trong game hoặc ghép vũ khí. Tâm lòng bàn tay phải của `dung/right` khoảng (95, 470), bản 360 là (147, 202). Ở cỡ 90 px, dáng đứng chính diện khác mẫu gốc ít, để chủ dự án quyết. Code chuyển thế thuộc Phase 4.
 

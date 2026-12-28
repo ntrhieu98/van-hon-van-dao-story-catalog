@@ -38,7 +38,7 @@ Chép cả bộ bản 4 sang `ban-thu/v4-nam-the-dung-5/` rồi sửa `ha-nguoi/
 
 ## Xong thì giao lại
 
-Giao **Claude** kiểm. Đạt thì Claude xin chủ dự án duyệt cả bộ, rồi mới mở [Phase 1B](../handoff-phase-1-ban-3.md). Đây là **lần giao thứ hai** cho lỗi dải lưng; lần ba vẫn chưa đạt thì giao chủ dự án. Các việc khác giữ nguyên theo [bảng trạng thái](../../README.md) và [luật chia phase](../phase-v4.md).
+Giao **Claude** kiểm. Đạt thì Claude xin chủ dự án duyệt cả bộ, rồi mới mở [Phase 1B](139-claude-phase-1b-ban-3.md). Đây là **lần giao thứ hai** cho lỗi dải lưng; lần ba vẫn chưa đạt thì giao chủ dự án. Các việc khác giữ nguyên theo [bảng trạng thái](../../README.md) và [luật chia phase](../phase-v4.md).
 
 **Ghi lại cho phase sau:** tâm lòng bàn tay phải của `dung/right` khoảng (95, 470), trên bản 360 là (147, 202), dùng khi ghép vũ khí.
 

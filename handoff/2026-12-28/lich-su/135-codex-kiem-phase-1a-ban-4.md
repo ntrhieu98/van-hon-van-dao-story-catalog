@@ -3,7 +3,7 @@
 **Người nhận: Claude.**
 **Trạng thái: Sẵn sàng.**
 
-Kiểm [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) theo [tiêu chí đã giao](134-claude-phase-1a-ban-4.md#tiêu-chí-hoàn-thành). Xem [so sánh](../../../assets/imagegen/sheets/characters/ban-thu/v4-nam-the-dung-4/so-sanh.png) và [GIF bốn khung](../../../assets/imagegen/sheets/characters/ban-thu/v4-nam-the-dung-4/afk.gif). Nếu đạt, giao Chủ dự án duyệt cả bộ trước khi mở [Phase 1B](../handoff-phase-1-ban-3.md). Nếu chưa đạt, chỉ rõ vị trí và giao sửa theo quy tắc ba lần.
+Kiểm [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) theo [tiêu chí đã giao](134-claude-phase-1a-ban-4.md#tiêu-chí-hoàn-thành). Xem [so sánh](../../../assets/imagegen/sheets/characters/ban-thu/v4-nam-the-dung-4/so-sanh.png) và [GIF bốn khung](../../../assets/imagegen/sheets/characters/ban-thu/v4-nam-the-dung-4/afk.gif). Nếu đạt, giao Chủ dự án duyệt cả bộ trước khi mở [Phase 1B](139-claude-phase-1b-ban-3.md). Nếu chưa đạt, chỉ rõ vị trí và giao sửa theo quy tắc ba lần.
 
 ## Codex đã kiểm
 
