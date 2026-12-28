@@ -1,41 +1,49 @@
-# Phase 2 · Gợi ý cho tay trái khi đi và khi đứng · 28/12/2026
+# Duyệt Phase 2 · Nam đi, vung cả hai tay · 28/12/2026
 
 **Người nhận: Chủ dự án.**
 **Trạng thái: Chờ duyệt.**
 
-Bạn trả lời [bản 11](lich-su/184-claude-xin-duyet-nam-di-ban-11.md): "ok nhưng xem lại pose lúc afk đi, di chuyển mà tay trái để sau lưng hơi lạ (studio game review cho gợi ý)". Claude hiểu là tay phải và chân của bản 11 đã ổn, còn tay trái lúc đi và dáng đứng afk cần xem lại. Chưa ghi vào `duyet.md` vì Phase 2 còn sửa. Issue: [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62).
+Bạn chọn cách A: đi thì thả tay trái ra và vung, đứng thì vẫn chắp sau lưng. Codex đã vẽ tay trái cho cả 16 khung và sửa một lần, ra bản 13. Tay phải và chân giữ y nguyên bản 11 mà bạn đã "ok". Issue: [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54).
 
-## Nhìn lại theo mục studio
+**Xem hình:**
 
-- **Đi, hướng xuống:** một tay vung, khuỷu kia ghim cứng, nên thân trên lệch và như đang giấu tay.
-- **Đi, hướng phải:** tay trái bị thân che hết, nhìn như người một tay.
-- **Đứng, hướng xuống:** ổn. Người đứng yên thì chắp tay sau lưng đọc ra ngay là ung dung.
-- **Đứng, hướng phải:** cũng không thấy bàn tay trái, vì tay áo phải che đúng chỗ đó.
+- [GIF bản 11 cạnh bản 13, tốc độ thật](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-di-13/claude/ban-11-va-13-1.gif) và [chậm ¼](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-di-13/claude/ban-11-va-13-4.gif): hai cột trái là hướng phải, hai cột phải là hướng xuống. Hàng dưới là cỡ trong game. GIF mở đầu bằng thế đứng rồi mới đi, để bạn xem lúc chuyển có giật không.
+- [Ảnh đủ 16 khung, bản 11 và 13](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-di-13/so-sanh.png).
 
-## Gợi ý
-
-| | Khi đi | Được | Mất |
-|---|---|---|---|
-| **A (đề xuất)** | Thả tay trái, vung ngược nhịp tay phải, biên độ khoảng ⅔ | Cân, tự nhiên, cả hai hướng đều thấy đủ hai tay | Vẽ thêm 16 lớp tay |
-| B | Tay trái gập nhẹ trước bụng, tay áo rủ | Chất thư sinh | Che đai và tua, hướng phải dễ rối với tay phải |
-| C | Giữ sau lưng, giảm vung tay phải | Ít việc nhất | Vẫn là điểm bạn thấy lạ |
-
-[GIF nháp cách A, tốc độ thật](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-di-11/claude/hai-tay-1.gif) · [chậm ¼](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-di-11/claude/hai-tay-4.gif) · [đủ 16 khung](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-di-11/claude/hai-tay.png). Claude ghép bằng [script](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-di-11/claude/hai-tay.py) từ lớp tay phải có sẵn, chỉ để xem nhịp, **không phải hình cuối**. Nháp còn ba chỗ Codex phải làm đúng: hướng phải tay trái chưa ló ra trước bụng ở khung 0–1; hướng xuống bàn tay trái che tua vàng ở khung 0–2; vai trái còn vết ghép.
-
-**Khi đứng afk:** đề xuất giữ tay trái sau lưng như đã duyệt ở Phase 1A. Đứng thì chắp tay, bước đi thì thả ra, hai trạng thái phân biệt rõ. Đổi thành buông cả hai tay thì dễ về lại dáng khép nép và phải làm lại 16 khung thở. Nếu muốn chỉnh, chỉ thêm ở hướng phải bàn tay trái ló ra sau eo.
-
-**Nối đứng sang đi:** bắt đầu từ khung 2, lúc hai tay đều ở gần hông, để tay trái đỡ nhảy từ sau lưng ra. Codex làm GIF đứng, đi, đứng để kiểm trước khi giao code game.
+Hình chỉ có trên máy bạn vì chưa duyệt.
 
 ## Cần bạn trả lời một câu
 
-- **"Làm A"**: đi vung hai tay, đứng giữ nguyên.
-- **"Làm A, sửa cả đứng hướng phải"**: thêm bàn tay trái ló ra sau eo khi đứng.
-- **"Làm B"**, **"Làm C"**, hoặc ghi ý khác.
+- **"Duyệt Phase 2, bản 13"** (Claude đề xuất): Codex vẽ tiếp hướng trái và lên theo kiểu này.
+- **"Duyệt, thêm khung chuyển"**: nếu bạn thấy lúc từ đứng sang đi, tay trái từ sau lưng hiện ra bị giật. Codex vẽ thêm một khung cho mỗi hướng.
+- **Ghi chỗ cần sửa**, nếu vẫn chưa ưng.
+
+Duyệt chỉ mở [Phase 3](phase-v4.md), hình [chưa vào `main`](phase-v4.md#v4-tách-riêng-cho-tới-khi-đạt-chuẩn).
+
+## Kết quả kiểm bản 13
+
+| Câu studio | Kết quả |
+|---|---|
+| Sống động, dáng | Đạt: lưng thẳng, thong thả, không còn như giấu tay |
+| Chuyển động | Đạt trên khung tách: hướng phải, tay trái ra trước ở khung 0–1, ra sau ở 3–6, ngược nhịp tay phải. Hướng xuống hai tay so le |
+| Bàn tay | Đạt: tay trái nhìn đúng là tay trái, ngón thả lỏng |
+| Đồng bộ | Đạt ở cỡ trong game. [Ba lỗi của bản 12](lich-su/188-claude-nam-di-ban-13.md#sai-ở-đâu) đã hết: lọn tóc trước vai đủ dài và nhọn, viền thân liền tới đai, cửa tay không còn ám tím |
+| Nổi bật | Đạt ở cỡ 90 px trên cỏ, thấy rõ hai tay |
+| Trang bị | Chưa ghép vũ khí lên khung đi. Thế cầm Phase 1D không đổi |
+
+[Ảnh phóng 4 lần các chỗ còn sót](../../assets/imagegen/sheets/characters/ban-thu/v4-nam-di-13/claude/con-sot.png), không thấy ở cỡ trong game, đã ghi vào [danh sách dọn](phase-v4.md#ghi-lại-để-sau):
+
+- Phải 5: đốm xám nhỏ giữa các ngón tay trái, do bước khử tím.
+- Xuống 4–5: mép sau của đai lộ ra thành góc nhọn nhỏ. Cả 8 khung có vệt nhòe ngắn ngay dưới góc đó.
+- Xuống 0–7: vệt ngang rất nhạt trên bắp tay áo trái, chỗ nối tay với vai.
+
+Claude chạy lại mọi bài đo trên bản 13: tay trái, tay phải, áo, vải và lỗ hở, nét màu đều `ok` 16/16, lọn tóc và cửa tay `ok` 8/8.
+
+**Chưa kiểm:** Claude chỉ xem GIF bằng cách tách khung, nên nhịp đi và chỗ chuyển từ đứng sang đi cần mắt bạn; chưa chạy trong game.
 
 ## Khi có câu trả lời
 
-Claude giao Codex bản 12 vào thư mục mới, dựng trên bản 11: giữ nguyên lớp tay phải và chân, chỉ thêm tay trái. Phần sót của bản 11 vẫn ở [danh sách dọn](phase-v4.md#ghi-lại-để-sau).
+- **Duyệt:** Claude ghi câu duyệt vào [duyet.md](../duyet.md), rồi viết yêu cầu Phase 3 cho Codex theo cách dựng của bản 13, kèm [bài học đồ họa](phase-v4.md#bài-học-đồ-họa-áp-dụng-từ-phase-3).
+- **Thêm khung chuyển hoặc sửa:** Claude giao Codex vào thư mục mới, dựng trên bản 13.
 
-**Chưa kiểm:** Claude xem nháp bằng ảnh tách khung, chưa xem phát liên tục; chưa thử với vũ khí hay trong game.
-
-Giữ mọi việc khác theo [bảng trạng thái](../README.md#việc-và-trạng-thái). Không ghi đè `v4-nam-di-8/` tới `v4-nam-di-11/`, `v4-nam-di-xuong-2/` và [các bộ đã khóa](lich-su/175-claude-nam-di-ban-8.md#không-được-ghi-đè). Chưa thay bộ đang dùng, commit hay `ship` hình khi chưa có lệnh "merge V4".
+Giữ mọi việc khác theo [bảng trạng thái](../README.md#việc-và-trạng-thái). Không ghi đè `v4-nam-di-8/` tới `v4-nam-di-13/`, `v4-nam-di-xuong-2/` và [các bộ đã khóa](lich-su/175-claude-nam-di-ban-8.md#không-được-ghi-đè). Chưa thay bộ đang dùng, commit hay `ship` hình khi chưa có lệnh "merge V4".

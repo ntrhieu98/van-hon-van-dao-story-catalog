@@ -1,6 +1,6 @@
 # Bàn giao theo ngày
 
-**[Mở bản mới nhất · 28/12/2026 · Phase 2 · Chọn cách để tay trái khi đi](2026-12-28/nam-di.md)** · [Bảng chia phase](2026-12-28/phase-v4.md)
+**[Mở bản mới nhất · 28/12/2026 · Phase 2 · Chủ dự án duyệt nam đi bản 13](2026-12-28/nam-di.md)** · [Bảng chia phase](2026-12-28/phase-v4.md)
 
 ## Việc và trạng thái
 
@@ -8,7 +8,7 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 | Trạng thái | Việc | Người nhận | Đang chờ |
 |---|---|---|---|
-| Chờ duyệt | [Phase 2: chọn cách để tay trái khi đi và khi đứng](2026-12-28/nam-di.md), [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54) | Chủ dự án | |
+| Chờ duyệt | [Phase 2: nam đi vung cả hai tay, bản 13](2026-12-28/nam-di.md), [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54) | Chủ dự án | |
 | Bị chặn | [Phase 3–4: nam đi hướng trái và lên, thi pháp, ngồi thiền](2026-12-28/phase-v4.md), [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) | Codex | Phase 2 được duyệt |
 | Bị chặn | [Phase 5–6: Cuồng Lang, Sa Hạt, Cổ Lôi Giao đổi nét, màu và sửa dáng](2026-12-28/phase-v4.md), [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36) | Codex | Phase 4 được duyệt |
 | Bị chặn | [Phase 7: nữ đứng yên](2026-12-28/phase-v4.md), [#55](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/55) | Codex | Phase 6 được duyệt |
@@ -30,6 +30,16 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 | 2026-12-26 | [Vẽ lại dáng đi Tần Mặc](2026-12-26/handoff-review-do-hoa-codex.md) | [Nhân vật A–E](2026-12-26/ke-hoach-issue-v3.md) · [Thế giới F–M](2026-12-26/ke-hoach-issue-the-gioi-v3.md) | [Kết quả V3](2026-12-26/kiem-tra-v3.txt) |
 
 ## Lịch sử ngày 28/12/2026
+
+- [Codex giao kiểm lọn tóc, viền thân và cửa tay bản 13](2026-12-28/lich-su/189-codex-kiem-nam-di-ban-13.md)
+
+- [Claude giao sửa lọn tóc, viền thân và cửa tay bản 13](2026-12-28/lich-su/188-claude-nam-di-ban-13.md)
+
+- [Codex giao kiểm hai tay khi đi bản 12](2026-12-28/lich-su/187-codex-kiem-nam-di-ban-12.md)
+
+- [Claude giao thả tay trái khi đi bản 12](2026-12-28/lich-su/186-claude-nam-di-ban-12.md)
+
+- [Claude gợi ý cách để tay trái, chủ dự án chọn A](2026-12-28/lich-su/185-claude-goi-y-tay-trai.md)
 
 - [Claude xin duyệt nam đi bản 11, chủ dự án góp ý tay trái](2026-12-28/lich-su/184-claude-xin-duyet-nam-di-ban-11.md)
 
