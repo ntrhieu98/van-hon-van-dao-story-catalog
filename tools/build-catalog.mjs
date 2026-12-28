@@ -182,7 +182,7 @@ for (const source of ['muse', 'imagegen']) {
   const base = path.join(ROOT, 'assets', source);
   const seen = new Set();
   for (const f of fs.readdirSync(base, { recursive: true }).map(String).sort()) {
-    if (!f.endsWith('.webp') || ['sheets', 'world-v3', 'replaced', 'ban-thu'].some(part => f.split(path.sep).includes(part))) continue;
+    if (!f.endsWith('.webp') || ['sheets', 'world-v3', 'replaced', 'ban-thu', 'hieu-ung'].some(part => f.split(path.sep).includes(part))) continue;
     const n = path.basename(f, '.webp');
     need(!seen.has(n), `two ${source} assets are named ${n}`);
     seen.add(n);

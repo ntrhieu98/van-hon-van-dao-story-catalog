@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vạn Hồn Vấn Đạo · Nhân vật V4</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0d1d20;color:#fff2d5;font:15px/1.5 system-ui,sans-serif;--stage:#e8e2d2;--gold:#edc581}
+main,header{width:min(1240px,92%);margin:auto}
+header,nav,.row,footer{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header,.row,footer{justify-content:space-between}
+header{padding:19px 0;border-bottom:1px solid #395052}
+strong,small{letter-spacing:2px;color:var(--gold);font-size:12px}
+a{color:#acdccd;text-decoration:none}
+nav a{padding:6px}
+a:hover{text-decoration:underline}
+article{display:grid;grid-template-columns:36% 1fr;align-items:center;gap:5%;margin:36px 0 55px}
+h1,h2{font:normal clamp(34px,4vw,60px)/1.2 Georgia,serif;margin:8px 0}
+h2{font-size:32px}
+p,footer{color:#b2c9c6}
+button,select{font:inherit;color:inherit;border:1px solid #46635f;border-radius:6px;padding:7px 13px;background:#142b2e;cursor:pointer}
+button:hover,select:hover{border-color:var(--gold)}
+[aria-pressed=true]{background:#b4e6d5;color:#102928}
+img{width:100%;display:block;object-fit:contain}
+.pic{display:block;width:100%;padding:0;overflow:hidden;background:var(--stage);cursor:zoom-in}
+#hero img{aspect-ratio:2/3}
+#poses,.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+#poses{margin:18px 0;gap:8px}
+#poses img{aspect-ratio: .46;padding:6%}
+#poses span,.gallery span{display:block;padding:8px;background:#183336;color:#eddab4;font-size:14px}
+aside nav{justify-content:center;margin-top:12px}
+section{min-width:0}
+.gallery{margin:22px 0 40px}
+.gallery img{height:240px;padding:8px}
+.gallery span{overflow-wrap:anywhere}
+footer{border-top:1px solid #395052;padding:20px 0 40px}
+dialog{width:96vw;max-width:1500px;background:#102427;color:inherit;border:1px solid #527271;padding:12px;border-radius:10px}
+dialog::backdrop{background:#020b0cee}
+#viewer{overflow:auto;background:var(--stage);margin:12px 0;max-height:72vh}
+#viewer img{height:72vh}
+#viewer.actual img{width:auto;height:auto;margin:auto}
+@media(max-width:850px){article{grid-template-columns:1fr;gap:24px;margin:24px 0 44px}aside{max-width:400px;margin:auto;width:100%}section{grid-row:1}.gallery{grid-template-columns:1fr 1fr;gap:8px}.gallery img{height:180px}button,select{font-size:14px;padding:7px 9px}#poses span{font-size:12px;padding:6px 0}#poses{gap:4px}}
+
+#beasts,#items{margin-bottom:56px;scroll-margin:20px}
+.poses,.clips,.tray{display:grid;gap:8px;margin:15px 0}
+.poses{grid-template-columns:repeat(6,1fr)}
+.clips{grid-template-columns:repeat(4,1fr)}
+.poses img,.clips img{height:156px;padding:6px}
+.clips img{background:#162728}
+.tray{display:flex;flex-wrap:wrap;padding:12px;gap:8px;border-radius:6px}
+.tray button{width:auto;background:transparent;border:none}
+.tray img{width:var(--size);height:var(--size)}
+#inventory p{margin:12px 0 4px}
+@media(max-width:780px){.poses{grid-template-columns:repeat(3,1fr)}.clips{grid-template-columns:1fr 1fr}.poses img,.clips img{height:110px}}
+@media(prefers-reduced-motion:reduce){.clips img{display:none}}
+</style>
+<header id="top"><strong>◆　VẠN HỒN VẤN ĐẠO</strong><nav><a href="#poses">Bốn hướng</a><a href="#beasts">Quái và boss</a><a href="#items">Nông sản</a><a href="#all">Kho ảnh nam</a></nav></header>
+<main>
+<article>
+<aside><div id="hero"></div><nav id="arts"><button aria-pressed="true">Tranh lớn</button><button>Tách nền</button></nav></aside>
+<section>
+<small>NHÂN VẬT　 /　 V4</small>
+<h1>Nam mặc định</h1>
+<p id="status"></p>
+<nav id="versions"></nav>
+<div id="poses"></div>
+<div class="row"><nav id="colors"><button aria-pressed="true">Nền sáng</button><button>Nền tối</button><button>Nền ngọc</button></nav><button id="compare">So với V3 ↗</button></div>
+</section>
+</article>
+<section id="beasts">
+<h2>Quái và boss</h2>
+<p>Chọn một con để xem sáu tư thế, ba GIF thử nhịp và ảnh so với nhân vật cao 90 px.</p>
+<nav id="choices"><button>Cuồng Lang Sa Mạc</button><button>Sa Hạt</button><button>Cổ Lôi Giao</button></nav>
+<div class="poses"></div>
+<div class="clips"></div>
+</section>
+<section id="items">
+<h2>Nông sản</h2>
+<p>So nét vẽ trong ô túi đồ. Hàng đầu dùng cách hiển thị hiện tại của game.</p>
+<nav id="sizes"><button>24 px</button><button>48 px</button><button>128 px</button></nav>
+<div id="inventory"></div>
+<button id="refs">So với 5 icon đang dùng</button>
+</section>
+<div class="row" id="all"><div><small id="count"></small><h2>Kho ảnh nam V4</h2></div>
+<nav><select id="ver" aria-label="Bản thử"><option value="">Mọi bản thử</option></select>
+<select id="kind" aria-label="Loại ảnh"><option value="">Mọi loại ảnh</option></select></nav></div>
+<div class="gallery"></div>
+<footer><span>Bản thử chưa tích hợp vào game. Tranh lớn và bản tách nền dùng chung cho cả bốn bản thử.</span><a href="#top">Về đầu trang ↑</a></footer>
+</main>
+<dialog><div class="row"><span id="name"></span><button id="close">Đóng ×</button></div>
+<div id="viewer"><img alt=""></div>
+<div class="row"><button id="prev">← Trước</button><button id="zoom">Cỡ gốc</button><a download id="save">Tải ảnh</a><button id="next">Sau →</button></div></dialog>
+<script>
+const files=/*FILES*/
+const $=s=>document.querySelector(s)
+const dirs={down:'Trước',left:'Trái',right:'Phải',up:'Sau'}
+const keys=Object.keys(files).filter(k=>/^\d/.test(k)).sort((a,b)=>Number(b[0])-Number(a[0]))
+const versions=[...new Set(keys.map(k=>k.split(/[-/]/)[0]))]
+function category(k){
+ const f=k.split('/')[1]
+ if(f.startsWith('preview'))return 'So sánh & GIF'
+ if(f.split('.')[0] in dirs)return 'Bốn hướng'
+ if(/^(splash|ui)/.test(f))return 'Tranh & giao diện'
+ if(/^(game|v4)/.test(f))return 'Hình gốc'
+ return 'Ảnh kiểm tra'
+}
+let group,index,version='4'
+const modal=$('dialog')
+function zoom(active){
+ $('#viewer').classList.toggle('actual',active)
+ $('#zoom').textContent=active?'Vừa màn hình':'Cỡ gốc'
+}
+function show(i){
+ index=(i+group.length)%group.length
+ const k=group[index],img=$('#viewer img')
+ zoom(false)
+ $('#save').href=files[k]
+ $('#save').download='v4-nam-'+k.replace('/','-')
+ img.alt=k
+ img.onload=()=>$('#name').textContent='Bản '+k.replace('/',' · ')+'　'+img.naturalWidth+' × '+img.naturalHeight+' px'
+ img.src=files[k]
+ if(!modal.open)modal.showModal()
+}
+function openImage(k,list){group=list;show(list.indexOf(k))}
+$('#close').onclick=()=>modal.close()
+$('#zoom').onclick=()=>zoom(!$('#viewer').classList.contains('actual'))
+$('#prev').onclick=()=>show(index-1)
+$('#next').onclick=()=>show(index+1)
+modal.onkeydown=e=>{if(e.key==='ArrowRight')show(index+1);if(e.key==='ArrowLeft')show(index-1)}
+function pic(k,list,label){
+ const b=document.createElement('button'),img=new Image()
+ b.className='pic'
+ img.alt=k
+ img.loading='lazy'
+ img.src=files[k]
+ b.append(img)
+ if(label){const s=document.createElement('span');s.textContent=label;b.append(s)}
+ b.onclick=()=>openImage(k,list)
+ return b
+}
+function tabs(id,fn){
+ const buttons=[...$(id).children]
+ buttons.forEach((b,i)=>b.onclick=()=>{
+ buttons.forEach(x=>x.setAttribute('aria-pressed',x===b))
+ fn(i)
+ })
+}
+for(const v of versions){
+ $('#ver').add(new Option('Bản '+v,v))
+ const b=document.createElement('button')
+ b.textContent='Bản '+v
+ $('#versions').append(b)
+}
+tabs('#versions',i=>{
+ version=versions[i]
+ $('#status').textContent=version==='4'?'Mẫu đứng bốn hướng đã duyệt · Bản 4':'Mẫu đứng thử nghiệm · Bản '+version
+ const list=Object.keys(dirs).map(d=>version+'/'+d+'.png')
+ $('#poses').replaceChildren(...list.map((k,j)=>pic(k,list,Object.values(dirs)[j])))
+})
+$('#versions').children[versions.indexOf('4')].click()
+const art=['1/splash-3.png','1/ui-3.png']
+tabs('#arts',i=>$('#hero').replaceChildren(pic(art[i],art)))
+$('#arts button').click()
+tabs('#colors',i=>document.body.style.setProperty('--stage',['#e8e2d2','#182231','#559881'][i]))
+$('#compare').onclick=()=>openImage(version+'/preview.png',keys.filter(k=>k.startsWith(version+'/preview')))
+for(const c of new Set(keys.map(category)))$('#kind').add(new Option(c,c))
+function render(){
+ const list=keys.filter(k=>(!$('#ver').value||k.split(/[-/]/)[0]===$('#ver').value)&&(!$('#kind').value||category(k)===$('#kind').value))
+ $('#count').textContent=list.length+' / '+keys.length+' TỆP'
+ $('.gallery').replaceChildren(...list.map(k=>pic(k,list,'Bản '+k.replace('-kiem',' · kiểm').replace('/',' · '))))
+ if(!list.length)$('.gallery').textContent='Không có ảnh khớp bộ lọc.'
+}
+$('#ver').onchange=$('#kind').onchange=render
+render()
+const monsters=['mob4-desert-2','mob4-desert-0','boss4-11']
+tabs('#choices',i=>{
+ const list=['idle.png','run.png','windup.png','attack.png','hurt.png','down.png','move.gif','attack.gif','down.gif','so-sanh.png'].map(f=>monsters[i]+'/'+f)
+ const cards=list.map((k,j)=>pic(k,list,['Đứng','Di chuyển','Lấy đà','Ra đòn','Trúng đòn','Gục','GIF · Di chuyển','GIF · Ra đòn','GIF · Gục','So trên ba nền'][j]))
+ $('.poses').replaceChildren(...cards.slice(0,6))
+ $('.clips').replaceChildren(...cards.slice(6))
+})
+$('#choices button').click()
+const products=['i-rau','i-carot','i-lua','i-bap','i-trung','thit-heo','sua-de','sua-bo'].map(k=>'nong-san-1/'+k+'.png')
+for(const [mode,title] of [['pixelated','Trong game · pixelated'],['auto','Lọc tự động · auto']]){
+ const label=document.createElement('p')
+ label.textContent=title
+ $('#inventory').append(label)
+ for(const color of ['#b9cfc0','#0e2420']){
+ const row=document.createElement('div')
+ row.className='tray'
+ row.style.background=color
+ row.style.imageRendering=mode
+ row.append(...products.map(k=>pic(k,products)))
+ $('#inventory').append(row)
+ }
+}
+tabs('#sizes',i=>$('#inventory').style.setProperty('--size',[24,48,128][i]+'px'))
+$('#sizes button').click()
+$('#refs').onclick=()=>openImage('nong-san-1/so-sanh.png',['nong-san-1/so-sanh.png',...products])
+</script>
+</html>
