@@ -9,6 +9,8 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 | Trạng thái | Việc | Người nhận | Đang chờ |
 |---|---|---|---|
 | Đang làm | [Đổi nét và màu quái theo nam V4, bắt đầu từ Cuồng Lang, rồi sửa dáng và khung bước 3](2026-12-28/handoff-lu-dong-v4.md), [#36](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/36) | Codex | |
+| Đang làm | [Nam V4 đứng yên và tung chiêu mềm, nhất quán](2026-12-28/handoff-lu-dong-v4.md), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) | Codex | |
+| Đang làm | [Bốn tọa kỵ có chuyển động, rồng duỗi dài uốn lượn](2026-12-28/handoff-lu-dong-v4.md), [#63](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/63) | Codex | |
 | Đang làm | [Nam V4 sửa mặt gục, kiểm nối đứng và thi pháp](2026-12-28/handoff-lu-dong-v4.md), [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54) | Codex | |
 | Đang làm | [Nữ V4 kiểm đổi chân trụ và mốc mặt, tiếp Đạo Ảnh, NPC](2026-12-28/handoff-lu-dong-v4.md), [#55](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/55) | Codex | |
 | Đang làm | [Kiểm đá giếng và độ nổi xe gỗ, tiếp 18 đạo cụ từ prop3-7, kiểm các nền đã ghép và các bản đồ còn lại, chân dung và tranh](2026-12-28/handoff-lu-dong-v4.md), [#56](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/56) | Codex | |
@@ -80,6 +82,8 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 - [Codex thử bốn kiện gỗ](2026-12-28/lich-su/119-codex-kien-go-v4.md)
 
 - [Codex ghép mặt nữ và thử lư hương, trước khi đồng bộ nét và màu](2026-12-28/lich-su/120-codex-lu-huong-v4.md)
+
+- [Claude đồng bộ nét và màu, trước khi thêm chuyển động và tọa kỵ](2026-12-28/lich-su/121-claude-dong-bo-mau-v4.md)
 
 ## Lịch sử ngày 27/12/2026
 

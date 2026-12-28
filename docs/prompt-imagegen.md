@@ -18,6 +18,7 @@ Mỗi lượt vẽ = **khối chung** + **khối của mục** + dòng việc tr
 | Đáy bị cắt phẳng, dính mảnh ô bên cạnh, chấm rời | Lề 12% mỗi ô, cắt theo đường viền, ngưỡng alpha |
 | Sửa một ô thì các ô khác bị đổi | ImageGen không giữ nguyên điểm ảnh: chỉ lấy ô đã sửa, ghép vào sheet cũ bằng script |
 | Quái viền đen dày, mảng cel cứng, lệch hẳn nhân vật | Image 2 là nam đã duyệt, không lấy quái khác làm mẫu nét. Đo bằng `do-net-mau.py` |
+| Đứng yên nhấp nháy, thi pháp chỉ đổi tay, áo tối đi khi đổi động tác | Mục "Chuyển động mềm", hình que từng khung, khung đứng số 0 ở hai đầu |
 | Đai, tua, ngọc nhân đôi hoặc đổi bên | Ghi vị trí phụ kiện theo bên cơ thể, đếm từng khung |
 
 ## Mẫu nét và màu
@@ -48,6 +49,31 @@ Poses, one per cell, in order: [describe each cell by hip, legs, arms, head].
 ```
 
 Đi: thêm `Follow the stick figure in image 3 exactly, frame by frame: orange limbs are the near side, blue limbs the far side. Paint the far leg and shoe one tone darker with folds. Frames 5-8 are the opposite step of frames 1-4.` Đi bộ, gối không nhấc như chạy; chân trụ lùi đều.
+
+### Chuyển động mềm
+
+Dùng cho đứng yên, thi pháp, đánh, cử chỉ. Thêm sau khối người:
+
+```text
+Image 3 = numbered stick figures, one per cell: follow hip, shoulder, hand and foot positions exactly.
+One continuous motion, each cell a small step from the previous one: anticipation, build-up, release, follow-through, settle. The hip starts every action, then chest, shoulder, elbow, hand. Hair, sleeves, sash and tassel trail one to two cells behind the body and settle last.
+Same robe color, same shoe color, same light as image 1 in every cell; never darker or greyer. No two neighboring cells with identical legs in an action.
+```
+
+Đứng yên thì thay hai câu giữa bằng: `Quiet breathing: chest and shoulders rise 1-2 px over four cells and fall over four. Feet, hips and head position do not move. Only hair tips, sleeve hems and tassel drift.`
+
+Khung đứng số 0 chép bằng script vào đầu và cuối động tác, không nhờ ImageGen vẽ lại. Màu áo, giày lệch thì chỉnh bằng script theo khung đứng.
+
+## Tọa kỵ
+
+```text
+[MOUNT], side view facing SCREEN RIGHT, in flight or running, [N] cells, same size and same baseline. Image 1 = species and colors only, NOT the pose. Image 3 = numbered spine curve per cell: follow it exactly.
+Body stretched out horizontally, back clear for a rider at the marked saddle point. No rider, no clouds, no loose lightning, no icon pose, not facing the camera, not coiled.
+```
+
+Rồng thêm: `Long serpentine body, at least 3 times the rider's height from snout to tail tip, tapering to the tail, one full S-wave always visible. The wave travels from neck to tail, one twelfth of a wavelength per cell; small at the neck and saddle, widest near the tail. Head steady; mane, whiskers and tail tuft trail behind. Exactly 4 legs folded back.` Đường sống lưng dựng bằng script, đánh số 1–12.
+
+Thân dài không vừa ô vuông thì mỗi lượt vẽ hai đến bốn khung trên ô ngang, luôn đính kèm khung đã đạt. Tách lớp trước, sau bằng script theo mặt nạ.
 
 ## Thú, quái, boss
 
