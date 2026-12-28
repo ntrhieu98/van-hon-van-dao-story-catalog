@@ -49,6 +49,8 @@ Accessories by the character's own left/right: [LIST]. Exactly one of each in ev
 Poses, one per cell, in order: [describe each cell by hip, legs, arms, head].
 ```
 
+Dáng đứng của người trẻ, chiến đấu: thêm `Weight on one leg, feet clearly apart, open chest, broad relaxed shoulders, asymmetric silhouette. Not timid, not at attention, arms not hanging straight.` NPC hiền hoặc già thì theo tính cách, vẫn không đối xứng như ảnh thẻ.
+
 Đi: thêm `Follow the stick figure in image 3 exactly, frame by frame: orange limbs are the near side, blue limbs the far side. Paint the far leg and shoe one tone darker with folds. Frames 5-8 are the opposite step of frames 1-4.` Đi bộ, gối không nhấc như chạy; chân trụ lùi đều.
 
 ### Chuyển động mềm

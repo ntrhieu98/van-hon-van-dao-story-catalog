@@ -26,7 +26,8 @@ Chủ dự án dặn 28/12/2026: làm sáu task đã ghim (#36, #54, #55, #56, #
 
 | Phase | Làm gì | Số hình | Duyệt điều gì | Issue |
 |---:|---|---:|---|---|
-| **1 · đang mở, bản 3** | Nam đứng yên: hướng phải, rồi hướng xuống | 16 | Nhìn ở cỡ trong game thấy rõ đang thở | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) |
+| **1A · đang mở** | Nam: ba phương án thế đứng, hướng phải và xuống | 6 | Đứng tự nhiên, ngầu, không khép nép. Chọn một | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) |
+| 1B | Nhịp thở trên thế đứng đã chọn, hai hướng | 16 | Nhìn ở cỡ trong game thấy rõ đang thở | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) |
 | 2 | Nam đi hướng phải và xuống: sửa màu giày, tay thiếu, cỡ đầu; màu tóc và áo khớp khung đứng đã duyệt ở Phase 1, nối êm | 16 | Đứng sang đi không nhảy hình, không đổi màu | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54) |
 | 3 | Nam đi hướng trái và lên: sửa tóc tím, áo xám, cỡ đầu | 16 | Bốn hướng là cùng một người | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54) |
 | 4 | Nam thi pháp hướng phải 10 khung, ngồi thiền 4 khung | 14 | Có lấy đà, ra lực, thu về; afk lâu ngồi thở êm; màu không đổi | [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) |
@@ -39,6 +40,8 @@ Chủ dự án dặn 28/12/2026: làm sáu task đã ghim (#36, #54, #55, #56, #
 | 11 | Rồng cưỡi: 12 khung bay và 4 khung nam ngồi | 16 | Thân duỗi dài, uốn lượn, người ngồi đúng lưng | [#63](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/63) |
 
 Lỗi cụ thể của Phase 2, 3, 6 nằm ở bảng "Claude kiểm để thử trong game" trong [bản 122](lich-su/122-claude-ba-luong-v4.md). Phase 2 và 3 giữ khung đang đạt, chỉ sửa khung lỗi.
+
+Thế đứng chọn ở Phase 1A là dáng nghỉ của nam từ đó về sau: khung đi, thi pháp, đánh đều bắt đầu và kết thúc ở thế này. Nữ, Đạo Ảnh và NPC cũng tránh đứng khép chân, buông tay thẳng.
 
 **Phase 12 trở đi** áp mẫu đã duyệt cho phần còn lại, vẫn chia tối đa 16 hình mỗi phase. Claude viết chi tiết khi tới lượt.
 

@@ -1,7 +1,7 @@
-# Phase 1 · Nam đứng yên phải thấy rõ đang thở · bản 3 · 28/12/2026
+# Phase 1B · Nam đứng yên phải thấy rõ đang thở · bản 3 · 28/12/2026
 
 **Người nhận: Codex.**
-**Trạng thái: Sẵn sàng.**
+**Trạng thái: Bị chặn.** Chờ chủ dự án chọn thế đứng ở [Phase 1A](handoff-phase-1a.md). Thế được chọn thay `v4-nam-4/` làm khung nghỉ và ảnh gốc.
 
 Chủ dự án xem bản 2 và **chưa duyệt**: "Phải có nhịp thở của nhân vật, chứ trong nhân vật cứng đơ như tượng quá".
 
