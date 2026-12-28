@@ -18,6 +18,20 @@ Giữ màu nhận diện, trang phục và phụ kiện đúng truyện và mẫ
 |---|---|---|---|---|---|
 | `#58D6B0` | `#FFF3D6` | `#EAB85C` | `#398EAC` | `#D95748` | `#292536` |
 
+### Đồng bộ nét và màu toàn bộ V4
+
+Chủ dự án chốt ngày 28/12/2026: quái và boss vẽ mềm, nét mảnh như nhân vật nam, cả bộ V4 nhất quán một cách phối màu. Mẫu gốc luôn là `v4-nam-4/`. Không lấy Sa Hạt hay hình quái viền đậm làm mẫu nét.
+
+| Phần | Luật |
+|---|---|
+| Viền | Mảnh, màu chàm khói `#292536`, nhạt dần ở phía sáng. Không viền đen hoặc nâu đen dày |
+| Bóng | Màu gốc của vật ngả lạnh về chàm, chuyển mềm. Không mảng cel cứng, không đen đặc |
+| Sáng | Từ trên bên trái, ngả kem ngà `#FFF3D6` |
+| Màu riêng | Mỗi con, mỗi món giữ màu nhận diện. Thân dịu, màu rực chỉ ở điểm nhấn: mắt, ngọc, lửa, khe nứt |
+| Màu nhấn | Ưu tiên ngọc, vàng, lam, đỏ trong bảng trên. Hiệu ứng theo màu hệ đã có |
+
+Nền bản đồ dịu hơn nhân vật và quái, không viền quanh mảng đất. Quái nổi trên nền bằng sáng tối, không bằng cách tô đậm viền. Hiệu ứng nền đen không có viền mực. Kiểm người và quái bằng [script đo nét và màu](../handoff/2026-12-28/do-net-mau.py), rồi đặt cạnh nam trên cùng nền để xem bằng mắt.
+
 ## Mẫu nam mặc định
 
 Giữ áo trắng kem nhiều lớp thêu mây lam ngọc, đai xanh đậm, hạt ngọc lục bảo và tua vàng. Tóc đen dài cài trâm bạc. Giày thấp xanh xám tách rõ khỏi phần quấn chân đen.
