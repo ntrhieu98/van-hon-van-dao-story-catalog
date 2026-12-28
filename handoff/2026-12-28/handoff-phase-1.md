@@ -49,4 +49,4 @@ Chưa kiểm: chưa có khung nào của bộ mới, và nhịp thở chưa xem 
 
 ## Không được ghi đè
 
-Mọi bản thử cũ, `v4-nam-4/`, bộ V3, atlas, gói đã phát hành, repo game. Không tự duyệt, commit hay phát hành.
+Mọi bản thử cũ, `v4-nam-4/`, bộ V3, atlas, gói đã phát hành, repo game. Không tự duyệt, commit hay phát hành. Kể cả khi được duyệt, hình V4 [chưa vào `main`](phase-v4.md#v4-tách-riêng-cho-tới-khi-đạt-chuẩn).

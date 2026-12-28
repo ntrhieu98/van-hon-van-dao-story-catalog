@@ -11,6 +11,15 @@ Chủ dự án chốt 28/12/2026: "chia phase đi sâu fix từng phần một, 
 5. Mỗi phase kết thúc bằng một ảnh so sánh và một GIF để chủ dự án xem.
 6. Phase chưa mở thì để `Bị chặn` trong [bảng việc](../README.md), không để `Sẵn sàng`.
 
+## V4 tách riêng cho tới khi đạt chuẩn
+
+Chủ dự án chốt 28/12/2026: "phần fix V4 là tách rời cho đến khi đạt tiêu chuẩn mới merge vào main".
+
+- **Duyệt một phase chỉ mở phase sau**, không phải lệnh merge. Hình V4 đã duyệt vẫn nằm trong thư mục bản thử, không thay bộ đang dùng, không thêm ngoại lệ `.gitignore`, không `ship`, không phát hành.
+- **Repo game:** mọi code V4 nằm trên nhánh của [PR #294](https://github.com/giathanh/van-hon-van-dao/pull/294), giữ dạng nháp. Sửa thêm thì làm trên nhánh đó, không mở PR V4 khác vào `main`. Chơi thử bằng cách chạy nhánh này trên máy.
+- **Trên `main` của repo này** chỉ có tài liệu điều phối (bàn giao, luật, prompt, script đo) vì bot đọc từ đó. Bốn ảnh `v4-nam-4/` đã duyệt từ trước thì giữ nguyên.
+- **Chỉ merge khi** đủ cả ba: mọi phase chủ dự án chọn cho bản đầu đã duyệt, đã chơi thử trong game đạt, và chủ dự án nói rõ "merge V4".
+
 ## Các phase
 
 | Phase | Làm gì | Số hình | Duyệt điều gì | Issue |
@@ -37,4 +46,4 @@ Bốn phase này chốt bốn mẫu: chuyển động nhẹ, chuyển động c�
 
 - Tiến độ, bản thử và lỗi tồn của ba luồng cũ: [bản 122](lich-su/122-claude-ba-luong-v4.md). Mười danh sách trong `2026-12-27/muc/` giữ làm tra cứu, không phải lệnh vẽ.
 - [PR game #294](https://github.com/giathanh/van-hon-van-dao/pull/294): quái lệch mặt đất khi đổi tư thế vì ảnh cắt sát; script chép hình bỏ qua thư mục `lan-*` và `net-mem/`. Xử lý trước khi thử Phase 4 trong game.
-- Repo game cần hai issue để chạy khung đứng, thi pháp và tọa kỵ mới. Tạo sau khi mẫu của phase tương ứng được duyệt.
+- Repo game cần hai issue để chạy khung đứng, thi pháp và tọa kỵ mới. Làm trên nhánh V4 sau khi mẫu của phase tương ứng được duyệt, không vào `main`.
