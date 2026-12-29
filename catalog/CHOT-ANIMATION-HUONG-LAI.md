@@ -6,7 +6,7 @@ Người dùng chốt ngày 26/12/2026:
   part tóc/mặt/giáp/cape/vũ khí/thời trang thay nhau; nhuộm màu tóc/mắt/da/giáp bằng
   palette-swap/tint. Đây là nơi custom và thời trang endgame.
 - **NPC/quần chúng: pose procedural** (`poses.ts` 9 pose từ sprite tĩnh).
-- **Boss/hồn thú quan trọng: khung vẽ tay/sheet** sinh qua ComfyUI ở repo catalog.
+- **Boss/hồn thú quan trọng: khung vẽ tay/sheet** vẽ bằng ImageGen ở repo catalog.
 - **Skills: FX tween/particle** (`skill-fx.ts`), lớn dần theo cảnh giới.
 
 Sản xuất hình/animation ở repo catalog; repo game chỉ nạp atlas và phát animation.

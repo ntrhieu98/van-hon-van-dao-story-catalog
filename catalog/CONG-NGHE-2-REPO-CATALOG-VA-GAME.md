@@ -5,8 +5,8 @@ Catalog xuất bản asset pack có version; game chỉ nạp asset pack đã du
 
 ## 1. Repo catalog — sản xuất và duyệt sprite/animation
 
-- ComfyUI local (SDXL/Flux + LoRA phong cách) — sinh sprite/sheet theo prompt + seed cố định
-- Ảnh tham chiếu chuẩn phong cách + IPAdapter/ControlNet — giữ tỉ lệ ~4,5 đầu, palette nắng ấm, đúng loài/giới tính
+- ImageGen (Codex vẽ) — sinh sprite/sheet theo prompt và ảnh mẫu
+- Ảnh tham chiếu chuẩn phong cách — giữ tỉ lệ ~4,5 đầu, palette nắng ấm, đúng loài/giới tính
 - Python + Pillow — tách nền, cắt khung animation, cắt chân dung, thu nhỏ WebP, kiểm giải mã/trùng hash
 - Aseprite/Krita (tùy chọn, sửa tay) — chỉnh khung pixel-perfect, hurt/death/idle, portrait biểu cảm
 - Tiled/LDtk — thiết kế map/autotile, xuất JSON cho game nạp
@@ -15,7 +15,6 @@ Catalog xuất bản asset pack có version; game chỉ nạp asset pack đã du
 - Texture atlas packer (free-tex-packer hoặc script Pillow) — đóng atlas theo map/chương + JSON khung
 - Git LFS hoặc Release asset pack — kho PNG/atlas nặng không phình repo text
 - Script nghiệm thu — giải mã thật mọi ảnh, trùng sprite, đúng loài/giới tính, anchor/id, dung lượng
-- Prompt/skill cho agent — `.agents/skills/comfyui-catalog/SKILL.md` dùng chung Claude Code/AGY/Codex
 
 Đầu ra bàn giao sang repo game: `asset-pack-vX.zip` gồm atlas WebP + JSON khung/animation + manifest (id, seed, model, license, hash).
 

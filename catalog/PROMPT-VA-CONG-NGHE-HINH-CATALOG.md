@@ -16,7 +16,7 @@ Kho PNG gốc (`public/assets` của game) không nằm trong git, mà ở bản
 
 ## Luật
 
-1. Ưu tiên dùng lại sprite có sẵn. Thiếu hình thì sinh bằng ComfyUI trên máy local theo [comfyui/models.md](../comfyui/models.md); mỗi hình có một dòng trong `data/prompts.json`. Không nhắc tên tác phẩm, nhân vật hay họa sĩ có thật trong prompt. Chỉ chủ dự án được đổi `status` sang `approved`.
+1. Ưu tiên dùng lại sprite có sẵn. Thiếu hình thì giao Codex vẽ bằng [ImageGen](PROMPT-IMAGEGEN-MUSE.md). Không nhắc tên tác phẩm, nhân vật hay họa sĩ có thật trong prompt. Chỉ chủ dự án được đổi `status` sang `approved`.
 2. Hình có sẵn được phép lệch mô tả về tóc, trang phục, tuổi. Không được lệch giới tính, người/thú hay loài.
 3. Mỗi chương có đúng 45 thẻ nhân vật, tính cả thẻ ký ức.
 4. Nhân vật có tên khớp trường `characters` trong frontmatter chương. Ngoại lệ duy nhất: Khâu Bá có thẻ ký ức ở CH-09.
@@ -88,3 +88,4 @@ Nằm ở mục `sprites` của [data/characters.json](../data/characters.json),
 - **25/12/2026:** tạo catalog từ kho có sẵn, sau đó cập nhật v2 theo `docs/story/` và thêm mục 14–19.
 - **25/12/2026, sau v2:** gỡ 32 ảnh gợi tới IP; sửa các ảnh hỏng do lệnh thay `D05` thành `WPN-D05` chạy cả vào base64.
 - **26/12/2026:** tách catalog thành `data/`, `assets/` và script dựng; gộp 12 ảnh giống hệt nhau (1.437 còn 1.425). Cho phép sinh ảnh mới bằng ComfyUI local.
+- **30/12/2026:** gỡ ComfyUI, model, script và skill đi kèm. Hình mới vẽ bằng ImageGen.
