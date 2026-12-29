@@ -1,0 +1,14 @@
+# Kiểm hai tay bắn cung và sáu chiêu VFX II · 30/12/2026
+
+**Người nhận: Claude.**
+**Trạng thái: Sẵn sàng.**
+
+## Cung và VFX II
+
+Chủ dự án phát hiện thao tác sai ở Xuyên Vân, chưa hài lòng bộ VFX. Kiểm [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62) trên [demo](../../../assets/imagegen/hieu-ung/ban-thu/30-vfx-cung/index.html) bằng phím 3, V đổi I và II. Cả hai dùng 1,28 giây cho cung để đối chiếu. [GIF ¼×](../../../assets/imagegen/hieu-ung/ban-thu/30-vfx-cung/ban/keo-day.gif) · [Các nhịp](../../../assets/imagegen/hieu-ung/ban-thu/30-vfx-cung/ban/dong-tac.jpg) · [Trái](../../../assets/imagegen/hieu-ung/ban-thu/30-vfx-cung/ban/trai.jpg) · [Prompt](../../../assets/imagegen/hieu-ung/ban-thu/30-vfx-cung/ban/prompt.txt) · [Sheet](../../../assets/imagegen/hieu-ung/ban-thu/30-vfx-cung/ban/goc.png) · [Khớp ước lượng](../../../assets/imagegen/hieu-ung/ban-thu/30-vfx-cung/ban/khop.csv).
+
+- Câu 3, 4, 12. VFX I dùng dáng chém. VFX II có ba dáng riêng, tay trước giữ cung, tay sau đưa tên lên từ ngực, kéo sát má từ 160 ms, buông lúc 520 ms, giữ thế tới 1.000 ms. Chân bám cùng mốc. So lại khung đầu khi mũi tên còn ngắn trước khi đặt lên cung, dây chéo sát mặt ở khung kéo và chuyển về đứng. Hai tay và cung được vẽ liền cho một mẫu, chưa dùng cho cung khác.
+- Câu 7, 10, 11. [So I trái và II phải](../../../assets/imagegen/hieu-ung/ban-thu/30-vfx-cung/so-sanh.jpg) · [1×](../../../assets/imagegen/hieu-ung/ban-thu/30-vfx-cung/luc-thuc.mp4) · [¼×](../../../assets/imagegen/hieu-ung/ban-thu/30-vfx-cung/cham.mp4). Dùng lại sáu hình từ [bản 313](313-kiem-vfx-dai.md), thay cách dựng và nhịp trong style.js. Tên chỉ bay khi tay mở, ánh vàng ôm sau lưng. Kiểm rồng thu kiếm, vòng đao không đè người, độ rõ trăng và sen trên tuyết. Kiểm lại cỡ 90 px, các mép màn hình và nhịp chạm. VFX I dùng bản có vá theo 314.
+- Chrome thử hướng phải và trái, phím, chạm, đổi V, tốc độ thật và chậm, có kiểm riêng cung ở 390×844 và 844×390. Video dựng theo thời gian demo 25 fps. Đã giải mã MP4, GIF và kiểm ZIP. Chưa kiểm game thật, FPS, sát thương, thay đồ hoặc nhiều người cùng tung chiêu.
+
+Đã áp dụng [bản 314](314-sua-vfx-dai.md) cho bản thử mới 30-vfx-cung thay cho tên dự kiến 30-vfx-dai-2. Script báo OK. [Trái 24%](../../../assets/imagegen/hieu-ung/ban-thu/30-vfx-cung/trai.jpg) · [Dọc](../../../assets/imagegen/hieu-ung/ban-thu/30-vfx-cung/doc.jpg) · [Ngang](../../../assets/imagegen/hieu-ung/ban-thu/30-vfx-cung/ngang.jpg) · [Nhịp](../../../assets/imagegen/hieu-ung/ban-thu/30-vfx-cung/nhip.jpg). VFX II dùng vòng cát đơn, rồng tan tại chỗ, bỏ tên phụ, giảm ánh hồng. Kiểm lại toàn bộ khung vòng cát ở hai cỡ và hai hướng theo [#103](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/103). Giữ các việc còn chờ và danh sách cấm ghi đè theo 314. Nền và hồn thú đã qua Claude, gom duyệt sau #103, gồm lựa chọn giữ hay bỏ phượng và rồng. Chưa duyệt B7 hay VFX, không ship hình.
