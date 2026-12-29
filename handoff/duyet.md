@@ -122,7 +122,7 @@ Nam V4 đi hướng phải và xuống, vung cả hai tay, [#54](https://github.
 Thế cầm B6 và dáng đi phải nam B5, [#91](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/91), [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54). "Trên" là bản 29-6, "dưới" là bản 29-9 trong ảnh `moi-duyet.png`; "còn lại" là Đao trên ba áo và dáng đi phải. Chỉ mở bước sau, chưa phải lệnh "merge V4": không đưa hình vào repo, không thay bộ đang dùng.
 
 - `assets/imagegen/sheets/characters/ban-thu/b6-ao-vai-29-6/cung-*.png` · 29/12/2026 · "Cung lấy trên" · Cung trên Áo vải
-- `assets/imagegen/sheets/characters/ban-thu/b6-ao-vai-29-9/but-*.png` · 29/12/2026 · "Bút lấy dưới" · Bút trên Áo vải
+- `assets/imagegen/sheets/characters/ban-thu/b6-ao-vai-29-9/but-*.png` · 29/12/2026 · "Bút lấy dưới" · Bút trên Áo vải. Cùng ngày chủ dự án đổi thế cầm: "Sửa lại một chút dáng cầm bút như này nhé", nên không dùng bản này nữa
 - `assets/imagegen/sheets/characters/ban-thu/b6-ao-vai-29-9/quat-*.png` · 29/12/2026 · "Quạt lấy dưới" · Quạt trên Áo vải
 - `assets/imagegen/sheets/characters/ban-thu/b6-ao-vai-29-9/dao-*.png` · 29/12/2026 · "Còn lại ok" · Đao trên Áo vải
 - `assets/imagegen/sheets/characters/ban-thu/b6-bay-mon-29-6/dao-*.png` · 29/12/2026 · "Còn lại ok" · Đao trên Bạch Vân Bào
