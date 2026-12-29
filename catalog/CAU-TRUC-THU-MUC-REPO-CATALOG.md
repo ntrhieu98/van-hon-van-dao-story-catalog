@@ -7,12 +7,7 @@ van-hon-catalog/
 ├── LICENSE                    # license code
 ├── LICENSE-ART.md             # license art/cốt truyện, ghi model/LoRA đã dùng
 ├── .gitattributes             # Git LFS cho *.png *.webp trong assets/ và dist/
-├── .gitignore                 # raw/, tmp/, model ComfyUI, file sinh tạm
-│
-├── .agents/
-│   └── skills/
-│       └── comfyui-catalog/
-│           └── SKILL.md       # skill dùng chung 3 agent: sinh → cắt → duyệt → đóng gói
+├── .gitignore                 # raw/, tmp/, file sinh tạm
 │
 ├── canon/                     # bản sao chỉ-đọc từ repo game, không sửa ở đây
 │   ├── registry.md            # CHR/SEC/FAC/LOC/WE/WPN/MS
@@ -27,14 +22,7 @@ van-hon-catalog/
 │   ├── quests.json            # 57 phân cảnh, EVT, thưởng (nhãn Đề xuất)
 │   ├── skills.json            # hồn kỹ C01–C14, chiến pháp, FX
 │   ├── items.json             # kho đồ, thần binh WPN-D, pháp bảo
-│   ├── prompts.json           # prompt + seed + model cho từng sprite sinh bằng ComfyUI
-│   └── style.json             # chuẩn phong cách: tỉ lệ, palette, negative prompt
-│
-├── comfyui/                   # máy vẽ
-│   ├── workflow-sdxl-api.json # workflow gọi API, agent không cần mở node graph
-│   ├── workflow-sheet.json    # workflow sinh sprite sheet animation
-│   ├── reference/             # ảnh chuẩn phong cách cho IPAdapter/ControlNet
-│   └── models.md              # model/LoRA dùng, nguồn tải, license từng cái
+│   └── prompts.json           # prompt + seed + model của các sprite từng sinh bằng ComfyUI
 │
 ├── assets/                    # sprite đã duyệt, PNG trong suốt (Git LFS)
 │   ├── characters/            # anim-*, cast-*, npc*, donghua*
@@ -45,11 +33,10 @@ van-hon-catalog/
 │   ├── portraits/             # chân dung hội thoại, biểu cảm
 │   └── ui/                    # icon skill, panel, minimap
 │
-├── raw/                       # ảnh gốc ComfyUI sinh ra, chưa tách nền (gitignore)
+├── raw/                       # ảnh gốc chưa tách nền (gitignore)
 ├── tmp/                       # file tạm khi cắt/ghép (gitignore)
 │
 ├── tools/                     # script Python, agent chạy thay người
-│   ├── comfy_to_catalog.py    # gọi ComfyUI API → tách nền → assets/
 │   ├── cut_sheet.py           # cắt sprite sheet thành khung animation
 │   ├── build_catalog.py       # data/*.json + assets/ → catalog/index.html
 │   ├── build_atlas.py         # đóng atlas WebP + JSON theo map/chương
@@ -68,7 +55,7 @@ van-hon-catalog/
 ## Luồng dữ liệu
 
 ```text
-Ý tưởng → data/prompts.json → tools/comfy_to_catalog.py → ComfyUI local
+Ý tưởng → yêu cầu vẽ → Codex vẽ bằng ImageGen
         → raw/ → tách nền/cắt khung → assets/ → tools/build_catalog.py
         → catalog/index.html (bạn duyệt) → tools/build_atlas.py + pack_release.py
         → dist/asset-pack-vX.zip → repo game nạp atlas
@@ -79,4 +66,4 @@ van-hon-catalog/
 - Sprite: `<loại>-<id>-<pose>-<khung>.png`, ví dụ `beast-bang-giap-te-idle-0.png`, `anim-tan-mac-walk-down-2.png`
 - ID kỹ thuật giữ nguyên theo canon: `CHR-001`, `LOC-02`, `WPN-D01`, `MS-01`
 - Trạng thái duyệt trong data: `draft` (chưa xem) → `approved` (đã duyệt) → `packed` (đã đóng gói); chỉ `approved` mới vào asset pack
-- Mỗi sprite sinh bằng ComfyUI bắt buộc có dòng trong `data/prompts.json`: prompt, seed, model, ngày sinh, người/agent sinh
+- Mỗi sprite từng sinh bằng ComfyUI (đã gỡ ngày 30/12/2026) có dòng trong `data/prompts.json`: prompt, seed, model, ngày sinh, người/agent sinh

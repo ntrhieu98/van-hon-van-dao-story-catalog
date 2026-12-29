@@ -26,7 +26,7 @@ File HTML được sinh ra nên không lưu vào git: clone về thì chạy l�
 | Quần chúng | `data/crowds.json` |
 | Thời hạn sự kiện thế giới (tóm tắt tay từ docs) | `data/world-event-durations.json` |
 | Nội dung khác của 19 mục | `data/sections/*.html` |
-| Prompt, seed, trạng thái duyệt của hình sinh mới | `data/prompts.json`, phong cách chung ở `data/style.json` |
+| Prompt, seed, trạng thái duyệt của hình sinh mới | `data/prompts.json` |
 | WebP đã duyệt | `assets/muse/<loại>/`, ưu tiên `assets/imagegen/<loại>/` khi trùng mã |
 | Hình cũ chưa vẽ lại, vẫn nhúng vào catalog | `assets/muse/reference/<loại>/` |
 | Bản cũ đã có hình mới thay, chỉ để tham khảo | `assets/muse/reference/replaced/`, chỉ có trên máy, không lưu vào git; script dựng catalog không đọc |
@@ -39,17 +39,13 @@ Script kiểm: đủ 45 thẻ mỗi chương, nhân vật khớp chương, sprit
 
 ## Vẽ hình mới
 
-Nhân vật và chân dung ưu tiên [ImageGen, dự phòng Muse](catalog/PROMPT-IMAGEGEN-MUSE.md). Xem [trạng thái bộ mới](assets/imagegen/sheets/characters/README.md) và [bộ Muse gốc](assets/muse/sheets/README.md). Phần dưới đây là cách vẽ bằng ComfyUI.
+Nhân vật và chân dung ưu tiên [ImageGen, dự phòng Muse](catalog/PROMPT-IMAGEGEN-MUSE.md). Xem [trạng thái bộ mới](assets/imagegen/sheets/characters/README.md) và [bộ Muse gốc](assets/muse/sheets/README.md).
 
 Khi duyệt ảnh ImageGen, đặt WebP cùng mã vào `assets/imagegen/<loại>/`. Giữ nguyên bản trước trong `assets/muse/` để đối chiếu. Chỉ đưa ảnh vào bản phát hành game sau khi kiểm tra trên thiết bị.
 
 ### Hình chưa duyệt
 
 Repo này công khai và lịch sử git không xóa được, nên hình chưa duyệt không commit vào đây. `.gitignore` đã chặn các thư mục đó. Bản sao lưu là các bản phát hành của repo riêng tư `van-hon-van-dao-art-drafts`, cách khôi phục ghi trong README ở đó. Hình nào được chủ dự án duyệt thì thêm ngoại lệ vào `.gitignore` và commit riêng hình đó.
-
-### ComfyUI
-
-Chỉ cần khi thiếu sprite. ComfyUI chạy trên máy local, không chạy trong game hay trên server. Cách cài và vẽ: [comfyui/models.md](comfyui/models.md).
 
 ## Công nghệ
 
@@ -60,12 +56,9 @@ Chỉ cần khi thiếu sprite. ComfyUI chạy trên máy local, không chạy t
 | Dựng và kiểm catalog | Node, không thư viện ngoài (`tools/build-catalog.mjs`) |
 | Dữ liệu | JSON trong `data/`, frontmatter YAML trong `docs/story/` |
 | Trang catalog | Một file HTML/CSS/JS thuần, ảnh WebP nhúng base64, mở offline được |
-| Vẽ sprite | ComfyUI trên máy local, model SDXL base 1.0; IPAdapter + ControlNet khi vẽ lại sprite cũ |
-| Tách nền | BiRefNet, bằng node có sẵn của ComfyUI |
-| Gọi ComfyUI, cắt và thu nhỏ ảnh | Python + Pillow, chạy bằng `uv` (`tools/comfy_to_catalog.py`) |
+| Vẽ sprite | ImageGen, do Codex vẽ. ComfyUI đã gỡ ngày 30/12/2026 |
 | Chuyền bàn giao giữa Claude và Codex | Python có sẵn và automation của Orca (`tools/handoff-bot.py`), luật ở [AGENTS.md](AGENTS.md#vòng-tự-động) |
 | Sửa issue của repo game | Python có sẵn, `gh` và automation của Orca (`tools/issue-bot.py`), luật ở [docs/agents/issue-bot.md](docs/agents/issue-bot.md) |
-| Agent | Skill `.agents/skills/comfyui-catalog/`, dùng chung cho Claude Code và các agent khác |
 
 ### Repo game: chạy game
 
@@ -82,7 +75,7 @@ Chỉ cần khi thiếu sprite. ComfyUI chạy trên máy local, không chạy t
 |---|---|
 | Nhân vật người chơi | Tách lớp và rig nhẹ: một base body, thay tóc, mặt, giáp, vũ khí, thời trang, nhuộm màu |
 | NPC, quần chúng | Pose procedural từ một sprite tĩnh (`poses.ts`) |
-| Boss, hồn thú quan trọng | Sheet khung hình vẽ bằng ComfyUI |
+| Boss, hồn thú quan trọng | Sheet khung hình vẽ bằng ImageGen |
 | Skill | Tween và particle (`skill-fx.ts`) |
 
 Hình và animation làm ở repo này; game chỉ nạp atlas và phát. Chi tiết: [công nghệ cho 2 repo](catalog/CONG-NGHE-2-REPO-CATALOG-VA-GAME.md), [chốt animation](catalog/CHOT-ANIMATION-HUONG-LAI.md).
@@ -97,9 +90,6 @@ So với [cấu trúc thư mục](catalog/CAU-TRUC-THU-MUC-REPO-CATALOG.md) và 
 | `maps`, `beasts`, `quests`, `skills`, `items` dạng JSON | Chưa, còn là HTML trong `data/sections/` |
 | `canon/` | Không cần, `docs/story/` nằm ngay trong repo |
 | Atlas, `asset-pack-vX.zip`, manifest | Chưa. Chưa sprite nào được duyệt và rõ license; ảnh ở đây chỉ là bản thu nhỏ |
-| ComfyUI: workflow, `prompts.json`, `style.json`, script vẽ | Đã có, đã vẽ hình thật. Mọi hình còn là `draft` |
-| Skill cho agent | Đã có: `.agents/skills/comfyui-catalog/`, Claude Code đọc qua link ở `.claude/skills/` |
-| Vẽ lại sprite cũ bằng IPAdapter + ControlNet (`reference/`, `workflow-img2img-api.json`) | Đã có, thử với 2 khung của Tần Mặc |
-| `workflow-sheet.json` | Chưa |
+| Vẽ bằng ComfyUI | Đã gỡ ngày 30/12/2026. `data/prompts.json` giữ lại nguồn gốc các hình đã vẽ |
 | [Animation hướng lai](catalog/CHOT-ANIMATION-HUONG-LAI.md): part nhân vật người chơi, sheet cho boss và hồn thú quan trọng | Chưa, cần chốt base body và điểm neo trước |
 | Dung lượng hình | Giữ riêng PNG nguồn, WebP duyệt và bản đã chốt. Kiểm tra dung lượng trước khi phát hành. |
