@@ -128,3 +128,5 @@ Thế cầm B6 và dáng đi phải nam B5, [#91](https://github.com/ntrhieu98/v
 - `assets/imagegen/sheets/characters/ban-thu/b6-bay-mon-29-6/dao-*.png` · 29/12/2026 · "Còn lại ok" · Đao trên Bạch Vân Bào
 - `assets/imagegen/sheets/characters/ban-thu/b6-tu-van-bao-29-4/dao-*.png` · 29/12/2026 · "Còn lại ok" · Đao trên Tử Vân Bào
 - `assets/imagegen/sheets/characters/ban-thu/b5-nam-di-29-5/` · 29/12/2026 · "Còn lại ok" · nam B5 đi phải
+
+Cùng ngày chủ dự án yêu cầu "Làm vũ khí to lên chút", chọn cả bảy món thêm 15%. Các bản Cung, Quạt, Đao ở trên chỉ còn là mẫu dáng, không phải cỡ dùng.
