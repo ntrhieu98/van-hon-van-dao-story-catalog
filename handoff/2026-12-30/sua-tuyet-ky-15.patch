@@ -1,0 +1,163 @@
+--- a/cung/dong.py
++++ b/cung/dong.py
+@@ -88,7 +88,22 @@
+    tips.append((grip+dx*cos(r)+dy*sin(r),by+dy*cos(r)-dx*sin(r)))
+   dist=np.hypot((xx-grip)*.85,yy-by)
+   reveal=(grow*bh*.86-dist)/40
+-  if decay:reveal=np.minimum(reveal,((1-decay)*bh*.83-dist+19*np.sin(xx*.105+abs(yy-by)*.045)+7*np.sin(xx*.27+abs(yy-by)*.09))/18)
++  if decay:
++   narrow=.85+2.2*smooth((decay-.68)/.32)
++   dist=np.hypot((xx-grip-15*smooth((decay-.68)/.32))*narrow,yy-by)
++   ray=np.arctan2(yy-by,xx-grip)
++   barb=.55*np.abs(np.sin(ray*17+.9*np.sin(ray*5)))+.45*np.abs(np.sin(ray*29+1.3))
++   length=np.minimum(95 if not doc else 70,dist*.42)
++   reveal=np.minimum(reveal,((1-decay)*bh*.86-dist-length*(1-barb))/9)
++   fx=mask(fx,reveal)
++   keep=np.asarray(fx.getchannel(3))
++   seen=I.fromarray(np.uint8(keep>24)).copy()
++   ys,xs=np.nonzero(np.asarray(seen))
++   if len(xs):
++    n=np.argmin((xs-grip)**2+(ys-by)**2)
++    D.floodfill(seen,(int(xs[n]),int(ys[n])),2)
++    fx.putalpha(I.fromarray(np.where(np.asarray(seen)==2,keep,0).astype('uint8')))
++   reveal=1
+   a.alpha_composite(mask(fx,reveal))
+   if not doc and 800<=t<1980:
+    pull=draw if t<1400 else 1-smooth((t-1400)/80)
+--- a/kiem14.py
++++ b/kiem14.py
+@@ -2,7 +2,7 @@
+ from pathlib import Path
+ import sys
+ root=Path(__file__).resolve().parent
+-for skill in sys.argv[1:] or ['quat','cung','thuong','truong']:
++for skill in sys.argv[1:] or ['quat','cung','thuong']:
+  bands=[]
+  for mode in ['ngang','doc']:
+   doc=mode=='doc'
+@@ -15,8 +15,8 @@
+     t+=f.info['duration']
+    assert t==(10400 if suffix else 2600),t
+    return result
+-  old,new=read(13),read(14)
+-  if not doc:assert list(new)==[t//4 for t in read(14,'-cham')]
++  old,new=read(14),read(15)
++  if not doc:assert list(new)==[t//4 for t in read(15,'-cham')]
+   print(skill,mode,len(old),len(new))
+   w,h=(135,292) if doc else (256,144)
+   cols=9 if doc else 5
+@@ -24,8 +24,8 @@
+   for j,(t,(i,f)) in enumerate(new.items()):
+    x,y=j%cols*w,j//cols*(h+16)
+    panel.paste(f.resize((w,h),1),(x,y+16));ImageDraw.Draw(panel).text((x+4,y),f'{i}   {t}')
+-  panel.save(root/skill/f'kiem14-{mode}.jpg',quality=95)
+-  marks={'quat':[(450,920),(1480,2440)],'cung':[(820,1200),(1870,2500)],'thuong':[(1400,2200)],'truong':[(1000,1000),(1400,1400),(1750,1750),(2100,2100)]}[skill]
++  panel.save(root/skill/f'kiem15-{mode}.jpg',quality=95)
++  marks={'quat':[(450,920),(1440,2570)],'cung':[(1970,2500)],'thuong':[(1540,1900)],'truong':[(1000,1000),(1400,1400),(1750,1750),(2100,2100)]}[skill]
+   times=sorted(t for t in set(old)|set(new) if any(a<=t<=b for a,b in marks))
+   w,h=(270,584) if doc else (480,270)
+   cols=8 if doc else 5
+@@ -36,7 +36,7 @@
+     for row,frames in enumerate((old,new)):
+      i,f=at(frames,t);x,y=j*w,row*(h+21)
+      band.paste(f.resize((w,h),1),(x,y+21))
+-     ImageDraw.Draw(band).text((x+6,y+3),f'V{13+row}   {mode}   #{i}   {t} ms')
++     ImageDraw.Draw(band).text((x+6,y+3),f'V{14+row}   {mode}   #{i}   {t} ms')
+    bands.append(band)
+   if skill=='quat':
+    for t,(i,f) in new.items():
+--- a/quat/dong.py
++++ b/quat/dong.py
+@@ -72,7 +72,7 @@
+ 
+  def lake_layers(t):
+   amount=min(smooth((t-420)/380),smooth((2560-t)/310))
+-  if amount<=0:
++  if amount<.05:
+    return None
+   distance=(lake_radius*amount-radial)*slope+lake_noise
+   edge_width=5.0/pixel
+@@ -111,24 +111,25 @@
+   spray=blankfx()
+   if t<1600:
+    progress=clamp((t-1400)/200)
+-   height=round((20+36*progress)/pixel)
++   height=round((24+34*progress)/pixel)
+    lead=90 if doc else 82
+-   front=px+lead+(tx+37-px-lead)*progress
+-   drop=10 if doc else 0
+-   water_y=py+(ty-py)*progress+20+(25+drop)*progress
+-   place(spray,crest.resize((4*height,height),1),front,water_y,1,1)
+-  else:
+-   elapsed=max(0,t-1690)
+-   collapse=clamp(elapsed/240)
+-   base=ty+(55 if doc else 45)
+-   surge=crest.resize((round((224+25*collapse)/pixel),max(1,round(56*(1-collapse**1.4)/pixel))),1)
+-   place(spray,opacity(surge,1-collapse**2),tx+37+30*collapse,base,1,1)
+-   if t>=1690:
+-    burst=smooth(elapsed/160)
+-    sink=smooth((elapsed-125)/225)
+-    bw=round((40+110*burst)/pixel)
+-    bh=max(1,round((19+26*smooth(elapsed/80))*(1-sink)/pixel))
+-    place(spray,opacity(splash.resize((bw,bh),1),1-sink),tx-34/pixel,base,.5,1)
++   stop=tx+(4 if doc else -8)/pixel
++   front=px+lead+(stop-px-lead)*progress
++   water_y=py+(ty-py)*progress+20+8*progress/pixel
++   place(spray,crest.resize((round(3.2*height),height),1),front,water_y,1,1)
++  if t>=1600:
++   e=max(0,t-1690)
++   base=ty+20/pixel
++   stop=tx+(4 if doc else -8)/pixel
++   if e<160:
++    c=clamp(e/160)
++    hh=max(1,round(58*(1-c**1.4)/pixel))
++    place(spray,opacity(crest.resize((round(186/pixel),hh),1),1-c**2),stop+14*c/pixel,ty+20+8/pixel,1,1)
++   grow=.62 if t<1690 else .62+.38*smooth((e+40)/120)
++   sink=smooth((e-120)/230)
++   W,H=(150,50) if doc else (180,54)
++   bw=round(W*grow/pixel);bh=max(1,round(H*grow*(1-sink)/pixel))
++   place(spray,opacity(splash.resize((bw,bh),1),1-sink),tx-(8 if doc else 6)/pixel,base,.5,1)
+   a.alpha_composite(mask(spray,reveal))
+ 
+  def petals(a,t):
+@@ -201,9 +202,9 @@
+   wet=water(a,t)
+   rx,ry=(84,32) if doc else (161,48)
+   ring=(tx-rx,ty-ry+3,tx+rx,ty+ry+3)
+-  if wet:travelling_wave(a,t,*wet)
+   shadow(a,tx,ty,74 if doc else 115)
+   shadow(a,px,py,68 if doc else 85)
++  if wet:travelling_wave(a,t,*wet)
+   d=D.Draw(a)
+   d.ellipse(ring,outline='#ff4835',width=5)
+   hit=clamp((1860-t)/170) if t>=1600 else 0
+--- a/thuong/ink.py
++++ b/thuong/ink.py
+@@ -27,9 +27,24 @@
+     mask=np.clip((.68+.55*progress-along)*12,0,1)*np.clip((along+.55-2.2*fall+.35*alpha)*7,0,1)
+     if t>=1590:
+         phase=(t-1590)/310
+-        cross=y-(395 if portrait else 167)-(x-(68 if portrait else 145))*(.51 if portrait else .158)
+-        fibers=np.cos(cross*(.49 if portrait else .17)+1.7*np.sin(x/77))
+-        mask=np.clip((fibers+1-2*phase)*8,0,1)*np.clip((along+.65-1.65*phase)*10,0,1)
++        theta=radians(27 if portrait else 9)
++        u=(x-(68 if portrait else 145))*cos(theta)+(y-(395 if portrait else 167))*sin(theta)
++        v=(y-(395 if portrait else 167))*cos(theta)-(x-(68 if portrait else 145))*sin(theta)
++        width=350 if portrait else 1010
++        bins=np.clip(((u/width+.5)*60).astype(int),0,59)
++        weight=alpha**2
++        total=np.bincount(bins.ravel(),weight.ravel(),60)
++        middle=np.bincount(bins.ravel(),(weight*v).ravel(),60)
++        filled=np.flatnonzero(total>1)
++        spine=np.interp(np.arange(60),filled,middle[filled]/total[filled])
++        spine=np.convolve(np.pad(spine,4,mode='edge'),np.ones(9)/9,'valid')
++        cross=v-np.interp((u/width+.5)*60-.5,np.arange(60),spine)
++        ratio=.692 if portrait else .5
++        strand=.5+.5*np.cos(cross*ratio*.62+.8*np.sin(cross*ratio*.23)+.5*np.sin(u*ratio/37))
++        reach=(u/width+.5)+.30*strand
++        front=1.42*phase
++        thin=np.clip((strand-1.05*phase+.18)*5,0,1)
++        mask=np.clip((reach-front)*width*ratio/5,0,1)*thin
+         alpha=np.minimum(alpha*1.6,1)
+     layer.putalpha(Image.fromarray(np.uint8(alpha*255*mask)))
+     canvas.alpha_composite(layer)
