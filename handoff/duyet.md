@@ -130,3 +130,26 @@ Thế cầm B6 và dáng đi phải nam B5, [#91](https://github.com/ntrhieu98/v
 - `assets/imagegen/sheets/characters/ban-thu/b5-nam-di-29-5/` · 29/12/2026 · "Còn lại ok" · nam B5 đi phải
 
 Cùng ngày chủ dự án yêu cầu "Làm vũ khí to lên chút", chọn cả bảy món thêm 15%. Các bản Cung, Quạt, Đao ở trên chỉ còn là mẫu dáng, không phải cỡ dùng.
+
+Sáu chiêu VFX III, [#103](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/103), giữ phượng và rồng. Duyệt sau khi xem GIF. Cùng câu này, ba chiêu R cũ của [#89](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/89) thôi dùng theo đề xuất. Chưa phải lệnh "merge V4": không đưa hình vào repo, không thay bộ đang dùng.
+
+- `assets/imagegen/hieu-ung/ban-thu/30-vfx-tang-3/lua/art.png` · 30/12/2026 · "Còn bộ VFX skills cái nào chưa có thì triển khai, chờ duyệt thì duyệt đi" · Bán Nguyệt
+- `assets/imagegen/hieu-ung/ban-thu/30-vfx-tang-3/sen/art.png` · 30/12/2026 · "Còn bộ VFX skills cái nào chưa có thì triển khai, chờ duyệt thì duyệt đi" · Bách Mạch Quy Nguyên
+- `assets/imagegen/hieu-ung/ban-thu/30-vfx-tang-3/tien/art.png` · 30/12/2026 · "Còn bộ VFX skills cái nào chưa có thì triển khai, chờ duyệt thì duyệt đi" · Xuyên Vân Thần Tiễn
+- `assets/imagegen/hieu-ung/ban-thu/30-vfx-tang-3/trang/art.png` · 30/12/2026 · "Còn bộ VFX skills cái nào chưa có thì triển khai, chờ duyệt thì duyệt đi" · Vọng Nguyệt
+- `assets/imagegen/hieu-ung/ban-thu/30-vfx-tang-3/gio/art.png` · 30/12/2026 · "Còn bộ VFX skills cái nào chưa có thì triển khai, chờ duyệt thì duyệt đi" · Phong Hồi
+- `assets/imagegen/hieu-ung/ban-thu/30-vfx-tang-3/cat/art.png` · 30/12/2026 · "Còn bộ VFX skills cái nào chưa có thì triển khai, chờ duyệt thì duyệt đi" · Sa Bạo Trảm
+
+Bảy món còn lại trong [bản mời duyệt 329](2026-12-30/lich-su/329-moi-duyet-chin-mon.md#chín-món-cần-chọn): [#101](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/101), [#102](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/102), [#104](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/104), [#105](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/105), [#56](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/56), [#57](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/57). Theo đề xuất: người cao 24% màn hình, chọn cây thương trơn, icon trùng lấy bộ 32. Boss và hồn thú chỉ là mẫu phong cách, chưa gán cho ai trong truyện. Chưa phải lệnh "merge V4": không đưa hình vào repo, không thay bộ đang dùng.
+
+- `assets/imagegen/sheets/characters/ban-thu/b7-nhan-vat-4/` · 30/12/2026 · "duyệt luôn bảy món còn lại theo đề xuất" · món 2, nhân vật nam 3,5 đầu
+- `assets/imagegen/sheets/characters/ban-thu/b7-vu-khi-story-2/roi/*.png` · 30/12/2026 · "duyệt luôn bảy món còn lại theo đề xuất" · món 4, bảy vũ khí. Dùng `han-thiet-thuong-linh.png`, cây `han-thiet-thuong.png` để dành cho cấp cao hơn
+- `assets/imagegen/sheets/characters/ban-thu/b7-kho-do-1/png/*.png` · 30/12/2026 · "duyệt luôn bảy món còn lại theo đề xuất" · món 5, bộ 32. Trừ ô 09, 17, 22 phải sửa
+- `assets/imagegen/hieu-ung/ban-thu/30-icon/*.webp` · 30/12/2026 · "duyệt luôn bảy món còn lại theo đề xuất" · món 5, bộ 24. Trừ năm món trùng: ô 3, 6, 9, 16, 18
+- `assets/imagegen/hieu-ung/ban-thu/30-bai-san-2/fields/` · 30/12/2026 · "duyệt luôn bảy món còn lại theo đề xuất" · món 6, bốn bãi săn và 12 vật mốc
+- `assets/imagegen/hieu-ung/ban-thu/30-bai-san-2/scene/` · 30/12/2026 · "duyệt luôn bảy món còn lại theo đề xuất" · món 6, làng Sương Khẩu
+- `assets/imagegen/hieu-ung/ban-thu/30-bai-san-2/kinh/` · 30/12/2026 · "duyệt luôn bảy món còn lại theo đề xuất" · món 6, làng Chiêu Kinh
+- `assets/imagegen/hieu-ung/ban-thu/30-bai-san-2/son/` · 30/12/2026 · "duyệt luôn bảy món còn lại theo đề xuất" · món 6, làng Thiên Phong Sơn
+- `assets/imagegen/hieu-ung/ban-thu/30-bai-san-2/nham/` · 30/12/2026 · "duyệt luôn bảy món còn lại theo đề xuất" · món 6, làng Huyết Nham Hiệp
+- `assets/imagegen/sheets/characters/ban-thu/chibi-30-3/roi/*.png` · 30/12/2026 · "duyệt luôn bảy món còn lại theo đề xuất" · món 7, sáu boss và sáu hồn thú
+- `assets/imagegen/hieu-ung/ban-thu/30-bai-san-2/wardrobe/` · 30/12/2026 · "duyệt luôn bảy món còn lại theo đề xuất" · món 9, túi đồ và cách thay trang bị
