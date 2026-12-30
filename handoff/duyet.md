@@ -173,3 +173,22 @@ Ngày 30/12/2026, chủ dự án nhắn "Tôi muốn fix xong và merge vào mai
 - `assets/imagegen/mau/khung-xuong/*.gif` · 30/12/2026 · "OK đưa ảnh khung xương que lên repo luôn đi"
 
 Ngày 30/12/2026, chủ dự án nhắn "Tôi muốn thay V3 luôn để các issues sau fix theo V4 luôn". V4 là đồ họa chính thức của game từ đây. Câu này không nêu bộ hình nào, nên không ghi thành dòng duyệt: hình nào vào gói phát hành vẫn chờ chủ dự án duyệt bộ đó.
+
+Hình V4 đầu tiên vào game cho mọi người chơi, phát hành trong `v0.1.6-assets`. Duyệt bằng câu "duyệt, phát hành hình V4 vào game luôn đi", trả lời câu "Bạn có duyệt đưa 33 quái và boss, 13 nền, 19 đạo cụ V4 này lên repo công khai và phát hành vào game cho mọi người chơi không?". Nhân vật nam và nữ không nằm trong lần duyệt này.
+
+- `assets/imagegen/hieu-ung/quai-v4-5/` · 30/12/2026 · "duyệt, phát hành hình V4 vào game luôn đi" · 33 quái và boss, mỗi loài sáu tư thế
+- `assets/imagegen/hieu-ung/ban-do-1/props/prop*/prop*.webp` · 30/12/2026 · "duyệt, phát hành hình V4 vào game luôn đi" · 18 đạo cụ
+- `assets/imagegen/hieu-ung/ban-do-1/props/prop4-13/lan-3/thu-2/prop4-13.webp` · 30/12/2026 · "duyệt, phát hành hình V4 vào game luôn đi" · guồng nước
+- `assets/imagegen/hieu-ung/ban-do-1/sect/lan-2/sect.webp` · 30/12/2026 · "duyệt, phát hành hình V4 vào game luôn đi" · nền `nen/sect`
+- `assets/imagegen/hieu-ung/ban-do-1/battlefield/kiem-mep/battlefield.webp` · 30/12/2026 · "duyệt, phát hành hình V4 vào game luôn đi" · nền `nen/battlefield`
+- `assets/imagegen/hieu-ung/ban-do-1/sea/sea.webp` · 30/12/2026 · "duyệt, phát hành hình V4 vào game luôn đi" · nền `nen/sea`
+- `assets/imagegen/hieu-ung/ban-do-1/chutuoc/kiem-mep/chutuoc.webp` · 30/12/2026 · "duyệt, phát hành hình V4 vào game luôn đi" · nền `nen/chutuoc`
+- `assets/imagegen/hieu-ung/ban-do-1/tuyetvuc/lan-2/kiem-mep/tuyetvuc.webp` · 30/12/2026 · "duyệt, phát hành hình V4 vào game luôn đi" · nền `nen/tuyetvuc`
+- `assets/imagegen/hieu-ung/ban-do-1/thienvan/thienvan.webp` · 30/12/2026 · "duyệt, phát hành hình V4 vào game luôn đi" · nền `nen/thienvan`
+- `assets/imagegen/hieu-ung/ban-do-1/lathien/lathien.webp` · 30/12/2026 · "duyệt, phát hành hình V4 vào game luôn đi" · nền `nen/lathien`
+- `assets/imagegen/hieu-ung/ban-do-1/dongphugioi/dongphugioi.webp` · 30/12/2026 · "duyệt, phát hành hình V4 vào game luôn đi" · nền `nen/dongphugioi`
+- `assets/imagegen/hieu-ung/ban-do-1/tiencuong/tiencuong.webp` · 30/12/2026 · "duyệt, phát hành hình V4 vào game luôn đi" · nền `nen/tiencuong`
+- `assets/imagegen/hieu-ung/ban-do-1/dapthien/lan-3/ghep-thu.png` · 30/12/2026 · "duyệt, phát hành hình V4 vào game luôn đi" · nền `nen/dapthien`
+- `assets/imagegen/hieu-ung/ban-do-1/cave/lan-1/nen-hang.png` · 30/12/2026 · "duyệt, phát hành hình V4 vào game luôn đi" · nền `nen/cave`
+- `assets/imagegen/hieu-ung/ban-do-1/village/lan-1/ground.jpg` · 30/12/2026 · "duyệt, phát hành hình V4 vào game luôn đi" · nền `ground`
+- `assets/imagegen/hieu-ung/ban-do-1/village/lan-2/ground-east-b.png` · 30/12/2026 · "duyệt, phát hành hình V4 vào game luôn đi" · nền `ground-east`
