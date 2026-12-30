@@ -158,6 +158,13 @@ Ngày 30/12/2026, chủ dự án duyệt **hướng vẽ** của tám tuyệt k�
 
 Ngày 30/12/2026, chủ dự án chọn **nhịp đòn mới** cho cả Đao và Kiếm, trả lời "mới" cho câu hỏi chọn nhịp mới hay giữ nhịp cũ. Chỉ là thời lượng khung, xem [việc N1](2026-12-30/viec-sau-duyet.md#n1-nhịp-đòn-đao-và-kiếm-chỉ-script). Chưa thay bộ đang dùng, nên không ghi thành dòng duyệt.
 
+Ngày 30/12/2026, chủ dự án trả lời "thở mới, duyệt map, Thương mực, Đao bỏ máu" cho [bốn câu hỏi](2026-12-30/sua-cung-quat-13.md#chủ-dự-án-đã-quyết). Đây là chọn hướng để làm tiếp, chưa phải lệnh "merge V4": chưa thay bộ đang dùng, chưa đưa hình lên repo, nên không ghi thành dòng duyệt.
+
+- **Thở mới:** nam B7 dùng nhịp thở năm dáng trong `b7-nhip-1/khung-tho.csv`.
+- **Duyệt map:** mảng Cầu đá `30-map-mau-7/` là mẫu cho phần còn lại của bãi săn Sương Khẩu.
+- **Thương mực:** Thương dùng nét mực trong `30-muc-1/thuong/`, bỏ chùm tia thẳng. Chưa áp cho Bút và hệ khác.
+- **Đao bỏ máu:** Đao đi theo bản không có dải máu, `30-tuyet-ky-12/dao/`.
+
 Ảnh khung xương que do `tools/build-mau.py` vẽ từ bảng CSV, không có hình nhân vật. Được đưa lên repo. Không áp dụng cho ảnh khác trong `mau/`, và chưa phải lệnh "merge V4".
 
 - `assets/imagegen/mau/khung-xuong/*.png` · 30/12/2026 · "OK đưa ảnh khung xương que lên repo luôn đi"

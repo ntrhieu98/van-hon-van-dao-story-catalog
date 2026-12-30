@@ -62,7 +62,7 @@ Claude bỏ tiêu chí "ngắn hơn 20%" vì nó khiến đầu bị thu nhỏ. 
 - [ ] Khoảng cách tai tới mũi ở `02` và `03` lệch tối đa 3%, tô đen vẫn khác hẳn nhau.
 - [ ] GIF chạy 1× và ¼×: đầu không đổi cỡ.
 
-Đạt thì mở ba con phải vẽ ở [G3](../viec-sau-duyet.md#g3-quái-của-map-mẫu-chờ-g1) sau khi G1 được duyệt.
+Đạt thì mở ba con phải vẽ ở [G3](../viec-sau-duyet.md#g3-quái-của-map-mẫu) sau khi G1 được duyệt.
 
 ## Chủ dự án quyết
 

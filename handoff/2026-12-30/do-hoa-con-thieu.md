@@ -35,7 +35,7 @@ Hiệu ứng, icon và chân dung vẽ **sau** nhân vật và chiêu tương �
 | Lượt | Việc |
 |---|---|
 | 1 | [Thứ tự công việc](lich-su/340-sua-nho-ve-tiep.md#thứ-tự): sửa rễ Trượng, A1 Đao (đã đạt), **H nữ mẫu, I Tuyết Lang**, G1 mảng map thử, B, C, D làng Sương Khẩu |
-| 2 | [O Bách Mạch và P chuyển động tuyệt kỹ, đợt 1](viec-sau-duyet.md#việc-p-chuyển-động-bảy-tuyệt-kỹ-và-màn-dọc-gọn-110), [N nhịp đòn và nhịp thở](viec-sau-duyet.md#việc-n-nhịp-đòn-và-nhịp-thở-62), rồi A2 sáu hệ vũ khí |
+| 2 | [O Bách Mạch và P chuyển động tuyệt kỹ, đợt 1](viec-sau-duyet.md#việc-p-chuyển-động-bảy-tuyệt-kỹ-và-màn-dọc-gọn-110), [N nhịp đòn và nhịp thở](viec-sau-duyet.md#việc-n-nhịp-đòn-và-nhịp-thở-62), [Q thử nét thuỷ mặc](viec-sau-duyet.md#việc-q-thử-nét-thuỷ-mặc-trên-bút-và-thương-110), rồi A2 sáu hệ vũ khí |
 | 3 | G2 và G3, **L, M, K** |
 | 4 | Nữ đủ tám hệ, 29 chiêu thường, bốn nhân vật chính |
 | 5 | Chơi thử trọn vùng Sương Khẩu. Đạt mới làm vùng khác, Đạo Ảnh, chân dung |
@@ -71,7 +71,7 @@ Four complete legs in every pose, one tail. No snow, ground, shadow, glow, blood
 - [ ] Vồ có lấy đà, trúng đòn và gục đọc được ở cỡ trong game.
 - [ ] Ba cỡ dùng chung hình: thường 1,0; tinh anh 1,3 đổi màu và thêm một chi tiết; đầu lĩnh 1,7. Nộp ảnh ba con cạnh người 24%.
 
-Đạt thì làm bốn loài còn lại của Sương Khẩu ở [G3](viec-sau-duyet.md#g3-quái-của-map-mẫu-chờ-g1), rồi 31 loài khác.
+Đạt thì làm bốn loài còn lại của Sương Khẩu ở [G3](viec-sau-duyet.md#g3-quái-của-map-mẫu), rồi 31 loài khác.
 
 ## K: tọa kỵ, mẫu rồng, [#63](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/63)
 
