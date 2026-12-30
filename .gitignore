@@ -30,6 +30,9 @@ assets/imagegen/quai/ban-thu/
 assets/imagegen/mau/**/*.png
 assets/imagegen/mau/**/*.jpg
 assets/imagegen/mau/**/*.gif
+# Stick figures drawn from the joint tables, no character art
+!assets/imagegen/mau/khung-xuong/*.png
+!assets/imagegen/mau/khung-xuong/*.gif
 # Reference pictures from the owner, not approved
 tien_hiep_2_5d_tu_the_den_animation_pack/**/*.png
 handoff/2026-12-27/diem-can-sua.png
