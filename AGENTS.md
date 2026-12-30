@@ -110,7 +110,7 @@ Hai automation của Orca, `Handoff bot: Codex` và `Handoff bot: Claude`, mỗi
 - Claude kiểm chưa đạt thì giao lại Codex. Cùng một lỗi sửa ba lần chưa được thì giao Chủ dự án.
 - Khi không còn gì để vẽ hoặc sửa, Claude giao Chủ dự án duyệt hình một lần, kèm link ảnh so sánh. Không agent nào được tự duyệt.
 - Chủ dự án duyệt trong chat thì Claude ghi vào `handoff/duyet.md`: dòng `` - `đường/dẫn/` · ngày · nguyên văn câu duyệt ``. Sau đó mới giao Codex thay bộ đang dùng, và Claude thêm ngoại lệ vào `.gitignore`. Lượt tự động không được thêm dòng vào tệp này.
-- Riêng hình V4: duyệt một phase chỉ mở phase sau, không thay bộ đang dùng và không `ship` hình, cho tới khi chủ dự án nói rõ "merge V4". Theo [bảng chia phase](handoff/2026-12-28/phase-v4.md).
+- Riêng V4: từ 30/12/2026 code V4 được merge dần vào `main` của repo game, phần thiếu bổ sung sau. Hình V4 vẫn cần chủ dự án duyệt từng bộ mới được đưa lên repo hay `ship`, và chưa thay bộ đang dùng cho mọi người chơi khi chủ dự án chưa nói rõ. Theo [bảng chia phase](handoff/2026-12-28/phase-v4.md).
 - Chỉ Claude chạy `ship`, vào hai lúc: ngay sau khi viết bản giao Chủ dự án (chỉ tài liệu và script), và khi bộ đã duyệt được thay và kiểm xong (cả hình). Viết commit message tiếng Anh vào một tệp tạm rồi chạy `python3 tools/handoff-bot.py ship TỆP_MESSAGE ĐƯỜNG_DẪN...`, liệt kê đúng đường dẫn mình đã sửa. Lệnh này kéo `main`, dựng catalog, chặn hình chưa duyệt và thông tin riêng tư, rồi commit, mở PR và merge. Nó báo lỗi thì sửa nguyên nhân, không merge bằng cách khác.
 - Merge xong lần cuối thì viết bản `**Người nhận: Không ai.**` và `ship` bản đó. Vòng dừng tại đây.
 

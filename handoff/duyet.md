@@ -165,6 +165,8 @@ Ngày 30/12/2026, chủ dự án trả lời "thở mới, duyệt map, Thương
 - **Thương mực:** Thương dùng nét mực trong `30-muc-1/thuong/`, bỏ chùm tia thẳng. Chưa áp cho Bút và hệ khác.
 - **Đao bỏ máu:** Đao đi theo bản không có dải máu, `30-tuyet-ky-12/dao/`.
 
+Ngày 30/12/2026, chủ dự án nhắn "Tôi muốn fix xong và merge vào main luôn, sau đó phần nào thiếu thì bổ sung từ từ không chờ nữa á". Câu này cho phép merge **code V4** ở repo game theo từng phần, xem [luật mới](2026-12-28/phase-v4.md#v4-tách-riêng-cho-tới-khi-đạt-chuẩn). Câu này không nêu bộ hình nào, nên không ghi thành dòng duyệt.
+
 Ảnh khung xương que do `tools/build-mau.py` vẽ từ bảng CSV, không có hình nhân vật. Được đưa lên repo. Không áp dụng cho ảnh khác trong `mau/`, và chưa phải lệnh "merge V4".
 
 - `assets/imagegen/mau/khung-xuong/*.png` · 30/12/2026 · "OK đưa ảnh khung xương que lên repo luôn đi"
