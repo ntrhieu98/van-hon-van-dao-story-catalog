@@ -1,6 +1,6 @@
 # Prompt chuẩn ImageGen V4
 
-Mỗi lượt vẽ = **khối chung** + **khối của mục** + dòng việc trong handoff + ảnh tham chiếu. Thay phần trong `[ ]`. Prompt giảm lỗi chứ không loại được hết, nên bảng kiểm cuối trang là bắt buộc.
+Mỗi lượt vẽ = **khối chung** + **khối của mục** + dòng việc trong handoff + ảnh tham chiếu. Chọn ảnh tham chiếu ở [bảng ảnh mẫu](../assets/imagegen/mau/README.md). Thay phần trong `[ ]`. Prompt giảm lỗi chứ không loại được hết, nên bảng kiểm cuối trang là bắt buộc.
 
 ## Lỗi đã gặp và cách chặn
 
@@ -23,6 +23,9 @@ Mỗi lượt vẽ = **khối chung** + **khối của mục** + dòng việc tr
 | Tóc, dải lưng, tua cùng đung đưa một nhịp, trông như một khối cứng | Cho lệch đỉnh: tóc trễ 1 khung sau thân, dải lưng và tua trễ 2 khung |
 | Bộ phận vẽ rời rồi ghép vào bị nhạt nét, nhạt da, teo cỡ, lộ viền tròn ở khớp | Đưa đúng bộ phận đã duyệt, phóng lớn, làm mẫu nét. Bỏ câu "thin delicate outlines", không viền ở đầu khớp. Đo tay bằng `do-tay.py` |
 | Hở nền giữa tóc và áo, tay và thân sau khi tách lớp | Vẽ đủ phần bị che, để lớp dưới nằm chồng vào trong. Không khoét lớp dưới theo lớp trên |
+| Áo vải B6 bị nhạt cả bộ, quần lẫn vào áo | Khối chung làm nhạt nét và màu B6. Khi sửa hình B6 thì bỏ khối chung, ghi "same colors and dark outline as image 2". Đo bằng `handoff/2026-12-29/do-mau-di.py`, lệch thì chỉnh bằng đường cong màu, không vẽ lại |
+| Lượt xóa tay vẽ lại luôn vạt áo, tóc | Chỉ lấy phần dưới cánh tay từ hình đã xóa, chỗ khác giữ hình gốc |
+| Lớp bàn tay, cánh tay dính mảng áo quần phía sau | Cắt sát viền tay, không cắt bằng đa giác rộng. Mở riêng từng lớp để xem |
 | Đai, tua, ngọc nhân đôi hoặc đổi bên | Ghi vị trí phụ kiện theo bên cơ thể, đếm từng khung |
 
 ## Mẫu nét và màu
@@ -34,6 +37,8 @@ Image 2 luôn là nam đã duyệt trong `assets/imagegen/sheets/characters/ban-
 Ưu tiên nền trong suốt thật, kiểm lại kênh alpha. Không được thì nền phẳng `#FF00FF`. Vật có tím, hồng, đỏ tươi hoặc viền kem sáng thì dùng `#00FF00`; vật xanh lá hoặc ngọc dùng `#FF00FF`. Ghi màu đã chọn cạnh prompt.
 
 ## Khối chung
+
+Người chơi vẽ từ 29/12/2026 **không dùng khối này** vì có "not chibi" và "muted". Dùng prompt trong [bản vẽ mới](../handoff/2026-12-29/ve-lai-nhan-vat.md#prompt).
 
 ```text
 Image 1 = identity reference (copy the subject exactly). Image 2 = approved V4 style reference (line weight, shading, light only). Image 3 = pose or layout guide if given.
@@ -48,6 +53,7 @@ Every figure fully inside its own cell with at least 12% empty margin, nothing c
 
 ```text
 [WHO], full body, 5.5 to 6 heads tall. [N] figures in a [C]x[R] grid, all facing [DIRECTION], same head size, same height, same hip position and foot baseline.
+A hair-thin cold rim light #9AD8E8 only on the upper-left edge of hair and shoulders, never a full outline; skin stays warm.
 Accessories by the character's own left/right: [LIST]. Exactly one of each in every frame. Empty relaxed hands, fingers visible.
 Poses, one per cell, in order: [describe each cell by hip, legs, arms, head].
 ```
@@ -104,7 +110,7 @@ Repaint ONLY the rendering of image 1 to match image 2: replace thick black or b
 ```text
 Image 1 = the current map: keep every path, water edge, gate and obstacle at the same position and size. Top-down three-quarter game ground, one continuous painting, [REGION materials and landmarks].
 Break up repetition: no tiled stamps, no parallel diagonal stripes, no ruler-straight walls or road edges; grass and dirt blend irregularly into stone.
-Muted colors, softer than the characters, shadows cooled toward indigo, no outlines around ground areas.
+Cold, lonely, desaturated palette: cold grey stone #3A434A, dark indigo #25272E, silver mist #A7B6BD; only lanterns and lava keep a saturated warm color. Softer than the characters, no outlines around ground areas.
 Calm, lower contrast around paths and fighting areas. No characters, no UI, no text, no baked character shadows.
 ```
 
@@ -138,8 +144,10 @@ Icon chiêu: thêm ảnh hiệu ứng đã duyệt của chiêu đó, lấy đú
 ## Hiệu ứng
 
 ```text
-[EFFECT], [N] sequential frames in one row or grid, same center and scale in every cell: gather, burst, peak, break apart, fade. Solid bright shapes with crisp edges on a flat BLACK background (screen blend). Keep the middle clear enough to see a character behind. No text, no ground.
+[EFFECT], [N] sequential frames in one row or grid, same center and scale in every cell: gather, burst, peak, break apart, fade. Solid bright shapes with crisp edges on a flat BLACK background (screen blend). Keep the middle clear enough to see a character behind. No smoke, no text, no ground.
 ```
+
+Khói tối `#16161C` và mức cộng sáng do script thêm sau, theo [bảng màu](../assets/imagegen/mau/bang-mau.md#đã-chốt). Vẽ khói trên nền đen thì khi ghép sẽ biến mất.
 
 ## Chân dung và tranh
 

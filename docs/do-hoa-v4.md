@@ -7,14 +7,14 @@ Mẫu chuẩn đã duyệt là nam mặc định đứng bốn hướng ở bả
 ## 1. Hướng mỹ thuật chung
 
 - Dùng nét thanh, mảng sáng tối rõ, sắc độ chuyển mềm. Ngọc có độ trong, kim loại có điểm bắt sáng nhỏ, lụa có nếp theo lực kéo. Giữ vùng tối đủ sâu để ánh phép nổi bật. Tránh phủ sương, phát sáng hoặc tăng nét đồng loạt.
-- Dùng ngọc sáng, kem ngà và vàng ấm làm màu nhận diện. Mỗi vùng có ánh sáng, thời tiết và vật liệu riêng. Dành tương phản mạnh nhất cho chủ thể và tín hiệu cần phản ứng.
+- Toàn game theo [tông lạnh, cô tịch, tương phản cao](../assets/imagegen/mau/bang-mau.md#đã-chốt). Trong nền đó, ngọc sáng, kem ngà và vàng ấm là màu nhận diện. Mỗi vùng có ánh sáng, thời tiết và vật liệu riêng. Dành tương phản mạnh nhất cho chủ thể và tín hiệu cần phản ứng.
 - Kiểm theo thứ tự người chơi cần thấy khi giao tranh. Trước hết là bản thân và vùng nguy hiểm, tiếp đến là mục tiêu, điểm trúng và trạng thái, cuối cùng mới đến cảnh vật và hạt trang trí.
 
 ## 2. Nhân vật, NPC, quái và boss
 
 | Nhóm | Yêu cầu nhìn thấy khi chơi |
 |---|---|
-| Nam, nữ mặc định | Dáng rõ ở chiều cao 90 px, thân 5,5–6 đầu. Vũ khí tám hệ khớp tay qua mọi tư thế. Tóc, đai, tà áo và bóng chân theo đúng hướng di chuyển. |
+| Nam, nữ mặc định | Dáng rõ ở chiều cao 90 px, thân 3,5 đầu theo [bản vẽ mới 29/12](../handoff/2026-12-29/ve-lai-nhan-vat.md). Vũ khí tám hệ khớp tay qua mọi tư thế. Tóc, đai, tà áo và bóng chân theo đúng hướng di chuyển. |
 | 12 Đạo Ảnh | Mỗi người có đường nét cơ thể, cách đứng, nhịp ra đòn và vũ khí riêng theo truyện. Nhìn bóng đen vẫn phân biệt được các dáng chính. |
 | NPC có tên | Giữ đúng khuôn mặt, màu áo và phụ kiện giữa tranh thoại, chân dung và nhân vật trên bản đồ. Có phản ứng khi bắt đầu và kết thúc đối thoại. |
 | Quần chúng | Dùng cử chỉ theo nghề, thay đổi thời điểm bắt đầu và khoảng nghỉ. Tránh cả hàng cùng cúi đầu hoặc cùng nhún người. |
@@ -28,7 +28,7 @@ Mỗi vùng chọn một chuyển động chính, chẳng hạn mây luồn qua 
 
 ## 4. Kỹ năng và hiệu ứng
 
-Mỗi chiêu có một hình chủ đạo dùng xuyên suốt từ icon, dáng lấy đà, đường bay tới dấu trúng. Phân biệt công, thủ, hồi phục và khống chế bằng hình dạng lẫn chuyển động. Màu là tín hiệu bổ sung.
+Mỗi chiêu có một hình chủ đạo dùng xuyên suốt từ icon, dáng lấy đà, đường bay tới dấu trúng. Phân biệt công, thủ, hồi phục và khống chế bằng hình dạng lẫn chuyển động. Màu là tín hiệu bổ sung. Mỗi chiêu có lớp khói tối nằm dưới nhân vật và lõi sáng nằm trên, theo [mức đã chốt](../assets/imagegen/mau/bang-mau.md#đã-chốt). Vòng vận công dưới chân không dùng màu đỏ, để dành cho báo đòn của boss.
 
 | Loại | Cách thể hiện |
 |---|---|
@@ -44,6 +44,8 @@ Tách lớp dưới chân, sau thân, trước tay, va chạm và hạt tàn. V�
 ## 5. Chuyển động có lực
 
 Dùng [nhịp và số khung mẫu](nhan-vat-v4.md#nhịp-gif-thử-nghiệm). Đứng có nhịp thở nhỏ. Khi đi, hông chuyển trọng tâm qua chân trụ, tay đánh đối pha, tóc và vải theo sau rồi trở về. Khi đổi hướng, dừng hoặc ngắt chiêu, giữ điểm neo chân và nối từ tư thế hiện tại. Tránh kéo giãn cả hình để giả chuyển động.
+
+Đòn thường dài 420 ms, chủ dự án chốt ngày 29/12/2026, [chia ba pha theo từng vũ khí](../assets/imagegen/mau/README.md#ra-đòn-và-vận-công). Nhịp dài hơn dành cho chiêu.
 
 ### Ví dụ thử một đòn nặng 480 ms
 
