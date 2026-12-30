@@ -171,3 +171,5 @@ Ngày 30/12/2026, chủ dự án nhắn "Tôi muốn fix xong và merge vào mai
 
 - `assets/imagegen/mau/khung-xuong/*.png` · 30/12/2026 · "OK đưa ảnh khung xương que lên repo luôn đi"
 - `assets/imagegen/mau/khung-xuong/*.gif` · 30/12/2026 · "OK đưa ảnh khung xương que lên repo luôn đi"
+
+Ngày 30/12/2026, chủ dự án nhắn "Tôi muốn thay V3 luôn để các issues sau fix theo V4 luôn". V4 là đồ họa chính thức của game từ đây. Câu này không nêu bộ hình nào, nên không ghi thành dòng duyệt: hình nào vào gói phát hành vẫn chờ chủ dự án duyệt bộ đó.
