@@ -1,5 +1,7 @@
 # Prompts & Đặc tả kỹ thuật (Game Tiên Hiệp 2.5D)
 
+> **Chỉ để tham khảo.** Hướng vẽ theo [AGENTS.md](../../AGENTS.md#cách-vẽ-nhân-vật-và-trang-bị); chỗ nào khác nhau thì theo `AGENTS.md`.
+
 ## 1. Prompt mở rộng hệ thống trang bị (12 ô)
 ```text
 Mở rộng hệ thống trang bị (Equipment) và cấu trúc asset cho nhân vật tiên hiệp 2.5D theo chuẩn sau:
