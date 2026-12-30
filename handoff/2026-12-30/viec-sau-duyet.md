@@ -58,6 +58,8 @@ Redraw this one weapon standing straight vertical, entire weapon visible. Clean 
 Transparent background, wide margin. No hands, person, glow, particles or text.
 ```
 
+**Dáng đứng của mỗi hệ thở theo nhịp mới** trong [N2](#n2-thở-cả-người-mẫu-nam-cầm-kiếm), chủ dự án chọn ngày 30/12/2026: năm dáng, thời gian theo `b7-nhip-1/khung-tho.csv`, gồm hai thân thở ra vẽ riêng. Đao bổ sung hai thân thở ra trong cùng đợt.
+
 | Hệ | Vẽ thêm thân | Lưu ý |
 |---|---|---|
 | Quạt, Bút | Đứng, đòn 5, vận công. Chạy dùng lại nếu nắm tay khớp | Quạt nắm ngay chốt, trước ngực. Bút dài 0,69 người, ngòi chúc xuống ra trước |
@@ -180,11 +182,15 @@ Prompt hình rời, ảnh 1 là `fields/moc/tuyet-boss.png`, chỉ để theo n�
 - [ ] [Studio review](../../AGENTS.md#studio-game-review-đồ-họa) câu 6, 7, 8, 11 đạt ở 1280×720, 390×844, 844×390.
 - [ ] Giao GIF 800×450: đi từ Trạm gác, qua Cầu đá, lên Vách ngắm. Kèm một ảnh toàn mảng và ba ảnh cỡ thật, mỗi vòng hoặc bờ sông một ảnh.
 
-### G2: phần còn lại, chờ G1 được chủ dự án duyệt
+### G2: phần còn lại
+
+**Chủ dự án duyệt G1 ngày 30/12/2026:** "duyệt map". Mẫu là [`30-map-mau-7/`](../../assets/imagegen/hieu-ung/ban-thu/30-map-mau-7/toan.jpg). Vị trí lấy từ `bo-cuc.json` trong thư mục đó, vì Giếng và Hang nhỏ đã dời. Lưu ở `30-map-san-1/`, không ghi đè bản mẫu.
+
+Làm theo ba lượt, mỗi lượt giao Claude kiểm rồi mới sang lượt sau: nền 31 mảnh, rồi 29 địa điểm và hai cổng, rồi [quái G3](#g3-quái-của-map-mẫu). Nền dùng lại cách vẽ và script của bản mẫu, mép phải khớp với chín mảnh đã duyệt.
 
 31 mảnh còn lại, nền vòng 1, 29 địa điểm còn lại, hai cổng. Băng Tuyền Bí Cảnh chỉ lộ ra trong Hồn Triều, nên cửa hang ngày thường **bị băng bịt kín**.
 
-### G3: quái của map mẫu, chờ G1
+### G3: quái của map mẫu
 
 Năm loài đều có trong game hoặc truyện, không thêm loài mới: Linh Thỏ (bầy), Linh Hồ (rình), Tuyết Lang (cận chiến), Sương Ưng non (bắn xa), Băng Giáp Tê non (giáp dày). Hai con băng dùng hình có sẵn, còn ba con phải vẽ.
 
@@ -239,7 +245,7 @@ Một thân hỏng thì sửa riêng thân đó và đính kèm cả dáng liề
 
 Hai lượt vẫn nhấp nháy thì dừng, giữ nhịp thở cũ và ghi rõ chỗ hỏng.
 
-Xong thì giao Claude kiểm, rồi chủ dự án chọn bản cũ hay mới từ GIF. **Chưa chọn thì không ghi đè** `b7-nhan-vat-4/`, `b7-dao-2/`, và chưa áp cho nữ hay sáu hệ còn lại.
+**Đã chốt ngày 30/12/2026:** chủ dự án chọn nhịp thở mới. Từ nay nam đứng theo `b7-nhip-1/khung-tho.csv`, và áp cho các hệ ở [A2](#a2-sáu-hệ-còn-lại). Nữ chưa làm. Vẫn không ghi đè `b7-nhan-vat-4/`, `b7-dao-2/`, và chưa phải lệnh "merge V4".
 
 ## Việc O: Bách Mạch Quy Nguyên là chiêu hồi máu đồng đội, [#110](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/110)
 
@@ -287,7 +293,7 @@ Theo [luật dàn dựng và năm nhịp](lich-su/332-tuyet-ky-wow.md#luật-dà
 | 1 | Thương | Rồng cuộn rồi duỗi, dùng đủ `rong-1` đến `rong-5` | Rồng há miệng, mũi thương xuyên ngực boss | Rãnh dài, vảy tím rơi |
 | 2 | Cung | Cung lớn kéo căng cùng nhịp tay người | Tên xuyên màn hình, **0,2 giây sau** đường tên mới nổ và boss mới giật | Rãnh gió, mây khép lại |
 | 2 | Quạt | Hồ lan ra, trăng hiện, dây đàn căng từng sợi | Quạt khép, các dây đứt cùng lúc, sóng âm chạy theo mặt nước tới boss | Cánh hoa bay lên, hồ rút |
-| 2 | Bút | Nét mực dựng núi và tám cổng, xích căng dần | Tám cổng đóng sập cùng lúc, đổi `cong-mo` sang `cong-dong`. Cảnh thành đen trắng 0,2 giây | Mực loang rồi khô, xích rơi |
+| 2, sau khi chủ dự án chọn ở [việc Q](#việc-q-thử-nét-thuỷ-mặc-trên-bút-và-thương-110) | Bút | Nét mực dựng núi và tám cổng, xích căng dần | Tám cổng đóng sập cùng lúc, đổi `cong-mo` sang `cong-dong`. Cảnh thành đen trắng 0,2 giây | Mực loang rồi khô, xích rơi |
 | 3 | Trượng | Chờ việc O đạt, theo mục chuyển động của việc O | Không đánh ai, không đứng hình, không rung | Cỏ và hoa mọc |
 
 Mỗi chiêu độc lập: mỗi đợt chia tối đa ba agent, mỗi agent chỉ ghi vào thư mục của chiêu đó. **Xong đợt 1 thì giao Claude kiểm** rồi mới làm đợt 2.
@@ -303,6 +309,71 @@ Nhớ sửa hai chỗ đã ghi từ trước: mép chém của Đao còn gợn, 
 - [ ] Nộp một ảnh năm nhịp cho mỗi chiêu, hai hướng.
 
 Không ghi đè `30-tuyet-ky-1/` đến `30-tuyet-ky-7/`.
+
+## Việc Q: thử nét thuỷ mặc trên Bút và Thương, [#110](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/110)
+
+Chủ dự án chốt ngày 30/12/2026: "ok theo đề xuất". Đề xuất là dùng mực làm **chất liệu** cho nét chém, khói và lúc tan chiêu. Hướng tám tuyệt kỹ đã duyệt vẫn giữ. Việc này chỉ thử **hai ảnh tĩnh**, chưa làm chuyển động, chưa áp cho hệ khác.
+
+Vì sao: Kiếm, Đao, Quyền, Cung, Thương đang dùng chung một chùm tia thẳng, chỉ khác màu. Núi của Bút trông như pha lê, cổng như gỗ chạm, dù prompt cũ đã ghi "ink wash". Lần này phải tả bằng số nét cọ, và bỏ các từ gợi chi tiết như facets, hinges, tiles.
+
+Lưu ở `assets/imagegen/hieu-ung/ban-thu/30-muc-1/`, `but/` và `thuong/`. Chép lớp hình từ `30-tuyet-ky-9/`. Bố cục mốc là `dinh-but.jpg` và `dinh-thuong.jpg` trong đó.
+
+| Chiêu | Giữ nguyên | Đổi |
+|---|---|---|
+| Bút, mực hoàn toàn | Người, boss, vòng đỏ, ổ khóa, xích, `vet-muc.png`, vị trí và cỡ tám cổng | Vẽ lại núi và cổng bằng nét cọ. Chân núi, chân cổng loang vào nền, không có mép cắt |
+| Thương, mực là phụ | Người, rồng, rãnh đất, boss, vòng đỏ | Bỏ hết tia thẳng. Thay bằng một nét cọ khô dài chạy theo thân rồng, nằm **sau** rồng, và năm đến bảy vệt mực văng tới trước từ mũi thương, dài ngắn khác nhau |
+
+### Luật màu và nét
+
+- Tỉ lệ khởi điểm, tính trên phần hiệu ứng: Bút khoảng 80% mực, còn lại là tím và lõi sáng. Riêng các lớp mực của Thương khoảng 60% mực, 30% tím, 10% lõi sáng. Đây là số để thử, đẹp hơn ở tỉ lệ khác thì ghi lại tỉ lệ đó.
+- Mực `#16161C`. Mỗi nét có mép sáng tím nhạt nằm **trong** hình, để không chìm vào nền tối.
+- Đầu nét đặc và ướt, đuôi xơ thành sợi khô. Khói tối có mép loang, không phải mép mờ đều.
+- Không dấu triện đỏ, vì đỏ là màu báo đòn của boss. Không chữ đọc được, không vòng tròn, không đốm sao.
+
+### Prompt
+
+Núi, ảnh 1 là `but/vet-muc.png`:
+
+```text
+Image 1 = the ink to match: same black-indigo body, same dry-brush lilac edge.
+Paint ONE group of three steep mountain peaks in traditional Chinese ink wash, as if painted in a few seconds: each peak is only 4 to 6 broad brush strokes. Wet black-indigo ink pooled along one side of each ridge, streaky dry brush (fei bai) on the other side, large areas left empty. The foot of the mountains bleeds and fades into nothing with soft irregular ink blooms.
+A thin pale lilac light along the inside of the top edges only. Flat painted ink, not rock, not crystal, no 3D shading, no texture detail.
+Isolated, fully transparent background, wide margin. No sky, ground, trees, buildings, people, seal, circle or text.
+```
+
+Cổng đóng, ảnh 1 là `but/vet-muc.png`, ảnh 2 là `but/cong-dong.png`:
+
+```text
+Image 1 = the ink to match. Image 2 = shape and camera angle only: keep the tall gate silhouette, curved roof and closed double door, ignore its material and carving.
+Paint this gate with about 15 bold calligraphy brush strokes: two thick vertical strokes for the pillars, three or four sweeping strokes with flicked-up ends for the roof, a dark wet wash for the two doors with one bright vertical gap between them, two simple ring handles. Dry-brush streaks at the ends of the strokes, ink dripping and bleeding away at the base.
+Heavy and imposing, readable as a gate when very small. Thin pale lilac light inside the upper edges. No wood grain, carving, metal plates, individual roof tiles or 3D shading.
+Isolated, fully transparent background, wide margin. No mountain, ground, chain, lock, person, seal, circle or text.
+```
+
+Cổng mở: sửa từ ảnh cổng đóng vừa vẽ, cùng nét, hai cánh hé, trong khe là ánh tím. Chỉ làm khi cổng đóng đã đạt, để dành cho chuyển động.
+
+Hai lớp mực của Thương, ảnh 1 là `but/vet-muc.png`, mỗi lớp một lượt:
+
+```text
+Image 1 = the ink to match, slightly more vivid violet.
+Layer A: ONE very long calligraphy brush stroke sweeping from the upper left down to the right in a single S curve, thick and wet at the right end, breaking into long dry-brush streaks toward the left. Fast, one breath, one direction.
+Layer B: a burst of 5 to 7 separate ink splashes thrown forward to the RIGHT from one point at the left edge, very uneven lengths and thickness, slightly curved, each with a wet round head and a torn dry tail, plus about ten small elongated droplets flying the same way.
+Black-indigo ink body, violet in the thinner parts, a thin bright core only near the origin.
+Isolated, fully transparent background, wide margin. No straight light rays, radial lines, dragon, spear, person, ground, smoke, circle or text.
+```
+
+### Tiêu chí
+
+- [ ] Mỗi chiêu nộp ảnh 1280×720 và 390×844, hai hướng, trên nền tuyết và nham. Thêm `so.jpg`: bản 9 và bản mực cạnh nhau, cùng cỡ.
+- [ ] Bút: che tên vẫn nhận ra tám cổng, núi và cổng nhìn là nét cọ chứ không phải đá, gỗ. Cổng vẫn cao 1,6 lần người.
+- [ ] Thương: không còn tia thẳng nào. Rồng vẫn là vật nổi nhất, mực không cắt ngang mặt rồng.
+- [ ] Mặt người, mặt boss, vòng đỏ và thanh chiêu không bị che. Đổi sang đen trắng vẫn tách được mực khỏi nền tối.
+- [ ] Thu còn 640×360 vẫn thấy đầu nét đặc, đuôi nét xơ.
+- [ ] Người, rồng, boss, ổ khóa, xích giống bản 9 từng byte. Ghi prompt đã dùng vào `prompt.txt`.
+
+**Đã chốt ngày 30/12/2026:** Thương dùng nét mực. Bút chờ sửa màu cổng rồi mới hỏi.
+
+Mỗi lớp vẽ lại tối đa hai lượt. Claude kiểm xong thì đưa chủ dự án chọn bản cũ hay bản mực cho **từng chiêu**. Chưa có câu trả lời thì chưa làm chuyển động của Bút và chưa đưa mực vào hệ khác.
 
 ## Đã dừng
 
