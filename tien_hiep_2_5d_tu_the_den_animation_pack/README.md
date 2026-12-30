@@ -1,5 +1,7 @@
 # Bộ Asset Tham Chiếu Game Tiên Hiệp 2.5D (Tư thế → Animation)
 
+> **Chỉ để tham khảo.** Hướng vẽ theo [AGENTS.md](../AGENTS.md#cách-vẽ-nhân-vật-và-trang-bị); chỗ nào khác nhau thì theo `AGENTS.md`.
+
 Gói này tổng hợp toàn bộ ảnh sheet sạch (21 ảnh PNG, đã loại bỏ 3 bản nháp cũ lỗi của Trượng/Quạt/Thương) cùng file cấu hình và prompt kỹ thuật.
 
 ## Cấu trúc thư mục
