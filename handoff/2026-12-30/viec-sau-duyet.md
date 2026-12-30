@@ -1,0 +1,257 @@
+# Việc vẽ sau khi chủ dự án duyệt bảy món · 30/12/2026
+
+Đây là danh sách việc, không phải bản bàn giao. Bàn giao kế tiếp cho Codex lấy việc từ đây, kèm link tới mục tương ứng. Trạng thái xem ở [bảng việc](../README.md#việc-và-trạng-thái).
+
+Chủ dự án nhắn: "duyệt luôn bảy món còn lại theo đề xuất". Danh sách tệp được duyệt nằm trong [duyet.md](../duyet.md). Đây **chưa phải** lệnh "merge V4": không thay bộ đang dùng, không đưa hình lên repo.
+
+## Mẫu đã chốt
+
+| Phần | Dùng từ nay |
+|---|---|
+| Người | [B7 lần 4](../../assets/imagegen/sheets/characters/ban-thu/b7-nhan-vat-4/chuan.png): 3,5 đầu (3,3–3,7), một góc chéo ba phần tư cho mọi hướng. Cách ghép theo [bản vẽ mới](../2026-12-29/ve-lai-nhan-vat.md#cách-giữ-nhất-quán) |
+| Cỡ trên màn hình | Người cao **24%** màn hình. Bản chạy thử kế tiếp để cỡ này làm mặc định, không cần thêm `?24` |
+| Vũ khí | Bảy món trong [`roi/`](../../assets/imagegen/sheets/characters/ban-thu/b7-vu-khi-story-2/so-90.png), cỡ theo cột `L` của `so-90.py`. Thương dùng **cây trơn** `han-thiet-thuong-linh.png`; cây hoa băng để dành cho cấp cao hơn |
+| Icon | Món trùng lấy bộ 32, xem [việc C](#việc-c-icon-57) |
+| Bản đồ | Bố cục bốn làng, bốn bãi săn, 12 vật mốc trong `30-bai-san-2` |
+| Boss, hồn thú | 12 hình `chibi-30-3/roi/`, chỉ là mẫu phong cách, chưa gán cho nhân vật nào trong truyện |
+| Túi đồ | Cách thay đồ trong `30-bai-san-2` |
+
+## Thứ tự
+
+Theo [danh sách đồ họa còn thiếu](do-hoa-con-thieu.md#thứ-tự-giao), là nơi duy nhất ghi thứ tự.
+
+VFX đợt 2 đến 4 của [#110](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/110) chạy xen kẽ, không chờ các việc này.
+
+## Việc A: vũ khí trong tay người mới, [#58](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/58), [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62), [#99](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/99)
+
+### A1: Đao, làm mẫu
+
+Lưu ở `assets/imagegen/sheets/characters/ban-thu/b7-dao-1/`. Đứng, chạy, trúng đòn và ngồi thiền **dùng lại thân B7**, vì Đao cũng nắm một tay như Kiếm: chỉ thay hình vũ khí tại điểm nắm trong `khung.csv`. Vẽ thêm bảy thân:
+
+| Dáng | Số | Theo mẫu |
+|---|---:|---|
+| Đứng nghỉ, sống đao tựa vai phải | 1 | [`cam-dao.png`](../../assets/imagegen/mau/README.md#thế-cầm-vũ-khí) |
+| Đòn bổ hai tay, 150/75/195 ms | 5 | [`don-dao.png`](../../assets/imagegen/mau/README.md#ra-đòn-và-vận-công), hàng phải, khung 0 đến 4. Khung 5 là hình đứng đã có |
+| Vận công, hai tay chống đao trước mặt | 1 | `van-cong.png` |
+
+Khung xương chỉ để xem nhịp và hướng tay, **không** theo tỉ lệ người của nó. Ảnh đính kèm: 1 là `b7-nhan-vat-4/chuan.png`, 2 là `b7-nhan-vat-4/chem.png`, 3 là khung xương. Dùng [prompt B](../2026-12-29/ve-lai-nhan-vat.md#prompt), thay `[POSES]` của sheet đòn:
+
+```text
+1 both fists rising beside the head, weight on the back leg. 2 both fists high above and behind the head, back arched, front heel lifted: the strongest wind-up. 3 heavy two-handed chop has just landed, long front step, hips low, both fists forward at knee height. 4 same feet, body still low, fists pulled back to belt height. 5 front knee straightening, right fist returning beside the hip, left hand letting go. Both fists always close together on one straight handle line in poses 1 to 4.
+```
+
+**Đạt khi:**
+
+- [ ] Đặt cạnh bảng 16 dáng B7, nhận ra ngay cùng một người. Đầu cùng cỡ, thân lệch tối đa 3%.
+- [ ] Đao dài như nhau ở mọi dáng. Cán đi xuyên lòng tay, ngón ôm vòng. Khi chạy và đánh, cạnh sắc quay xuống đất.
+- [ ] Vác vai: sống đao tựa vai, không cắt vào cổ, mặt hay tóc.
+- [ ] Tô đen vẫn phân biệt được đòn Đao với đòn Kiếm.
+- [ ] GIF đứng, chạy, đánh, đổi từ đứng sang đánh rồi về đứng, tốc độ thật và ¼, ở cỡ 24%, hai hướng.
+
+### A2: sáu hệ còn lại
+
+Chỉ làm khi A1 đạt. **Trượng và Bút chưa có hình theo nét B7** vì không nằm trong bảy món vừa duyệt, nên vẽ hai món này trước. Ảnh 1 là hình cũ đã duyệt `v4-vu-khi-4/truong/truong.png` hoặc `v4-vu-khi-4/but/but.png` để giữ kiểu dáng. Ảnh 2 là `b7-vu-khi-story-2/so-90.png` để theo nét:
+
+```text
+Image 1 = the approved design: keep its shape, parts, materials and colors. Image 2 = line and finish reference only.
+Redraw this one weapon standing straight vertical, entire weapon visible. Clean dark indigo outline #292536, clear vivid color shapes, two or three shading steps, bold silhouette that reads at 90 px. No new ornaments.
+Transparent background, wide margin. No hands, person, glow, particles or text.
+```
+
+| Hệ | Vẽ thêm thân | Lưu ý |
+|---|---|---|
+| Quạt, Bút | Đứng, đòn 5, vận công. Chạy dùng lại nếu nắm tay khớp | Quạt nắm ngay chốt, trước ngực. Bút dài 0,69 người, ngòi chúc xuống ra trước |
+| Thương, Trượng | Đứng, chạy 6, đòn 5, vận công | Hai tay, cán dài hơn người nên phải có thế chạy riêng |
+| Cung | Đứng, chạy 6, đòn 5, vận công | Tay **trái** cầm cung. Kéo dây tới má, mở ngón đúng lúc tên rời dây. Thay khung kéo cung thử, đang rách viền cổ áo |
+| Quyền | Đứng, chạy 6, đòn 5, vận công | Không có vũ khí, hai nắm tay phải rõ |
+
+Linh khí của từng món là lớp riêng sau và trước vũ khí, không vẽ dính vào hình. Lưu mỗi hệ một thư mục `b7-<hệ>-1/`.
+
+## Việc B: năm hình chibi sai và 12 NPC, [#106](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/106)
+
+Lưu ở `assets/imagegen/sheets/characters/ban-thu/chibi-30-4/roi/`, giữ tên tệp của `chibi-30-1/roi/`. Lỗi từng hình và tiêu chí nằm trong issue. 12 NPC là các tệp `npc-*.png`: vẽ lại theo tỉ lệ 3,3–3,7 đầu, giữ nghề, tuổi, áo và đồ cầm tay. Ông lão còng lưng thì đo tỉ lệ khi duỗi thẳng.
+
+Ảnh 1 là hình cũ của người đó. Ảnh 2 là `b7-nhan-vat-4/chuan.png`:
+
+```text
+Image 1 = the character to keep: same person, age, job, costume, colors and hand-held item. Image 2 = proportion, line weight and finish reference only, do NOT copy this person's face, hair or robe.
+Redraw the character of image 1 as a full-body 2D game character exactly 3.5 heads tall, three-quarter front view facing SCREEN RIGHT, both eyes visible, natural relaxed standing pose with weight on one leg. Slightly large hands, all fingers and both feet visible.
+Clean dark indigo outline #292536, clear vivid color shapes, two or three soft shading steps, warm light from upper left. Not pixel art, not a 3D render.
+Transparent background, wide margin. No ground, shadow, aura or text.
+```
+
+Sa Hạt và Cốt Ma là quái nên không theo tỉ lệ này, chỉ vẽ lại cho đủ chân, đủ tay. Nộp thêm một ảnh xếp cả nhóm cạnh B7 ở cỡ trong game.
+
+## Việc C: icon, [#57](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/57)
+
+Lưu ở `assets/imagegen/hieu-ung/ban-thu/30-icon-2/`, gộp hai bộ thành một.
+
+1. **Script:** năm món trùng lấy bộ 32 là Thế Mệnh Phù, Tu Di Giới, Hàn Thiết Thương, Ước Thú Hoàn và Thanh Hà Tiểu Lô. Các món còn lại lấy từ cả hai bộ. Mọi icon chung một kiểu nền: hiện bộ 32 nền trong, bộ 24 nền tối, đặt cạnh nhau bị lệch.
+2. **Hàn Thiết Thương vẽ từ cây đã chọn:** cả hai icon cũ đều có mũi nhiều cạnh, không giống cây thương trơn. Dùng script xoay `han-thiet-thuong-linh.png` 45° và đặt vào khung. Mũi thương phải đủ to để đọc được ở 40 px.
+3. **ImageGen, ba đôi cánh:** 09 Cánh ngọc và 17 Bạch Vũ gần như giống nhau, 22 Thủy Mặc chìm vào nền tối.
+
+| Cánh | Sửa |
+|---|---|
+| 09 Cánh ngọc | Lông thành **phiến ngọc lục trong**, gân vàng, ít phiến và to |
+| 17 Bạch Vũ | Giữ lông trắng, thu gọn thành cánh **cụp xuống**, bỏ ngọc và tua vàng |
+| 22 Thủy Mặc | Giữ nét mực loang, thêm viền sáng lam nhạt ngoài mảng đen, bỏ mảnh mây rời |
+
+**Đạt khi:** ở 40 px, trên nền sáng và tối, che tên vẫn phân biệt được mọi món. Túi đồ và vũ khí cầm tay cùng một hình thương.
+
+## Việc D: vẽ nét phần ngoài của bốn làng, [#56](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/56)
+
+Làm **Sương Khẩu trước**, Claude kiểm đạt rồi mới làm Chiêu Kinh, Thiên Phong Sơn và Huyết Nham Hiệp. Chủ dự án chốt ngày 30/12/2026: "đồng ý đóng 22 việc cũ, vẽ làng Sương Khẩu trước". Lưu ở `assets/imagegen/hieu-ung/ban-thu/30-lang-net-1/suong-khau/`.
+
+Riêng Sương Khẩu: nguồn là `30-bai-san-2/scene/3.webp`, 4992 × 2835, bằng ba lần khung 1664 × 945. Ảnh to nhưng **chỉ quảng trường là nét thật** (x 560–1120, y 300–618 theo khung), phần ngoài là ảnh nhỏ phóng lên. Vẽ xong mỗi ô thì đưa về 1680 × 954 rồi ghép theo [`ghep.cjs`](../../assets/imagegen/hieu-ung/ban-thu/30-hud-rong-2/net/ghep.cjs). Lớp che `scene/dao.webp` cắt lại từ tranh mới. Màu tuyết và nét phải nối được với mảng map thử G1.
+
+Cách làm, prompt và tiêu chí theo [bản 321](lich-su/321-net-ba-vung.md#việc-cần-làm-vẽ-nét-một-mảng-cho-mỗi-vùng), khác hai điểm:
+
+- Cắt lưới 4 × 4 theo khung 1664 × 945, mỗi ô 560 × 318, ô kề nhau chồng ít nhất 100 px gốc. Mảng trung tâm đã nét thì giữ, ô nào nằm trọn trong đó thì bỏ qua.
+- Vẽ lần lượt từ trung tâm ra ngoài. Ảnh cắt của ô sau lấy từ nền **đã ghép** các ô trước, để mép khớp nhau.
+
+Mặt đất lặp thì không chép dấu có sẵn: đá, cỏ, nước ở ô nào vẽ theo tranh của ô đó. Xong một làng thì ghép lại lớp che và cho người đi hết các mốc như bản 321.
+
+## Việc E: nhân vật story, [bảng theo mã](../2026-12-29/nhan-vat-theo-ma.md)
+
+Chờ việc B đạt. Vẽ **hình đứng của bốn nhân vật chính** trước: Tần Mặc, Lạc Thanh Y, Hạ Hầu Liệt, Tiêu Chiêu Nguyệt. Lưu ở `b7-story-1/`. Lấy cỡ đầu, nét và cách ghép của B7; mặt, tóc, áo, màu, tuổi và vóc dáng theo hồ sơ từng người. Bốn người đứng cạnh nhau tô đen vẫn phân biệt được. Chủ dự án xem bốn người này rồi mới vẽ những người còn lại.
+
+## Việc F: áo có phom riêng và cánh biết vỗ
+
+Chờ việc A2 đạt. Hai áo trong túi đồ mới chỉ khác màu. Áo mới phải vẽ lại thân ở **mọi dáng**, nên chỉ làm một áo mẫu trước. Cánh có ba dáng: khép, ngang, vỗ xuống. Phom áo do chủ dự án chọn từ ảnh phác, chưa tự vẽ đủ bộ.
+
+## Việc G: map mẫu bãi săn Sương Khẩu, [#111](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/111)
+
+Chủ dự án chốt ngày 30/12/2026: "đồng ý, làm Sương Khẩu làm map mẫu trước". Bãi săn 8192×5120, làng giữ 5104×2900. Lý do và con số ở [tư vấn map](../../docs/map-rong.md). Vị trí mọi thứ lấy từ [`bo-cuc.json`](../../assets/imagegen/hieu-ung/ban-thu/30-map-rong/bo-cuc.json), xem bằng [sơ đồ](../../assets/imagegen/hieu-ung/ban-thu/30-map-rong/so-do-suong-khau.png). Hình và game dùng chung tệp này, nên không tự dời điểm; cần dời thì ghi vào bản bàn giao.
+
+Bãi Tuyết Nguyên cũ là một mặt tuyết trơn lặp đều nên nhìn trống. Map mới phải có rừng, sông, đường mòn và chỗ cao thấp.
+
+### G1: mảng thử 3072×3072, làm trước
+
+Khung x 3072–6144, y 0–3072. Mảng này có đủ thứ khó: Cầu đá, sông băng, ranh giới vòng 2 và vòng 3, Vách ngắm Hàn Khẩu, Trạm gác Thương Tông, Bẫy gấu cũ, ba điểm nhỏ và sáu bãi quái. Lưu ở `assets/imagegen/hieu-ung/ban-thu/30-map-mau-1/`.
+
+| Phần | Cần vẽ |
+|---|---|
+| Mặt đất | Một tranh nền liền: tuyết trắng, đường đất nâu có mép rõ, sông băng nằm giữa hai bờ đá sẫm, nền rừng thông. Cách vẽ ở bước 1 |
+| Cây và đá | Ba cây thông đen (cao 1,5; 2,2; 3 lần người), hai cụm thông, hai tảng đá, một vách đá dài ghép nối được |
+| Đồ nhỏ | Tám món: gốc cây, khúc gỗ, bụi khô, cọc mốc đường, xương thú, tảng băng, dấu chân, đống tuyết |
+| Địa điểm | Cầu đá, Vách ngắm, Trạm gác, Bẫy gấu, Hang nhỏ, Giếng đóng băng, Dấu chân lớn |
+
+Cách ghép:
+
+1. **Vẽ mặt đất như một bức tranh, không trộn vân nền bằng script** (lần 1 trộn năm vân nên nhòe, sông lẫn vào đất):
+   1. Script vẽ `khoi.png` 1024×1024 từ `bo-cuc.json`, bốn màu phẳng: tuyết, đường mòn, sông, dải đá hai bờ. Đường mòn rộng 200–260 px ở cỡ thật.
+   2. ImageGen vẽ `tong.png` từ `khoi.png`, theo prompt tranh tổng dưới đây.
+   3. Cắt `tong.png` thành 3×3 ô chồng nhau, vẽ nét từng ô từ giữa ra ngoài, ô sau cắt từ nền **đã ghép** các ô trước. Ghép theo [`ghep.cjs`](../../assets/imagegen/hieu-ung/ban-thu/30-hud-rong-2/net/ghep.cjs).
+   4. Xuất **chín mảnh 1024×1024**, mép khớp nhau.
+2. Vẽ sông và đường mòn trước, rồi mới đặt cây. Đường mòn nối cổng, cầu, các địa điểm. Rừng dày dần khi xa đường.
+3. Cây, đá, địa điểm là hình rời, có điểm chân để xếp lớp trước sau. Không vẽ dính vào nền.
+4. Mỗi bãi quái chừa khoảng trống ít nhất 700×500. Cầu và lối hẹp rộng ít nhất sáu người.
+5. Ba vòng khác nhau về màu: vòng 1 sáng ấm, vòng 2 xanh thông sẫm, vòng 3 lam lạnh.
+6. Đặt thử quái bằng hai hình có sẵn `30-bai-san-2/beast/quai-tuyet-lang.png` và `quai-bang-giap-te.png`, năm đến bảy con mỗi bãi, mỗi bãi một con to 1,3 lần. Chưa vẽ quái mới.
+
+Prompt tranh tổng, ảnh 1 là `khoi.png`, ảnh 2 là `30-bai-san-2/scene/3.webp` thu còn 1664 px:
+
+```text
+Image 1 = the exact layout: keep every trail, river bend and open area in the same place. Image 2 = the approved painting style, palette and level of detail to match.
+Paint image 1 as the GROUND of a snowy xianxia wilderness seen from the same high three-quarter angle as image 2. Clean pale snow with small drifts and scattered pebbles. Worn grey-brown dirt trails with clear irregular edges where snow ends and earth begins. The river is flat blue-green ice with white cracks, sunk below two continuous banks of dark slate rocks capped with snow, so it can never be mistaken for ground. Darker needle-strewn earth patches where the forest will stand. North of the river colder and bluer, south of it neutral.
+Crisp edges, varied brush direction. No long parallel streaks, no wind lines, no fog, no blur, no soft color blending between surfaces.
+Ground only: no trees, bridge, buildings, animals, people or text. Fill the whole square.
+```
+
+Prompt vẽ nét từng ô, ảnh 1 là ô cắt phóng lên, ảnh 2 là vùng quảng trường cắt ở cỡ thật từ `scene/3.webp`:
+
+```text
+Image 1 = the area to repaint: keep its composition, every edge and all colors exactly, up to the image border. Image 2 = target sharpness and brush detail.
+Repaint image 1 at full detail: individual pebbles, cracked frozen earth, crisp snow edges, separate rocks. No new objects, no streaks, no blur.
+```
+
+Prompt hình rời, ảnh 1 là `fields/moc/tuyet-boss.png`, chỉ để theo nét và ánh sáng:
+
+> Image 1 is only the style reference: brushwork, snow, outline, light from the upper left. One single isolated game map prop, [PROP], seen from the same three-quarter overhead angle, standing on a small irregular snow base that fades out. Bold readable silhouette, painted detail, no glow. Fully transparent background, nothing cropped. No people, animals, text or ground plane.
+
+`[PROP]` cho địa điểm: `a wide ancient stone bridge crossing from the lower left to the upper right, worn carved railings, icicles, open walkway broad enough for six people side by side` · `a high rock lookout ledge with a weathered timber railing and one tattered signal banner` · `a small spear-sect border outpost: timber watchtower, palisade corner, spear rack, plain blue banner without symbols` · `an old rusted bear trap site with claw-scarred logs and torn rope` · `a low cave mouth in snowy rock with icicles` · `a frozen stone well with a broken bucket` · `a line of giant wolf-like footprints pressed into deep snow, flat ground decal`
+
+**Đạt khi:**
+
+- [ ] Thu ảnh cả mảng còn 600 px vẫn thấy rõ sông, cầu, rừng và đường. Nhìn một màn hình bất kỳ là biết đang ở vòng nào.
+- [ ] Không thấy họa tiết lặp hay mép giữa chín mảnh. Đặt nền trơn chưa có cây cạnh `scene/3.webp` thì nhìn như cùng một thế giới.
+- [ ] Mỗi màn hình có ít nhất ba thứ khác nhau đáng nhìn, mà vẫn đủ chỗ đánh.
+- [ ] Người 24% màn hình và quái nổi rõ trên cả sáu nền. Đi sau cây thì cây mờ đi, đúng lớp trước sau.
+- [ ] [Studio review](../../AGENTS.md#studio-game-review-đồ-họa) câu 6, 7, 8, 11 đạt ở 1280×720, 390×844, 844×390.
+- [ ] Giao GIF 800×450: đi từ Trạm gác, qua Cầu đá, lên Vách ngắm. Kèm một ảnh toàn mảng và ba ảnh cỡ thật, mỗi vòng hoặc bờ sông một ảnh.
+
+### G2: phần còn lại, chờ G1 được chủ dự án duyệt
+
+31 mảnh còn lại, nền vòng 1, 29 địa điểm còn lại, hai cổng. Băng Tuyền Bí Cảnh chỉ lộ ra trong Hồn Triều, nên cửa hang ngày thường **bị băng bịt kín**.
+
+### G3: quái của map mẫu, chờ G1
+
+Năm loài đều có trong game hoặc truyện, không thêm loài mới: Linh Thỏ (bầy), Linh Hồ (rình), Tuyết Lang (cận chiến), Sương Ưng non (bắn xa), Băng Giáp Tê non (giáp dày). Hai con băng dùng hình có sẵn, còn ba con phải vẽ.
+
+## Việc N: nhịp đòn và nhịp thở, [#62](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/62)
+
+Chủ dự án đồng ý ngày 30/12/2026, sau khi đọc [báo cáo Agent Sprite Forge](../../research/agent-sprite-forge.md). Chỉ lấy kỹ thuật, **không cài skill đó**. Lưu cả hai phần ở `assets/imagegen/sheets/characters/ban-thu/b7-nhip-1/`. Phiên chính làm, không chia subagent.
+
+### N1: nhịp đòn Đao và Kiếm, chỉ script
+
+Đòn đang nhẹ vì khung chém dài gần bằng các khung khác. Giữ nguyên mọi hình, chỉ đổi cột `ms`:
+
+| Đòn | Nguồn | Hiện tại (ms) | Thử (ms) |
+|---|---|---|---|
+| `bo` | `b7-dao-2/` | 80, 70, 75, 100, 95 | 80, 70, **40**, **140**, 90 |
+| `chem` | `b7-nhan-vat-4/` | 90, 60, 50, 110, 110 | 90, 60, **40**, **120**, 110 |
+
+Khung chém vẫn bắt đầu ở 150 ms và cả đòn vẫn 420 ms, vì game hồi đòn 450 ms. Mọi số là bội của 10 để GIF chạy đúng nhịp.
+
+- [ ] `khung-dao.csv`, `khung-kiem.csv` chỉ khác bản nguồn ở cột `ms` của đòn đó.
+- [ ] Mỗi đòn một GIF đặt nhịp cũ bên trái, nhịp mới bên phải, tốc độ thật và ¼, người cao 180 px, nền map. Cả hai bên lặp đứng → đánh → đứng cùng lúc.
+- [ ] Đọc lại thời lượng từng khung trong GIF đã xuất: khớp bảng trên, không bị gộp khung.
+
+### N2: thở cả người, mẫu nam cầm Kiếm
+
+`dung-0` đến `dung-2` là một hình được script kéo giãn phần thân trên, nên hông và gối đứng im, lên và xuống đi cùng một đường. Giữ ba hình đó làm nhịp hít vào, **vẽ thêm hai thân thở ra**, rồi chạy vòng 0-1-2-3-4:
+
+| Dáng | ms | Đầu so với `dung-0`, ở cỡ 520 | Thân |
+|---|---:|---|---|
+| 0, 1, 2 | 300, 350, 350 | 0, cao hơn 8, cao hơn 15 | Có sẵn |
+| 3 | 350 | cao hơn khoảng 4 | **Vẽ mới:** vai hạ, ngực xẹp, gối bắt đầu chùng |
+| 4 | 450 | thấp hơn khoảng 8 | **Vẽ mới:** thấp nhất, hông hạ 6–8 px, hai gối chùng, hai tay hạ theo |
+
+Đầu, đuôi tóc, Kiếm và ngón tay dùng lại mảnh có sẵn, đặt theo điểm nắm mới. Đuôi tóc trễ sau đầu một dáng. Ảnh 1 là `b7-nhan-vat-4/dung.png`, ảnh 2 là `b7-nhan-vat-4/chuan.png`:
+
+```text
+Image 1 = the finished body: copy its costume, pattern shapes, colors, line weight, light and proportions exactly. Image 2 = the same character complete, for identity only.
+Draw 2 bodies of image 1 in one row, equal scale, wide empty gap, one common ground line, three-quarter view facing SCREEN RIGHT. They are the breathing-out half of a calm standing idle, so both differ from image 1 only slightly.
+Body 1: shoulders dropped, chest flatter, knees just starting to soften. Body 2: lowest point of the breath, hips lowered a little, both knees softly bent, both arms and sleeves settled slightly lower.
+In both bodies the two boots stay in exactly the same place, angle and size as image 1, the near hand stays the same closed fist, and the hem and sash keep the same folds and the same embroidery, only lowered with the hips.
+Each body is ONE continuous drawing: neck, torso, both arms, both legs, boots and robe. NO head, NO hair, NO weapon. Transparent background. No ground, shadow, motion lines or text.
+```
+
+Một thân hỏng thì sửa riêng thân đó và đính kèm cả dáng liền trước, liền sau. Tối đa hai lượt.
+
+- [ ] Hai bàn chân lệch tối đa 2 px qua cả năm dáng. Đầu cùng một hình, không đổi cỡ.
+- [ ] Ở 90 px, tốc độ thật, thấy ngay gối và hông cùng thở. Không giống đang ngồi xổm hay nhún nhảy.
+- [ ] Hoa văn mây, màu áo và nếp gấu không nhấp nháy giữa dáng 2 và 3, dáng 4 và 0.
+- [ ] GIF thở cũ bên trái, thở mới bên phải, 90 và 180 px, tốc độ thật và ¼, hai hướng.
+- [ ] `khung-tho.csv` đủ năm dòng `dung` theo cột của `b7-nhan-vat-4/khung.csv`.
+
+Hai lượt vẫn nhấp nháy thì dừng, giữ nhịp thở cũ và ghi rõ chỗ hỏng.
+
+Xong thì giao Claude kiểm, rồi chủ dự án chọn bản cũ hay mới từ GIF. **Chưa chọn thì không ghi đè** `b7-nhan-vat-4/`, `b7-dao-2/`, và chưa áp cho nữ hay sáu hệ còn lại.
+
+## Đã dừng
+
+Chủ dự án nhắn ngày 30/12/2026: "đồng ý đóng 22 việc cũ". Các việc kiểm hình B5, chiêu trước VFX III và phase 4 đến 12 không làm tiếp, giữ nguyên mọi tệp. Danh sách ở [đồ họa còn thiếu](do-hoa-con-thieu.md#đã-đóng-22-dòng-việc-cũ).
+
+Chủ dự án nhắn ngày 30/12/2026: "đồng ý dừng ba việc tỉ lệ cũ". Không vẽ tiếp ba việc này, giữ nguyên hình để tham khảo:
+
+- Ba áo B6, mỗi áo tám thế cầm, [#91](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/91), [#98](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/98).
+- Đổi Bút, cỡ vũ khí của B5 và V4, tóc và giày của hai áo B6, [#91](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/91).
+- Phase 3: nam B5 đi trái, xuống, lên, [#54](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/54). Người mới dùng một góc cho mọi hướng nên không cần bộ này.
+
+## Quy định chung
+
+- Theo [cách vẽ nhân vật và trang bị](../../AGENTS.md#cách-vẽ-nhân-vật-và-trang-bị) và [Studio review](../../AGENTS.md#studio-game-review-đồ-họa).
+- Mỗi lỗi vẽ lại tối đa hai lượt, chưa đạt thì giao lại kèm lỗi.
+- Kết quả cho chủ dự án xem phải là GIF hoặc ảnh, không phải HTML.
+- Không ghi đè các bản đã duyệt trong [duyet.md](../duyet.md), `30-tuyet-ky-1/` và [danh sách bản 327](lich-su/327-moc-ba-bai.md#không-được-ghi-đè).
