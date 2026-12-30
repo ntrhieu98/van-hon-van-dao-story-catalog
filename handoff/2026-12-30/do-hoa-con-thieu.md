@@ -16,7 +16,7 @@ Danh sách việc, không phải bản bàn giao. Chủ dự án hỏi: "kiểm 
 | **Quái và boss** | 36 loài | 10 loài có hình đứng, **chưa loài nào có động tác** | 5 loài | [I](#i-quái-có-động-tác-mẫu-tuyết-lang-36) |
 | Đạo Ảnh | 12 bộ | Chưa có | Chưa cần | Sau H, vì dùng chung cách ghép |
 | **Tọa kỵ** | 4 con | Chưa có | 1 con | [K](#k-tọa-kỵ-mẫu-rồng-63) |
-| Tuyệt kỹ | 8 | Ảnh ngang đạt bảy, còn sửa rễ Trượng. Bản dọc của ba chiêu chờ chủ dự án | 8 | [Sửa nhỏ](sua-nho-ve-tiep.md#tuyệt-kỹ-110) |
+| Tuyệt kỹ | 8 | Ảnh ngang đạt bảy. Trượng phải [đổi mục tiêu sang đồng đội](viec-sau-duyet.md#việc-o-bách-mạch-quy-nguyên-là-chiêu-hồi-máu-đồng-đội-110). Bản dọc của ba chiêu chờ chủ dự án | 8 | [Sửa nhỏ](sua-nho-ve-tiep.md#tuyệt-kỹ-110) |
 | Chiêu thường | 32 | 3 đã duyệt | 29 | [#110](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/110) |
 | **Trúng đòn, chí mạng, đỡ, lên cấp, đột phá, rơi đồ** | 6 loại | Chưa có | 6 | [L](#l-hiệu-ứng-trúng-đòn-và-lên-cấp-58) |
 | Làng | 4 | Nền và bố cục đã duyệt, phần ngoài còn mờ | Làng Sương Khẩu | [D](viec-sau-duyet.md#việc-d-vẽ-nét-phần-ngoài-của-bốn-làng-56) |

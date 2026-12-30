@@ -168,7 +168,7 @@ Chữa trị NPC, thu thập dược liệu, luyện đan theo đơn, cứu thư
 1. **Lạc Diệp** – phóng 3 châm hình quạt; chọn hồi phục cho đồng đội hoặc độc cho kẻ địch.
 2. **Xuyên Huyệt** – một châm đâm huyệt, phong hồn lực mục tiêu 2 giây.
 3. **Hồi Xuân Liên Châm** – nối châm thành dây, chia hồi phục cho tối đa 4 đồng đội.
-4. **Bách Mạch Quy Nguyên** – rút toàn bộ châm về, mỗi châm đang cắm kích nổ hiệu ứng của nó.
+4. **Bách Mạch Quy Nguyên** – rút toàn bộ châm về, mạch ngọc lan từ chân người thi triển tới từng đồng đội rồi nở sen, hồi phục cho bản thân và tối đa 4 đồng đội. Chiêu chỉ cứu người, không đánh kẻ địch.
 
 ### Chiến pháp *Độc Vụ Mê Tung* (ám khí)
 1. **Thanh Vụ** – tung sương độc làm chậm.
