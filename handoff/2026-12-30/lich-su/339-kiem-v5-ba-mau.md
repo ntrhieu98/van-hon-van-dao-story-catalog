@@ -1,7 +1,7 @@
 # Kiểm tám tuyệt kỹ V5 và ba mẫu lần hai · 30/12/2026
 
 **Người nhận: Claude.**
-**Trạng thái: Xong.** [Giao sửa nhỏ và vẽ tiếp](../sua-nho-ve-tiep.md).
+**Trạng thái: Xong.** [Giao sửa nhỏ và vẽ tiếp](340-sua-nho-ve-tiep.md).
 
 Claude tự kiểm theo [Studio review](../../../AGENTS.md#studio-game-review-đồ-họa) và [hai bảng lỗi cùng tiêu chí ba mẫu](338-sua-tuyet-ky-v5.md). Ghi rõ cỡ, hướng và khung còn lỗi. Bố cục dọc và dáng thu chân của sói đã đến lần sửa thứ ba. Nếu vẫn chưa đạt cùng lỗi, giao Chủ dự án quyết kèm ảnh so sánh.
 
