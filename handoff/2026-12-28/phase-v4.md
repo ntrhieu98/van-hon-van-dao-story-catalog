@@ -18,6 +18,8 @@ Chủ dự án chốt 28/12/2026: "chia phase đi sâu fix từng phần một, 
 
 ## V4 tách riêng cho tới khi đạt chuẩn
 
+> **Thay đổi ngày 30/12/2026.** Chủ dự án nhắn: "Tôi muốn fix xong và merge vào main luôn, sau đó phần nào thiếu thì bổ sung từ từ không chờ nữa á". Code V4 xong phần nào merge vào `main` của repo game phần đó, vẫn mở bằng `?art=v4`. Hình chưa có V4 thì dùng hình V3. Hình vẫn phải được duyệt từng bộ mới đưa lên repo công khai. Các luật bên dưới về PR #294 và điều kiện merge chỉ còn để tra cứu.
+
 Chủ dự án chốt 28/12/2026: "phần fix V4 là tách rời cho đến khi đạt tiêu chuẩn mới merge vào main".
 
 - **Duyệt một phase chỉ mở phase sau**, không phải lệnh merge. Hình V4 đã duyệt vẫn nằm trong thư mục bản thử, không thay bộ đang dùng, không thêm ngoại lệ `.gitignore`, không `ship`, không phát hành.
