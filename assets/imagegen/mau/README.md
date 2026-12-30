@@ -8,7 +8,7 @@ Dựng hoặc cập nhật ảnh, cần Python 3 và Pillow:
 python3 tools/build-mau.py
 ```
 
-Ảnh trong thư mục này được chép từ nơi khác và không đưa lên Git. [nguon.csv](nguon.csv) ghi ảnh lấy từ đâu và đã duyệt chưa. Có bản mới đạt thì sửa đường dẫn ở đó rồi chạy lại, tên ảnh ở đây giữ nguyên.
+Ảnh khung xương que trong `khung-xuong/` có trên Git. Các ảnh còn lại được chép từ nơi khác và không đưa lên Git. [nguon.csv](nguon.csv) ghi ảnh lấy từ đâu và đã duyệt chưa. Có bản mới đạt thì sửa đường dẫn ở đó rồi chạy lại, tên ảnh ở đây giữ nguyên.
 
 ## Cần vẽ gì, đính kèm ảnh nào
 
