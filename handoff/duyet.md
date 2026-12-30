@@ -154,6 +154,8 @@ Bảy món còn lại trong [bản mời duyệt 329](2026-12-30/lich-su/329-moi
 - `assets/imagegen/sheets/characters/ban-thu/chibi-30-3/roi/*.png` · 30/12/2026 · "duyệt luôn bảy món còn lại theo đề xuất" · món 7, sáu boss và sáu hồn thú
 - `assets/imagegen/hieu-ung/ban-thu/30-bai-san-2/wardrobe/` · 30/12/2026 · "duyệt luôn bảy món còn lại theo đề xuất" · món 9, túi đồ và cách thay trang bị
 
+Ngày 30/12/2026, chủ dự án duyệt **hướng vẽ** của tám tuyệt kỹ qua ảnh ngang bản 6, và chọn phương án A cho màn dọc: "duyệt hướng tám tuyệt kỹ, màn dọc chỉ giữ vật chính". Câu này chưa duyệt hình để đưa lên repo hay thay bộ đang dùng, nên không ghi đường dẫn thành dòng duyệt.
+
 Ảnh khung xương que do `tools/build-mau.py` vẽ từ bảng CSV, không có hình nhân vật. Được đưa lên repo. Không áp dụng cho ảnh khác trong `mau/`, và chưa phải lệnh "merge V4".
 
 - `assets/imagegen/mau/khung-xuong/*.png` · 30/12/2026 · "OK đưa ảnh khung xương que lên repo luôn đi"
