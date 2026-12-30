@@ -156,6 +156,8 @@ Bảy món còn lại trong [bản mời duyệt 329](2026-12-30/lich-su/329-moi
 
 Ngày 30/12/2026, chủ dự án duyệt **hướng vẽ** của tám tuyệt kỹ qua ảnh ngang bản 6, và chọn phương án A cho màn dọc: "duyệt hướng tám tuyệt kỹ, màn dọc chỉ giữ vật chính". Câu này chưa duyệt hình để đưa lên repo hay thay bộ đang dùng, nên không ghi đường dẫn thành dòng duyệt.
 
+Ngày 30/12/2026, chủ dự án chọn **nhịp đòn mới** cho cả Đao và Kiếm, trả lời "mới" cho câu hỏi chọn nhịp mới hay giữ nhịp cũ. Chỉ là thời lượng khung, xem [việc N1](2026-12-30/viec-sau-duyet.md#n1-nhịp-đòn-đao-và-kiếm-chỉ-script). Chưa thay bộ đang dùng, nên không ghi thành dòng duyệt.
+
 Ảnh khung xương que do `tools/build-mau.py` vẽ từ bảng CSV, không có hình nhân vật. Được đưa lên repo. Không áp dụng cho ảnh khác trong `mau/`, và chưa phải lệnh "merge V4".
 
 - `assets/imagegen/mau/khung-xuong/*.png` · 30/12/2026 · "OK đưa ảnh khung xương que lên repo luôn đi"
