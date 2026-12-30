@@ -1,6 +1,6 @@
 # Tuyệt kỹ: học gì từ phim tiên hiệp Trung Quốc · 30/12/2026
 
-Chủ dự án chỉ định sáu phim: Thế Giới Hoàn Mỹ, Tiên Nghịch, Mục Thần Ký, Già Thiên, Phàm Nhân Tu Tiên, Thôn Phệ Tinh Không. Dùng cho [bản làm lại tám tuyệt kỹ](../handoff/2026-12-30/tuyet-ky-wow.md).
+Chủ dự án chỉ định sáu phim: Thế Giới Hoàn Mỹ, Tiên Nghịch, Mục Thần Ký, Già Thiên, Phàm Nhân Tu Tiên, Thôn Phệ Tinh Không. Dùng cho [bản làm lại tám tuyệt kỹ](../handoff/2026-12-30/lich-su/332-tuyet-ky-wow.md).
 
 **Mức tin cậy:** đọc bài báo, phỏng vấn và xem ảnh tĩnh, **chưa xem video nào**. Vì vậy phần hình và màu chắc hơn phần nhịp. Số tập lấy từ bài báo, chưa đối chiếu danh sách chính thức.
 
