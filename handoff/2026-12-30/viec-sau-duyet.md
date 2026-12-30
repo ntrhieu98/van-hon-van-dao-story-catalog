@@ -207,6 +207,8 @@ Khung chém vẫn bắt đầu ở 150 ms và cả đòn vẫn 420 ms, vì game 
 - [ ] Mỗi đòn một GIF đặt nhịp cũ bên trái, nhịp mới bên phải, tốc độ thật và ¼, người cao 180 px, nền map. Cả hai bên lặp đứng → đánh → đứng cùng lúc.
 - [ ] Đọc lại thời lượng từng khung trong GIF đã xuất: khớp bảng trên, không bị gộp khung.
 
+**Đã chốt ngày 30/12/2026:** chủ dự án chọn nhịp mới cho cả Đao và Kiếm. Từ nay ghép đòn `bo` của Đao theo `b7-nhip-1/khung-dao.csv`, đòn `chem` của Kiếm theo `b7-nhip-1/khung-kiem.csv`. Giữ nguyên bảng cũ trong `b7-dao-2/` và `b7-nhan-vat-4/` để đối chiếu. Lựa chọn này chưa áp cho nữ và sáu hệ còn lại, cũng chưa phải lệnh "merge V4".
+
 ### N2: thở cả người, mẫu nam cầm Kiếm
 
 `dung-0` đến `dung-2` là một hình được script kéo giãn phần thân trên, nên hông và gối đứng im, lên và xuống đi cùng một đường. Giữ ba hình đó làm nhịp hít vào, **vẽ thêm hai thân thở ra**, rồi chạy vòng 0-1-2-3-4:
