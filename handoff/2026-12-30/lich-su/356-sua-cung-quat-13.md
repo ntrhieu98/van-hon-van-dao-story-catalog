@@ -3,7 +3,7 @@
 **Người nhận: Codex.**
 **Trạng thái: Sẵn sàng.**
 
-Claude đã kiểm [bản giao trước](lich-su/355-kiem-tuyet-ky-12.md).
+Claude đã kiểm [bản giao trước](355-kiem-tuyet-ky-12.md).
 
 | Phần | Kết quả |
 |---|---|
@@ -23,8 +23,8 @@ Claude đã kiểm [bản giao trước](lich-su/355-kiem-tuyet-ky-12.md).
 | 1 | [Cung](#2-cung-110) | `ve_hinh` | `30-tuyet-ky-13/cung/` |
 | 1 | [Quyền, Đao, Bách Mạch](#3-quyền-đao-và-bách-mạch-chỉ-script-110) và [màu cổng Bút](#4-màu-cổng-bút-chỉ-script-110) | Phiên chính, chỉ script | `30-tuyet-ky-13/<chiêu>/`, `30-muc-3/but/` |
 | 1 | [Thương mực](#5-chuyển-động-thương-mực-110) | Phiên chính, chỉ script | `30-tuyet-ky-13/thuong/` |
-| 2 | [G2 lượt 1: nền bãi săn](viec-sau-duyet.md#g2-phần-còn-lại) | Phiên chính, vì ô sau cắt từ ô trước | `30-map-san-1/` |
-| 3 | D, A2, L, M, E theo [nhóm 3 của bản 354](lich-su/354-sua-quyen-ve-cung-quat.md#thứ-tự) | Như bản 354 | Như bản 354 |
+| 2 | [G2 lượt 1: nền bãi săn](../viec-sau-duyet.md#g2-phần-còn-lại) | Phiên chính, vì ô sau cắt từ ô trước | `30-map-san-1/` |
+| 3 | D, A2, L, M, E theo [nhóm 3 của bản 354](354-sua-quyen-ve-cung-quat.md#thứ-tự) | Như bản 354 | Như bản 354 |
 
 Xong nhóm 1 thì giao Claude kiểm. Nhóm 2 và 3 còn sức mới làm, làm được phần nào giao phần đó.
 
@@ -43,7 +43,7 @@ Tọa độ theo khung GIF, ngang 640 × 360, dọc 270 × 584. Số khung đế
 
 ### Ngọn sóng
 
-Lưu `song.png`. Ảnh 1 là [`ho.png`](../../assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-12/quat/ho.png):
+Lưu `song.png`. Ảnh 1 là [`ho.png`](../../../assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-12/quat/ho.png):
 
 ```text
 Image 1 = the water to match exactly: same deep teal, turquoise light, pale foam, line style and brightness.
@@ -59,14 +59,14 @@ Isolated, fully transparent background, wide margin.
 |---|---|---|
 | 3 | Ngang: người kéo căng hẳn ở khung 21 (840 ms), còn dây lớn tới khung 26 (1.040 ms) mới hiện, đã căng sẵn. Hai cây cung không cùng nhịp | Cánh cung mọc xong ở 800 ms và dây thẳng hiện ngay lúc đó. Dây lùi từ 840 tới 1.250 ms, chậm dần. Đổi sang dáng kéo căng ở 1.040 ms, khi dây lớn lùi được nửa đường. Không cần vẽ thêm dáng |
 | 3 | Ngang khung 23–29, dọc 22–28: tên lớn hiện bằng mờ dần, nhìn xuyên qua thấy nền | Tên cháy ra từ đuôi tới mũi, 850–1.200 ms, theo mép lửa rộng tối đa 8 px. Phần đã hiện phải đậm hoàn toàn |
-| 8, 10 | Ngang khung 38–61, dọc 37–60: rãnh gió là một thanh thẳng nhiều sọc, hai đầu cụt, nhìn như cây gậy gỗ nằm ngang chân boss, còn tới khung cuối | Dùng [`ranh.png`](../../assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-3/thuong/ranh.png) của Thương, đổi sang nâu cháy có than cam. Ép dẹt theo mặt đất, hai đầu nhọn dần, nằm dưới bóng và vòng đỏ. Tắt than từ 1.900 ms, mất hẳn trước 2.560 ms |
+| 8, 10 | Ngang khung 38–61, dọc 37–60: rãnh gió là một thanh thẳng nhiều sọc, hai đầu cụt, nhìn như cây gậy gỗ nằm ngang chân boss, còn tới khung cuối | Dùng [`ranh.png`](../../../assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-3/thuong/ranh.png) của Thương, đổi sang nâu cháy có than cam. Ép dẹt theo mặt đất, hai đầu nhọn dần, nằm dưới bóng và vòng đỏ. Tắt than từ 1.900 ms, mất hẳn trước 2.560 ms |
 | 10 | Ngang khung 46–60: mảnh tan là những lá dẹt nâu giống hệt nhau, không ra lông lửa | Vẽ hai sợi lông theo [prompt](#lông-lửa). Ba cỡ 10, 16 và 24 px, xoay lệch nhau, rơi chậm và đung đưa. Gốc sợi sáng, ngọn tắt dần |
 
 Màn dọc không thấy dây lớn vì hai đầu cánh nằm ngoài màn, đúng bố cục bản 9. Không cần sửa.
 
 ### Lông lửa
 
-Lưu `long-1.png` và `long-2.png`. Ảnh 1 là [`cung.png`](../../assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-12/cung/cung.png):
+Lưu `long-1.png` và `long-2.png`. Ảnh 1 là [`cung.png`](../../../assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-12/cung/cung.png):
 
 ```text
 Image 1 = the material to match: burning orange-gold phoenix feathers with dark amber veins and bright edges.
@@ -123,16 +123,16 @@ Chép từ `30-tuyet-ky-11/thuong/`. Rồng, người, rãnh đất, nhịp và 
 
 ## Chủ dự án đã quyết
 
-Ngày 30/12/2026, chủ dự án trả lời "thở mới, duyệt map, Thương mực, Đao bỏ máu". Đã ghi vào [`duyet.md`](../duyet.md). Chưa phải lệnh "merge V4".
+Ngày 30/12/2026, chủ dự án trả lời "thở mới, duyệt map, Thương mực, Đao bỏ máu". Đã ghi vào [`duyet.md`](../../duyet.md). Chưa phải lệnh "merge V4".
 
 | Câu | Chọn | Làm gì tiếp |
 |---|---|---|
-| Nhịp thở nam B7 | [Bản mới](../../assets/imagegen/sheets/characters/ban-thu/b7-nhip-1/tho-180-0-1.gif) | Áp cho dáng đứng của sáu hệ ở [A2](viec-sau-duyet.md#a2-sáu-hệ-còn-lại) |
-| Map mẫu Cầu đá | [Duyệt](../../assets/imagegen/hieu-ung/ban-thu/30-map-mau-7/toan.jpg) | Mở [phần còn lại của bãi săn](viec-sau-duyet.md#g2-phần-còn-lại) |
-| Thương | [Nét mực](../../assets/imagegen/hieu-ung/ban-thu/30-muc-1/thuong/so.jpg) | [Đưa mực vào chuyển động](#5-chuyển-động-thương-mực-110) |
-| Đao | [Bỏ máu](../../assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-12/dao/dao-ngang.gif) | Bản 12 là bản chính, chỉ còn sửa một giọt ở màn dọc |
+| Nhịp thở nam B7 | [Bản mới](../../../assets/imagegen/sheets/characters/ban-thu/b7-nhip-1/tho-180-0-1.gif) | Áp cho dáng đứng của sáu hệ ở [A2](../viec-sau-duyet.md#a2-sáu-hệ-còn-lại) |
+| Map mẫu Cầu đá | [Duyệt](../../../assets/imagegen/hieu-ung/ban-thu/30-map-mau-7/toan.jpg) | Mở [phần còn lại của bãi săn](../viec-sau-duyet.md#g2-phần-còn-lại) |
+| Thương | [Nét mực](../../../assets/imagegen/hieu-ung/ban-thu/30-muc-1/thuong/so.jpg) | [Đưa mực vào chuyển động](#5-chuyển-động-thương-mực-110) |
+| Đao | [Bỏ máu](../../../assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-12/dao/dao-ngang.gif) | Bản 12 là bản chính, chỉ còn sửa một giọt ở màn dọc |
 
-Claude đã sửa tọa độ Giếng đóng băng (3540, 2152) và Hang nhỏ (6005, 850) trong [game #388](https://github.com/giathanh/van-hon-van-dao/issues/388) ngày 30/12/2026, khớp với `30-map-mau-7/bo-cuc.json`, và thêm vùng chặn lan can cùng hai lối ra của Cầu đá. Vẽ [G2](viec-sau-duyet.md#g2-phần-còn-lại) thì giữ nguyên cầu và đường ở hai đầu cầu, vì game chặn theo số đo đó.
+Claude đã sửa tọa độ Giếng đóng băng (3540, 2152) và Hang nhỏ (6005, 850) trong [game #388](https://github.com/giathanh/van-hon-van-dao/issues/388) ngày 30/12/2026, khớp với `30-map-mau-7/bo-cuc.json`, và thêm vùng chặn lan can cùng hai lối ra của Cầu đá. Vẽ [G2](../viec-sau-duyet.md#g2-phần-còn-lại) thì giữ nguyên cầu và đường ở hai đầu cầu, vì game chặn theo số đo đó.
 
 ## Claude đã kiểm gì
 
@@ -143,4 +143,4 @@ Claude đã sửa tọa độ Giếng đóng băng (3540, 2152) và Hang nhỏ (
 
 ## Không được ghi đè
 
-`30-tuyet-ky-12/`, `30-muc-2/`, `30-map-mau-7/` và [danh sách bản 354](lich-su/354-sua-quyen-ve-cung-quat.md#không-được-ghi-đè). Chưa có lệnh "merge V4": không thay bộ đang dùng, không ship hình, không ghi duyệt. Các việc chờ khác giữ trong [bảng trạng thái](../README.md#việc-và-trạng-thái).
+`30-tuyet-ky-12/`, `30-muc-2/`, `30-map-mau-7/` và [danh sách bản 354](354-sua-quyen-ve-cung-quat.md#không-được-ghi-đè). Chưa có lệnh "merge V4": không thay bộ đang dùng, không ship hình, không ghi duyệt. Các việc chờ khác giữ trong [bảng trạng thái](../../README.md#việc-và-trạng-thái).

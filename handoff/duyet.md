@@ -192,3 +192,9 @@ Hình V4 đầu tiên vào game cho mọi người chơi, phát hành trong `v0.
 - `assets/imagegen/hieu-ung/ban-do-1/cave/lan-1/nen-hang.png` · 30/12/2026 · "duyệt, phát hành hình V4 vào game luôn đi" · nền `nen/cave`
 - `assets/imagegen/hieu-ung/ban-do-1/village/lan-1/ground.jpg` · 30/12/2026 · "duyệt, phát hành hình V4 vào game luôn đi" · nền `ground`
 - `assets/imagegen/hieu-ung/ban-do-1/village/lan-2/ground-east-b.png` · 30/12/2026 · "duyệt, phát hành hình V4 vào game luôn đi" · nền `ground-east`
+
+Tám icon nông sản, ngày 31/12/2026.
+
+- `assets/imagegen/hieu-ung/nong-san-1/i-*.png` · 31/12/2026 · "#2: OK"
+- `assets/imagegen/hieu-ung/nong-san-1/sua-*.png` · 31/12/2026 · "#2: OK"
+- `assets/imagegen/hieu-ung/nong-san-1/thit-heo.png` · 31/12/2026 · "#2: OK"

@@ -24,7 +24,13 @@ assets/imagegen/sheets/characters/ban-thu/v4-nam-4/*
 !assets/imagegen/sheets/characters/ban-thu/v4-nam-4/left.png
 !assets/imagegen/sheets/characters/ban-thu/v4-nam-4/right.png
 !assets/imagegen/sheets/characters/ban-thu/v4-nam-4/up.png
-assets/imagegen/hieu-ung/
+assets/imagegen/hieu-ung/*
+# Approved farm icons (handoff/duyet.md)
+!assets/imagegen/hieu-ung/nong-san-1/
+assets/imagegen/hieu-ung/nong-san-1/*
+!assets/imagegen/hieu-ung/nong-san-1/i-*.png
+!assets/imagegen/hieu-ung/nong-san-1/sua-*.png
+!assets/imagegen/hieu-ung/nong-san-1/thit-heo.png
 assets/imagegen/quai/ban-thu/
 # Generated: python3 tools/build-mau.py
 assets/imagegen/mau/**/*.png

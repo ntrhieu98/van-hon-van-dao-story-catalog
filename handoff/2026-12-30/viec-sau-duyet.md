@@ -373,6 +373,8 @@ Isolated, fully transparent background, wide margin. No straight light rays, rad
 
 **Đã chốt ngày 30/12/2026:** Thương dùng nét mực. Bút chờ sửa màu cổng rồi mới hỏi.
 
+**Đổi ngày 31/12/2026:** [bỏ VFX thủy mặc ở mọi chiêu](../2026-12-31/chu-du-an-quyet.md#bỏ-thủy-mặc). Việc Q và nét mực đã chốt ở trên không còn hiệu lực, Bút dùng bản 9 tím.
+
 Mỗi lớp vẽ lại tối đa hai lượt. Claude kiểm xong thì đưa chủ dự án chọn bản cũ hay bản mực cho **từng chiêu**. Chưa có câu trả lời thì chưa làm chuyển động của Bút và chưa đưa mực vào hệ khác.
 
 ## Đã dừng
