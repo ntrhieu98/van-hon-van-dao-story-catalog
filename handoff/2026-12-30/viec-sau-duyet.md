@@ -239,6 +239,21 @@ Hai lượt vẫn nhấp nháy thì dừng, giữ nhịp thở cũ và ghi rõ c
 
 Xong thì giao Claude kiểm, rồi chủ dự án chọn bản cũ hay mới từ GIF. **Chưa chọn thì không ghi đè** `b7-nhan-vat-4/`, `b7-dao-2/`, và chưa áp cho nữ hay sáu hệ còn lại.
 
+## Việc O: Bách Mạch Quy Nguyên là chiêu hồi máu đồng đội, [#110](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/110)
+
+Chủ dự án nhắn ngày 30/12/2026: "Kiểm tra lại bộ skills bách mạch quy nguyên là buff máu đồng đội không thi triển trên quái". [Ảnh đỉnh hiện tại](../../assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-6/dinh-truong.jpg) sai ở mục tiêu: boss đứng giữa sen, trong vòng đỏ, không có đồng đội nào. Claude đã bỏ sót lỗi này khi chấm đạt các bản trước. Hình sen, rễ, kim và người cầm trượng **giữ nguyên**.
+
+Chỉ dùng script, lưu ở `assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-7/`:
+
+- Bỏ boss và vòng đỏ ở cả ảnh ngang lẫn dọc. Thay bằng hai đồng đội, là hai nhân vật đã có hình và cầm vũ khí khác nhau, cùng cỡ với người tung chiêu.
+- Mỗi đồng đội và người tung chiêu có một nhánh rễ ngọc chạy tới chân, vài kim châm bay về phía họ, một vòng ngọc mảnh dưới chân. Không dùng màu đỏ.
+- Số hồi máu màu xanh ngọc, có dấu cộng, bay lên từ từng người. Không có số sát thương.
+- Khi làm chuyển động: sen nở, ánh ngọc chạy theo rễ tới từng người, rồi họ đứng thẳng dậy. Không có nhịp trúng đòn, không rung màn hình, không ai giật lùi. Nếu có quái trong cảnh thì chiêu không chạm vào nó.
+
+- [ ] Che tên chiêu, nhìn ảnh ngang và dọc đều hiểu là đang cứu đồng đội.
+- [ ] Mặt cả ba người không bị cánh sen, rễ hay kim che.
+- [ ] Bảy tuyệt kỹ còn lại giống bản 6 từng byte.
+
 ## Đã dừng
 
 Chủ dự án nhắn ngày 30/12/2026: "đồng ý đóng 22 việc cũ". Các việc kiểm hình B5, chiêu trước VFX III và phase 4 đến 12 không làm tiếp, giữ nguyên mọi tệp. Danh sách ở [đồ họa còn thiếu](do-hoa-con-thieu.md#đã-đóng-22-dòng-việc-cũ).
