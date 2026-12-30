@@ -10,6 +10,8 @@ Giữ V3 pixel art và V4 painted thành hai bộ riêng. Giữ nguyên các she
 
 ## Tạo hình và màu
 
+> **Người chơi đổi hướng ngày 29/12/2026.** Chủ dự án muốn nhân vật to hơn, có nét chibi vừa phải và màu không nhạt. Người chơi theo [bản vẽ mới](../handoff/2026-12-29/ve-lai-nhan-vat.md): 3,5 đầu, một góc nhìn, ít dáng. Tỉ lệ 5,5–6 đầu và câu "tránh chibi" bên dưới chỉ còn cho NPC, tới khi mẫu mới được duyệt.
+
 Vẽ 2D bán hiện thực với nét viền thanh, tóc chia lọn, vải có nếp và độ bóng nhẹ, kim loại bắt sáng. Giữ gương mặt có thần thái, tránh tỉ lệ chibi, pixel thô và hiệu ứng giả 3D. Nhân vật trong game cao 5,5–6 đầu. Tranh lớn guofeng cao 7,5–8 đầu. Đo từ đỉnh sọ dưới trâm tới cằm. Chủ dự án chốt tỉ lệ này ngày 27/12/2026 theo bản thử `v4-nam-1`.
 
 Giữ màu nhận diện, trang phục và phụ kiện đúng truyện và mẫu đã duyệt. Dùng bảng sau để thống nhất ánh sáng và chất liệu.
@@ -27,8 +29,11 @@ Chủ dự án chốt ngày 28/12/2026: quái và boss vẽ mềm, nét mảnh n
 | Viền | Mảnh, màu chàm khói `#292536`, nhạt dần ở phía sáng. Không viền đen hoặc nâu đen dày |
 | Bóng | Màu gốc của vật ngả lạnh về chàm, chuyển mềm. Không mảng cel cứng, không đen đặc |
 | Sáng | Từ trên bên trái, ngả kem ngà `#FFF3D6` |
+| Viền sáng của người | Mảnh, lạnh `#9AD8E8`, chỉ ở mép trên bên trái của tóc và vai, theo [bảng màu tông lạnh](../assets/imagegen/mau/bang-mau.md#đã-chốt) |
 | Màu riêng | Mỗi con, mỗi món giữ màu nhận diện. Thân dịu, màu rực chỉ ở điểm nhấn: mắt, ngọc, lửa, khe nứt |
 | Màu nhấn | Ưu tiên ngọc, vàng, lam, đỏ trong bảng trên. Hiệu ứng theo màu hệ đã có |
+
+Chủ dự án chốt thêm ngày 29/12/2026: toàn game theo [tông lạnh, cô tịch, tương phản cao](../assets/imagegen/mau/bang-mau.md#đã-chốt). Áo thiên về trắng ngà, đen mực, lam trầm, mỗi món vẫn giữ một màu nhấn riêng. Áp dụng cho bộ hình bắt đầu vẽ từ ngày này.
 
 Nền bản đồ dịu hơn nhân vật và quái, không viền quanh mảng đất. Quái nổi trên nền bằng sáng tối, không bằng cách tô đậm viền. Hiệu ứng nền đen không có viền mực. Kiểm người và quái bằng [script đo nét và màu](../handoff/2026-12-28/do-net-mau.py), rồi đặt cạnh nam trên cùng nền để xem bằng mắt.
 
@@ -54,7 +59,7 @@ Thời lượng tính cho một lượt ở một hướng. Ra đòn và thi ph�
 |---|---:|---:|---:|---:|---|
 | Đứng | 4 | 4 | 16 | 1.600 ms | Nhịp thở, tóc và áo lay nhẹ |
 | Đi | 4 | 8 | 32 | 640 ms | Chuyển trọng tâm, hai bên đổi bước rõ, tay chân đối pha |
-| Ra đòn | Phải | 6 | 6 | 480 ms | Lấy đà, tăng tốc, chạm, thu về |
+| Ra đòn thường | Phải | 6 | 6 | 420 ms, [chia theo vũ khí](../assets/imagegen/mau/README.md#ra-đòn-và-vận-công) | Lấy đà, tăng tốc, chạm, thu về |
 | Thi pháp | Phải | 6 | 6 | 720 ms | Tụ khí, kết ấn, phát chiêu |
 | Trúng đòn | Phải | 3 | 3 | 270 ms | Giật lùi, mất thăng bằng, hồi phục |
 | Gục | Phải | 6 | 6 | 900 ms | Khuỵu chân, ngã, nằm gục. Game thêm linh khí |
