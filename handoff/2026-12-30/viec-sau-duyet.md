@@ -254,6 +254,54 @@ Chỉ dùng script, lưu ở `assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-7/`:
 - [ ] Mặt cả ba người không bị cánh sen, rễ hay kim che.
 - [ ] Bảy tuyệt kỹ còn lại giống bản 6 từng byte.
 
+## Việc P: chuyển động bảy tuyệt kỹ và màn dọc gọn, [#110](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/110)
+
+Chủ dự án chốt ngày 30/12/2026: "duyệt hướng tám tuyệt kỹ, màn dọc chỉ giữ vật chính". Đây là duyệt **hướng vẽ**, chưa duyệt chuyển động, chưa phải lệnh "merge V4".
+
+Lưu ở `assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-8/`. Chép lớp hình từ `30-tuyet-ky-6/`, riêng Trượng lấy từ `30-tuyet-ky-7/` của [việc O](#việc-o-bách-mạch-quy-nguyên-là-chiêu-hồi-máu-đồng-đội-110). Các lớp cần dùng đã có, chủ yếu làm bằng script. Chỉ dùng ImageGen khi thiếu hẳn một lớp, và ghi rõ là lớp nào.
+
+### P1: màn dọc 390×844, làm trước
+
+| Chiêu | Giữ | Bỏ |
+|---|---|---|
+| Kiếm | Một kiếm lớn rơi từ trên xuống, mũi chạm đất ngay trước boss, không đè lên mặt boss. Vết nứt lam dưới đất | 12 kiếm nhỏ |
+| Quyền | Cánh tay phải và nắm đấm, đấm chéo từ mép trên trái xuống ngực boss. Cánh tay liền từ mép màn hình tới nắm đấm | Đầu, thân, vai trái, cẳng tay trái |
+| Cung | Bản lần 4 trong `30-tuyet-ky-4/co/`: tên nằm sau boss, đầu tên ló ra mép phải | Tên lớn che boss của lần 5 |
+
+Năm chiêu còn lại giữ nguyên bố cục dọc. Màn ngang giữ đủ 13 kiếm và 7 mảnh đá.
+
+- [ ] Vật chính vẫn cao từ 60% màn hình. Quyền đo từ mép trên tới nắm đấm. Mặt người, mặt boss và vòng đỏ không bị che.
+- [ ] Hình giữ tỉ lệ gốc, lệch tối đa 5%.
+- [ ] Nộp `ba-doc.jpg`: ba chiêu, bản cũ và bản mới cạnh nhau.
+
+### P2: chuyển động
+
+Theo [luật dàn dựng và năm nhịp](lich-su/332-tuyet-ky-wow.md#luật-dàn-dựng-chung), tổng khoảng 2,6 giây. Mẫu nhịp là [GIF Kiếm](../../assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-5/kiem-nhe.gif). Kiếm bản ngang giữ nguyên.
+
+| Đợt | Chiêu | Dựng, 0,45–1,25 giây | Đánh, từ 1,40 giây | Dư âm |
+|---:|---|---|---|---|
+| 1 | Đao | Trăng máu dâng lên từ sau chân trời, người bật nhảy lên trước trăng | Một nhát dọc, hai nửa trăng trượt lệch nhau | Dải máu chảy ngược về lưỡi đao, vì chiêu này hút máu |
+| 1 | Quyền | Bảy mảnh đá trồi lên, ghép lần lượt thành thần tướng | Người và thần tướng đấm cùng nhịp | Thần tướng vỡ lại bảy mảnh rồi sụp, đất lõm |
+| 1 | Thương | Rồng cuộn rồi duỗi, dùng đủ `rong-1` đến `rong-5` | Rồng há miệng, mũi thương xuyên ngực boss | Rãnh dài, vảy tím rơi |
+| 2 | Cung | Cung lớn kéo căng cùng nhịp tay người | Tên xuyên màn hình, **0,2 giây sau** đường tên mới nổ và boss mới giật | Rãnh gió, mây khép lại |
+| 2 | Quạt | Hồ lan ra, trăng hiện, dây đàn căng từng sợi | Quạt khép, các dây đứt cùng lúc, sóng âm chạy theo mặt nước tới boss | Cánh hoa bay lên, hồ rút |
+| 2 | Bút | Nét mực dựng núi và tám cổng, xích căng dần | Tám cổng đóng sập cùng lúc, đổi `cong-mo` sang `cong-dong`. Cảnh thành đen trắng 0,2 giây | Mực loang rồi khô, xích rơi |
+| 3 | Trượng | Chờ việc O đạt, theo mục chuyển động của việc O | Không đánh ai, không đứng hình, không rung | Cỏ và hoa mọc |
+
+Mỗi chiêu độc lập: mỗi đợt chia tối đa ba agent, mỗi agent chỉ ghi vào thư mục của chiêu đó. **Xong đợt 1 thì giao Claude kiểm** rồi mới làm đợt 2.
+
+Nhớ sửa hai chỗ đã ghi từ trước: mép chém của Đao còn gợn, và vệt mờ dưới chân boss.
+
+- [ ] Vật chính hiện ra bằng cách dâng, ghép, kéo hoặc lan. Không hiện bằng mờ dần, không trượt một hình cứng.
+- [ ] Nhịp nín 0,15 giây nhìn ra được ở tốc độ thật. Đứng hình 90 ms lúc chạm.
+- [ ] Khung đỉnh trùng bố cục ảnh ngang đã duyệt hướng, độ phủ thấp hơn tối đa 3 điểm.
+- [ ] Người không trượt chân, tay luôn nắm đúng vũ khí. Mặt boss, vòng đỏ và thanh chiêu không bị che ở mọi khung.
+- [ ] Boss chỉ sáng viền và giật lùi, không hóa trắng. Không chớp quá ba lần một giây.
+- [ ] Mỗi chiêu một GIF 640×360 tốc độ thật rồi chậm ¼, một GIF dọc 270×584 tốc độ thật. Mỗi GIF dưới 15 MB, đọc lại thời lượng từng khung thấy đúng nhịp.
+- [ ] Nộp một ảnh năm nhịp cho mỗi chiêu, hai hướng.
+
+Không ghi đè `30-tuyet-ky-1/` đến `30-tuyet-ky-7/`.
+
 ## Đã dừng
 
 Chủ dự án nhắn ngày 30/12/2026: "đồng ý đóng 22 việc cũ". Các việc kiểm hình B5, chiêu trước VFX III và phase 4 đến 12 không làm tiếp, giữ nguyên mọi tệp. Danh sách ở [đồ họa còn thiếu](do-hoa-con-thieu.md#đã-đóng-22-dòng-việc-cũ).
