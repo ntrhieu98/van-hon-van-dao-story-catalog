@@ -3,7 +3,7 @@
 **Người nhận: Codex.**
 **Trạng thái: Sẵn sàng.**
 
-Claude đã kiểm [bản giao trước](lich-su/343-kiem-cau-da-giay-chibi-icon.md).
+Claude đã kiểm [bản giao trước](343-kiem-cau-da-giay-chibi-icon.md).
 
 | Phần | Kết quả |
 |---|---|
@@ -24,15 +24,15 @@ Làm **hết nhóm 1 và 2** trong lượt này rồi mới giao Claude. Phần 
 | 1 | [Nữ](#nữ-55): chỉ script | Phiên chính | `assets/imagegen/sheets/characters/ban-thu/b7-nu-5/` |
 | 1 | [Chibi](#chibi-106) | Phiên chính, script trước | `assets/imagegen/sheets/characters/ban-thu/chibi-30-5/roi/` |
 | 1 | [Icon](#icon-57) | Phiên chính | `assets/imagegen/hieu-ung/ban-thu/30-icon-3/` |
-| 2 | [D: làng Sương Khẩu](viec-sau-duyet.md#việc-d-vẽ-nét-phần-ngoài-của-bốn-làng-56) | Phiên chính | `assets/imagegen/hieu-ung/ban-thu/30-lang-net-1/suong-khau/` |
-| 2 | Hình Trượng và Bút rời, phần đầu của [A2](viec-sau-duyet.md#a2-sáu-hệ-còn-lại) | Phiên chính | `assets/imagegen/sheets/characters/ban-thu/b7-vu-khi-story-3/` |
-| 3 | Thân sáu hệ của [A2](viec-sau-duyet.md#a2-sáu-hệ-còn-lại), theo mẫu `b7-dao-2/` | `ve_hinh` | `b7-<hệ>-1/` |
+| 2 | [D: làng Sương Khẩu](../viec-sau-duyet.md#việc-d-vẽ-nét-phần-ngoài-của-bốn-làng-56) | Phiên chính | `assets/imagegen/hieu-ung/ban-thu/30-lang-net-1/suong-khau/` |
+| 2 | Hình Trượng và Bút rời, phần đầu của [A2](../viec-sau-duyet.md#a2-sáu-hệ-còn-lại) | Phiên chính | `assets/imagegen/sheets/characters/ban-thu/b7-vu-khi-story-3/` |
+| 3 | Thân sáu hệ của [A2](../viec-sau-duyet.md#a2-sáu-hệ-còn-lại), theo mẫu `b7-dao-2/` | `ve_hinh` | `b7-<hệ>-1/` |
 
 Nhóm 3 còn sức thì làm, không thì giao Claude kiểm nhóm 1 và 2 trước.
 
 ## Map Cầu đá, [#111](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/111)
 
-Giữ `tong.png`, chín ô `netN.png` và bố cục. **Không vẽ lại mặt đất.** Tọa độ dưới đây tính trên [`nen-trong.jpg`](../../assets/imagegen/hieu-ung/ban-thu/30-map-mau-2/nen-trong.jpg) 3072 × 3072.
+Giữ `tong.png`, chín ô `netN.png` và bố cục. **Không vẽ lại mặt đất.** Tọa độ dưới đây tính trên [`nen-trong.jpg`](../../../assets/imagegen/hieu-ung/ban-thu/30-map-mau-2/nen-trong.jpg) 3072 × 3072.
 
 | Câu | Còn sai, ở đâu | Sửa |
 |---|---|---|
@@ -113,8 +113,8 @@ Clean dark indigo outline #292536, clear vivid color shapes, two or three soft s
 
 Hai câu này không chặn việc nào ở trên. Trả lời một câu là đủ, ví dụ: "Hướng này được, màn dọc làm theo A".
 
-1. **Hướng của tám tuyệt kỹ:** [xem ảnh ngang](../../assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-6/tam-dinh.jpg) và [GIF Kiếm](../../assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-5/kiem-nhe.gif). Đồng ý thì Codex làm chuyển động cho bảy chiêu còn lại.
-2. **Màn hình dọc của Kiếm, Quyền, Cung:** [so lần 4 và lần 5](../../assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-5/so-doc-ba-chieu.jpg), [cả tám chiêu](../../assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-6/tam-dinh-doc.jpg).
+1. **Hướng của tám tuyệt kỹ:** [xem ảnh ngang](../../../assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-6/tam-dinh.jpg) và [GIF Kiếm](../../../assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-5/kiem-nhe.gif). Đồng ý thì Codex làm chuyển động cho bảy chiêu còn lại.
+2. **Màn hình dọc của Kiếm, Quyền, Cung:** [so lần 4 và lần 5](../../../assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-5/so-doc-ba-chieu.jpg), [cả tám chiêu](../../../assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-6/tam-dinh-doc.jpg).
    - **A (đề xuất):** màn dọc chỉ giữ vật chính. Kiếm còn một kiếm lớn, Quyền còn cánh tay và nắm đấm, Cung quay về lần 4.
    - **B:** giữ nguyên lần 5.
    - **C:** bỏ bản dọc riêng của ba chiêu này, dùng ảnh ngang thu nhỏ.
@@ -131,4 +131,4 @@ Khi G1 được duyệt, Claude sẽ xin phép sửa hai tọa độ Giếng và
 
 ## Không được ghi đè
 
-`30-map-mau-1/`, `30-map-mau-2/`, `b7-nu-3/`, `b7-nu-4/`, `chibi-30-1/`, `chibi-30-4/`, `30-icon/`, `30-icon-2/`, `30-tuyet-ky-6/`, `30-map-rong/`, `30-bai-san-2/` và [danh sách bản 342](lich-su/342-ve-nen-map-lan-2.md#không-được-ghi-đè). Chưa có lệnh "merge V4": không thay bộ đang dùng, không ship hình, không ghi duyệt. Việc nhớ khi làm chuyển động: mép chém Đao còn gợn, vệt mờ dưới chân boss; bóng Tuyết Lang cần xem lại trên map. Các việc chờ khác giữ trong [bảng trạng thái](../README.md#việc-và-trạng-thái).
+`30-map-mau-1/`, `30-map-mau-2/`, `b7-nu-3/`, `b7-nu-4/`, `chibi-30-1/`, `chibi-30-4/`, `30-icon/`, `30-icon-2/`, `30-tuyet-ky-6/`, `30-map-rong/`, `30-bai-san-2/` và [danh sách bản 342](342-ve-nen-map-lan-2.md#không-được-ghi-đè). Chưa có lệnh "merge V4": không thay bộ đang dùng, không ship hình, không ghi duyệt. Việc nhớ khi làm chuyển động: mép chém Đao còn gợn, vệt mờ dưới chân boss; bóng Tuyết Lang cần xem lại trên map. Các việc chờ khác giữ trong [bảng trạng thái](../../README.md#việc-và-trạng-thái).
