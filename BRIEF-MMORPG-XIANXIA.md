@@ -1,4 +1,7 @@
 # BRIEF TỔNG HỢP: GAME TIÊN HIỆP 2D MMORPG (WEB + MOBILE)
+
+> **Chỉ để tham khảo.** Hướng vẽ theo [AGENTS.md](AGENTS.md#cách-vẽ-nhân-vật-và-trang-bị); chỗ nào khác nhau thì theo `AGENTS.md`.
+
 ## Kèm Art Direction "Guofeng Semi-Realistic Painterly 2.5D" & Nghiên cứu tham chiếu
 
 > **Mục đích tài liệu:** Đặc tả kỹ thuật, định hướng nghệ thuật (Art Direction), pipeline sản xuất và các câu hỏi mở để AI Agent / Technical Artist / Dev review trước khi triển khai.
