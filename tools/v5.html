@@ -143,7 +143,12 @@ function commands(){
   $('enemy').disabled=['bach-mach-quy-nguyen','hoi-xuan-lien-cham'].includes(s.id);
   $('caption').textContent=s.weapon+' · '+s.name+'   /   '+(clips[s.id].heal?'Hồi phục':'Tấn công')+'   /   '+(8*s.frameMs)+' ms';
 }
-function reset(){state.time=0;commands();draw(0)}
+function reset(){
+  // A paused preview needs a visible idle pose past the initial fade.
+  state.time=state.paused?250:0;
+  commands();
+  draw(state.time);
+}
 function pick(id,action,elapsed){
   const clip=clips[id],seq=clip.actions[action]||clip.actions.idle;
   let t=Math.max(0,elapsed)%seq.reduce((a,i)=>a+clip.ms[i],0);
