@@ -1,7 +1,7 @@
 # Sửa hình cốt truyện, 24 icon đồ rơi và Lưu Vân Thứ · 31/12/2026
 
 **Người nhận: Codex.**
-**Trạng thái: Xong.** Chuyển kiểm ở [bản 395](../kiem-story-icon.md).
+**Trạng thái: Xong.** Chuyển kiểm ở [bản 395](395-kiem-story-icon.md).
 
 Claude đã kiểm hết [bản 393](393-kiem-icon-300.md), [392](392-kiem-40-ma-story.md), [391](391-nu-kiem-3-va-story.md) và [390](390-kiem-rong-nu-chieu-boss.md).
 
