@@ -1,5 +1,5 @@
 {
-  "_note": "Giai đoạn review cốt truyện, theo thứ tự thời gian. from/to: năm HL (số) hoặc \"YYYY.MM\". read: nguồn diễn biến phải đọc trọn, dạng \"file\", \"thư-mục/\" hoặc \"file#Đầu đề bắt đầu bằng\" (tính từ story/).",
+  "_note": "Giai đoạn review cốt truyện, theo thứ tự thời gian. from/to: năm HL (số) hoặc \"YYYY.MM\". read: nguồn diễn biến phải đọc trọn, dạng \"file\", \"thư-mục/\" hoặc \"file#Đầu đề bắt đầu bằng\" (tính từ docs/story/).",
   "stages": [
     {
       "id": "P1", "name": "Cổ sử – Khai Thiên → các tông lập phái", "from": -40000, "to": 999,

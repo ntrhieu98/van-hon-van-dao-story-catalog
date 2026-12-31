@@ -1,7 +1,7 @@
 ---
 name: story-stage-review
 description: >
-  Review cốt truyện ở story/ (Vạn Hồn Vấn Đạo) theo từng giai đoạn thời gian và sửa theo kết quả review: trình tự
+  Review cốt truyện ở docs/story/ (Vạn Hồn Vấn Đạo) theo từng giai đoạn thời gian và sửa theo kết quả review: trình tự
   thời gian, nhân quả, sự xuất hiện của nhân vật, tông môn, thần khí, bí cảnh, bí mật có chặt chẽ không; giai đoạn
   sau có nối tiếp đúng giai đoạn trước không. Không bắt lỗi câu chữ. Giai đoạn đã đạt thì khóa, không review lại.
   Dùng khi người dùng muốn review cốt truyện, kiểm mạch truyện, trình tự thời gian, bối cảnh hay sự kế thừa giữa các
@@ -52,11 +52,11 @@ Trạng thái gồm nhiều phần thì làm từ trên xuống:
   mỗi tuyến nhân vật chính, tông môn, thần khí, bí mật có đứt ở giai đoạn nào không, dẫn `P<k>·Fn`.
 
 ## 1. Đầu vào
-Thiếu `story/world/world-rules.md`, `story/world/timeline.md`, hoặc `stage.mjs` báo lỗi → dừng và báo lỗi; không lấy
+Thiếu `docs/story/world/world-rules.md`, `docs/story/world/timeline.md`, hoặc `stage.mjs` báo lỗi → dừng và báo lỗi; không lấy
 file khác thay thế.
 1. **Bối cảnh**: `stage.mjs P<k>`, đọc hết. Gồm nguồn, trình tự sự kiện, món nợ, nhân vật / tông môn / thần khí / địa điểm ra
    vào sân khấu, bí mật, dấu hiệu cần soi, danh sách phải kết luận.
-2. **Sổ bàn giao của giai đoạn trước**: §6 của `story/reviews/stages/P<k-1>.md`. Chưa có → chạy `stage.mjs P<k-1>`, đọc trọn
+2. **Sổ bàn giao của giai đoạn trước**: §6 của `docs/story/reviews/stages/P<k-1>.md`. Chưa có → chạy `stage.mjs P<k-1>`, đọc trọn
    các nguồn ở mục 1 của nó, tự dựng trạng thái cuối và ghi ở Độ phủ "sổ đầu vào: tự dựng". Giai đoạn trước còn mục bắt
    buộc chưa sửa → nói ở đầu báo cáo rằng kết luận về kế thừa phụ thuộc vào chúng.
 3. **Nguồn diễn biến**: đọc trọn mọi file ở mục 1 của bối cảnh, theo thứ tự thời gian.
@@ -136,7 +136,7 @@ Một phát hiện phải trả lời được: **"Người chơi theo truyện 
 ai / khi nào / ở đâu / làm gì / vì sao thì hết lỗi, đó là lỗi câu chữ → **bỏ**, chỉ đếm ở Độ phủ. Cùng loại: thuật ngữ, định
 dạng, liên kết, danh sách frontmatter thiếu tên, số phụ lệch, hai file diễn đạt khác nhau về cùng một diễn biến.
 - Hai file kể **khác diễn biến** (khác người ra tay, thứ tự, nguyên nhân) → là phát hiện.
-- Trước khi ghi, tìm lời giải ở nơi khác (`grep` tên thực thể trong `story/`, trừ `reviews/`, `visualization/`). Lời giải giải
+- Trước khi ghi, tìm lời giải ở nơi khác (`grep` tên thực thể trong `docs/story/`, trừ `reviews/`, `visualization/`). Lời giải giải
   được trọn chỗ vấp nhưng nằm ngoài chương → hạ một mức và nói rõ.
 - "Dấu hiệu cần soi" là đầu mối của máy: mỗi dòng thành phát hiện, hoặc có lời giải kèm chỗ dẫn.
 - Cùng một gốc nhìn từ nhiều quy tắc → một phát hiện, ghi đủ các mã. Không có phát hiện nào vẫn là kết quả hợp lệ.
@@ -176,7 +176,7 @@ Lý do hợp lệ = **mã quy tắc** + **diễn biến cụ thể làm quy tắ
 - Không tìm được bằng chứng cho một mã → đó là phát hiện, chấm mức như trên. Không viết lý do cho đủ dòng.
 
 ## 5. Báo cáo
-Ghi `story/reviews/stages/P<k>.md` theo [references/report-template.md](references/report-template.md), không sửa file nào
+Ghi `docs/story/reviews/stages/P<k>.md` theo [references/report-template.md](references/report-template.md), không sửa file nào
 khác. Rồi chạy `stage.mjs --save P<k>`: script đối chiếu báo cáo với danh sách, bộ quy tắc, phát hiện và chỗ dẫn, và từ
 chối nếu thiếu hoặc mâu thuẫn. Bị từ chối → xét lại mục đó thật, không điền cho qua. Script chỉ kiểm được hình thức; lý do
 có đúng với truyện không là trách nhiệm của người review.
@@ -237,8 +237,8 @@ Trước khi sửa, `git status --short story`: có file đã đổi mà không 
      `weapon-ownership.md` trong `relationships/`.
 4. Kiểm **một lượt**: các mục ở `stage.mjs --changed P<k>` cùng mục liền trước, liền sau. Mục đã hết chưa, chỗ sửa có gây
    vấp mới không; có thì sửa nốt ngay. Không tìm thêm lỗi ở phần không sửa.
-5. `node story/tools/build-map.mjs` rồi `node story/tools/build-map.mjs --check --all`; báo kết quả thật.
-6. Thêm một dòng vào `story/CHANGELOG.md`. Cập nhật báo cáo: đóng mục `ĐÃ SỬA <ngày>`, `blocking`, `verdict`, "Nhật ký sửa",
+5. `node docs/story/tools/build-map.mjs` rồi `node docs/story/tools/build-map.mjs --check --all`; báo kết quả thật.
+6. Thêm một dòng vào `docs/story/CHANGELOG.md`. Cập nhật báo cáo: đóng mục `ĐÃ SỬA <ngày>`, `blocking`, `verdict`, "Nhật ký sửa",
    sổ bàn giao, và viết lại các dòng §5, §9 liên quan bằng lý do **mới** dẫn chỗ vừa sửa. `--save P<k>`; script in chỗ dẫn
    nào bị lệch dòng thì sửa số dòng rồi `--save` lại.
 7. `--status`: giai đoạn đang khóa trước đó phải **vẫn khóa**. Giai đoạn trước mở ra → lần sửa này đã chạm vào nó: hoàn lại phần
