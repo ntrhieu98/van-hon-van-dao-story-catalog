@@ -33,6 +33,8 @@ Nguồn: [story-overview §4, §11](../main-story/story-overview.md). Bảng nà
 
 ## 2. Tuyến truyện nhân vật
 
+**[Bậc đá thấp nhất](../characters/npcs/CHR-603-ha-ba.md#ngoại-truyện--bậc-đá-thấp-nhất)** · Hà Bà ở Sương Khẩu (LOC-02). Đọc hai cảnh đầu sau đêm mặt nạ trắng trong CH-01 và đoạn kết sau lời đáp của Tần Mặc trong CH-10.
+
 Danh sách đầy đủ ID ở [registry §3](../registry.md). Bảng dưới liệt kê các tuyến và giao điểm chính. Chi tiết theo chương nằm trong mục "Theo dõi theo chương" của từng file.
 
 ### 2.1. Nhân vật chính

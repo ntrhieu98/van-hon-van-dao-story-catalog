@@ -1,0 +1,986 @@
+{
+  "revision": "41c1b45914fe6202f1695bcd009ca37e761b5519",
+  "maps": [
+    [
+      "village",
+      "Sương Khẩu"
+    ],
+    [
+      "sect",
+      "Thiên Phong Sơn"
+    ],
+    [
+      "battlefield",
+      "Xích Sa Mạc"
+    ],
+    [
+      "sea",
+      "Huyết Nham Hiệp"
+    ],
+    [
+      "cave",
+      "Động Phủ Cá Nhân"
+    ],
+    [
+      "chutuoc",
+      "Thiên Công Thành"
+    ],
+    [
+      "tuyetvuc",
+      "Bắc Cương"
+    ],
+    [
+      "thienvan",
+      "Vạn Tượng Thành"
+    ],
+    [
+      "lathien",
+      "Diêu Quang Mộng Cảnh"
+    ],
+    [
+      "dongphugioi",
+      "Thái Hằng Di Chỉ"
+    ],
+    [
+      "tiencuong",
+      "Vạn Linh Cốc"
+    ],
+    [
+      "dapthien",
+      "Vực Khởi Nguyên"
+    ],
+    [
+      "nongtrai",
+      "Nông Trại"
+    ]
+  ],
+  "npcs": [
+    [
+      "npc-laonong",
+      "Lão Nông",
+      "Trông coi nông trại",
+      "nongtrai"
+    ],
+    [
+      "npc-ly",
+      "Ôn Dư",
+      "Y sư Thanh Hà Dược Cốc",
+      "village"
+    ],
+    [
+      "npc-vuong",
+      "Tàn Niệm",
+      "Hồn trong Cổ Hoàn",
+      "village"
+    ],
+    [
+      "npc-truong",
+      "Trưởng Thôn",
+      "Sương Khẩu",
+      "village"
+    ],
+    [
+      "npc-thuong",
+      "Âu Dã Bình",
+      "Trưởng lão Thiên Công Lô Phủ",
+      "village"
+    ],
+    [
+      "npc-tudo",
+      "Hạ Hầu Liệt",
+      "Huyết Nham Đao Môn",
+      "sect"
+    ],
+    [
+      "npc-hongdiep",
+      "Lạc Thanh Y",
+      "Thiên Phong Kiếm Các",
+      "sect"
+    ],
+    [
+      "npc-liumi",
+      "Tịch Dao",
+      "Các chủ Huyền Âm Các",
+      "battlefield"
+    ],
+    [
+      "npc-thanhthuy",
+      "Tô Vấn",
+      "Thiên Cơ Lâu",
+      "battlefield"
+    ],
+    [
+      "npc-thacsam",
+      "Hạ Hầu Trấn",
+      "Môn chủ Huyết Nham Đao Môn",
+      "sea"
+    ],
+    [
+      "npc-thienvan",
+      "Vân Hạc",
+      "Đạo sĩ du phương",
+      "sea"
+    ],
+    [
+      "npc-hualiquoc",
+      "Tàn niệm lưu vong",
+      "Hồn phách dẫn đường",
+      "sea"
+    ],
+    [
+      "npc-chudat",
+      "Kiếm khách áo trắng",
+      "Người chờ đúc kiếm",
+      "chutuoc"
+    ],
+    [
+      "npc-langthienhau",
+      "Mạnh Kình",
+      "Phá Quân Thương Tông",
+      "chutuoc"
+    ],
+    [
+      "npc-dontien",
+      "Lữ khách áo đen",
+      "Không rõ lai lịch",
+      "tuyetvuc"
+    ],
+    [
+      "npc-dieutichtuyet",
+      "Cầm Vân Khanh",
+      "Huyền Âm Các",
+      "tuyetvuc"
+    ],
+    [
+      "npc-tontai",
+      "Đệ tử Thiên Cơ Lâu",
+      "Người bày trận",
+      "thienvan"
+    ],
+    [
+      "npc-lynguyenphong",
+      "Chủ sạp hồn hoàn",
+      "Chợ hồn hoàn Vạn Tượng",
+      "thienvan"
+    ],
+    [
+      "npc-thanhlam",
+      "Người giữ cửa mộng",
+      "Diêu Quang Mộng Cảnh",
+      "lathien"
+    ],
+    [
+      "npc-trandao",
+      "Phó Viêm",
+      "Thợ rèn Thiên Công Lô Phủ",
+      "lathien"
+    ],
+    [
+      "npc-chuongton",
+      "Người canh di chỉ",
+      "Thái Hằng Di Chỉ",
+      "dongphugioi"
+    ],
+    [
+      "npc-mocbangmi",
+      "Băng nữ",
+      "Hồn phách trong băng",
+      "dongphugioi"
+    ],
+    [
+      "npc-thatthai",
+      "Người giữ Ước Thạch",
+      "Vạn Linh Ngự Thú Cốc",
+      "tiencuong"
+    ],
+    [
+      "npc-laonhan",
+      "Lão nhân đánh cờ",
+      "Khách của Vạn Linh Cốc",
+      "tiencuong"
+    ],
+    [
+      "npc-vuonglam-end",
+      "Tần Mặc",
+      "Thợ săn Sương Khẩu",
+      "dapthien"
+    ]
+  ],
+  "shadows": [
+    [
+      "Lâm Nghịch",
+      "Tần Mặc"
+    ],
+    [
+      "Uyển Nhi",
+      "Tiêu Chiêu Nguyệt"
+    ],
+    [
+      "Nam Cung Liệt",
+      "Hạ Hầu Liệt"
+    ],
+    [
+      "Điệp Vũ",
+      "Lạc Thanh Y"
+    ],
+    [
+      "Thanh Lôi",
+      "Tô Vấn"
+    ],
+    [
+      "Thiên Cơ Tử",
+      "Vân Hạc"
+    ],
+    [
+      "Tử Mị Nhi",
+      "Tịch Dao"
+    ],
+    [
+      "Bạch Kiếm Sinh",
+      "Lạc Kinh Hồng"
+    ],
+    [
+      "Tuyết Vũ Dao",
+      "Cầm Vân Khanh"
+    ],
+    [
+      "Ảnh Vô Tung",
+      "Ách"
+    ],
+    [
+      "Cự Nham",
+      "Hạ Hầu Trấn"
+    ],
+    [
+      "Kim Giáp Hầu",
+      "Mạnh Kình"
+    ]
+  ],
+  "mobs": {
+    "Linh Thỏ": {
+      "boss": false,
+      "spawns": [
+        "mob-0",
+        "mob-1",
+        "mob-32",
+        "mob-33",
+        "mob-34",
+        "mob-35",
+        "mob-36",
+        "mob-37"
+      ],
+      "texture": "mob-rabbit"
+    },
+    "Linh Hồ": {
+      "boss": false,
+      "spawns": [
+        "mob-2",
+        "mob-38",
+        "mob-39",
+        "mob-40",
+        "mob-41",
+        "mob-42"
+      ],
+      "texture": "mob-fox"
+    },
+    "Thủ Sơn Khôi Lỗi": {
+      "boss": false,
+      "spawns": [
+        "mob-3",
+        "mob-43"
+      ],
+      "texture": "mob-element-4"
+    },
+    "Phong Điêu": {
+      "boss": false,
+      "spawns": [
+        "mob-4",
+        "mob-44"
+      ],
+      "texture": "mob-forest-8"
+    },
+    "Huyễn Điệp": {
+      "boss": false,
+      "spawns": [
+        "mob-5",
+        "mob-45"
+      ],
+      "texture": "mob-butterfly"
+    },
+    "Cuồng Lang Sa Mạc": {
+      "boss": false,
+      "spawns": [
+        "mob-6",
+        "mob-46",
+        "mob-48"
+      ],
+      "texture": "mob4-desert-2"
+    },
+    "Tàn Binh Cổ Thành": {
+      "boss": false,
+      "spawns": [
+        "mob-7",
+        "mob-47"
+      ],
+      "texture": "mob4-ghost-6"
+    },
+    "Sa Hạt": {
+      "boss": true,
+      "spawns": [
+        "mob-8"
+      ],
+      "texture": "mob4-desert-0"
+    },
+    "Nham Giáp Quy": {
+      "boss": true,
+      "spawns": [
+        "mob-9"
+      ],
+      "texture": "mob4-volcano-11"
+    },
+    "Xích Nham Giải": {
+      "boss": false,
+      "spawns": [
+        "mob-10",
+        "mob-50"
+      ],
+      "texture": "mob4-volcano-13"
+    },
+    "Huyết Nham Tích": {
+      "boss": false,
+      "spawns": [
+        "mob-11",
+        "mob-49",
+        "mob-51"
+      ],
+      "texture": "mob4-desert-12"
+    },
+    "Hỏa Tích Dịch": {
+      "boss": true,
+      "spawns": [
+        "mob-12"
+      ],
+      "texture": "mob4-volcano-2"
+    },
+    "Viêm Giác Câu": {
+      "boss": false,
+      "spawns": [
+        "mob-13",
+        "mob-53"
+      ],
+      "texture": "mob4-volcano-3"
+    },
+    "Địa Hỏa Khôi Lỗi": {
+      "boss": false,
+      "spawns": [
+        "mob-14",
+        "mob-52",
+        "mob-54"
+      ],
+      "texture": "mob4-volcano-1"
+    },
+    "Sương Ưng": {
+      "boss": true,
+      "spawns": [
+        "mob-15"
+      ],
+      "texture": "mob3-snow-7"
+    },
+    "Tuyết Lang": {
+      "boss": false,
+      "spawns": [
+        "mob-16",
+        "mob-55",
+        "mob-57"
+      ],
+      "texture": "mob3-snow-0"
+    },
+    "Băng Giáp Tượng": {
+      "boss": false,
+      "spawns": [
+        "mob-17",
+        "mob-56"
+      ],
+      "texture": "mob3-snow-14"
+    },
+    "U Hồn Quỷ Thị": {
+      "boss": false,
+      "spawns": [
+        "mob-18",
+        "mob-59"
+      ],
+      "texture": "mob4-ghost-9"
+    },
+    "Thiên Cơ Khôi Lỗi": {
+      "boss": false,
+      "spawns": [
+        "mob-19",
+        "mob-58",
+        "mob-60"
+      ],
+      "texture": "mob3-snow-3"
+    },
+    "Tà Tu Quỷ Thị": {
+      "boss": true,
+      "spawns": [
+        "mob-20"
+      ],
+      "texture": "mob4-ghost-13"
+    },
+    "Mộng Giao": {
+      "boss": false,
+      "spawns": [
+        "mob-21",
+        "mob-62"
+      ],
+      "texture": "boss3-14"
+    },
+    "Mộng Cốt Vương": {
+      "boss": false,
+      "spawns": [
+        "mob-22",
+        "mob-61",
+        "mob-63"
+      ],
+      "texture": "boss3-7"
+    },
+    "Mộng Thủy Quái": {
+      "boss": true,
+      "spawns": [
+        "mob-23"
+      ],
+      "texture": "boss4-4"
+    },
+    "Cốt Ma": {
+      "boss": false,
+      "spawns": [
+        "mob-24",
+        "mob-65"
+      ],
+      "texture": "boss2-4"
+    },
+    "Cửu Đầu Mãng": {
+      "boss": true,
+      "spawns": [
+        "mob-25"
+      ],
+      "texture": "boss3-3"
+    },
+    "Thủ Đài Thạch Linh": {
+      "boss": false,
+      "spawns": [
+        "mob-26",
+        "mob-64",
+        "mob-66"
+      ],
+      "texture": "boss3-12"
+    },
+    "Thiết Bối Hùng": {
+      "boss": false,
+      "spawns": [
+        "mob-27",
+        "mob-67",
+        "mob-69"
+      ],
+      "texture": "mob-forest-4"
+    },
+    "Thanh Xà Đầm": {
+      "boss": false,
+      "spawns": [
+        "mob-28",
+        "mob-68"
+      ],
+      "texture": "mob3-forest-2"
+    },
+    "Lôi Vũ Ưng": {
+      "boss": true,
+      "spawns": [
+        "mob-29"
+      ],
+      "texture": "mob-element-3"
+    },
+    "Cổ Hồn Thủ Vực": {
+      "boss": true,
+      "spawns": [
+        "mob-30"
+      ],
+      "texture": "boss4-10"
+    },
+    "Cửu Vĩ Tàn Hồn": {
+      "boss": false,
+      "spawns": [
+        "mob-31",
+        "mob-70",
+        "mob-71",
+        "mob-72",
+        "mob-73"
+      ],
+      "texture": "mob4-ghost-15"
+    },
+    "Bí Cảnh Hồn Thú": {
+      "boss": false,
+      "spawns": [
+        "dungeon"
+      ],
+      "texture": "mob4-ghost-8"
+    },
+    "Bí Cảnh Khôi Lỗi": {
+      "boss": false,
+      "spawns": [
+        "dungeon"
+      ],
+      "texture": "mob-element-4"
+    },
+    "Thạch Sư Thủ Môn": {
+      "boss": true,
+      "spawns": [
+        "dungeon"
+      ],
+      "texture": "mob4-ghost-12"
+    },
+    "Cổ Lôi Giao": {
+      "boss": true,
+      "spawns": [
+        "world-boss"
+      ],
+      "texture": "boss4-11"
+    },
+    "Lôi Văn Thú": {
+      "boss": false,
+      "spawns": [
+        "storm-beast"
+      ],
+      "texture": "mob-element-3"
+    },
+    "Tháp Linh": {
+      "boss": true,
+      "spawns": [
+        "tower-*"
+      ],
+      "texture": "mob4-ghost-12"
+    }
+  },
+  "mounts": [
+    "Tiên Hạc",
+    "Cửu Vĩ Hồ Cưỡi",
+    "Hỏa Phượng Linh Cưỡi",
+    "Thái Cổ Lôi Long Cưỡi"
+  ],
+  "items": [
+    [
+      "weapon-linh",
+      "Tiên Kiếm",
+      "Vũ khí · Linh Khí"
+    ],
+    [
+      "armor-linh",
+      "Tiên Giáp",
+      "Giáp · Linh Khí"
+    ],
+    [
+      "boots-linh",
+      "Đạp Vân Ngoa",
+      "Giày · Linh Khí"
+    ],
+    [
+      "ring-linh",
+      "Tụ Linh Giới",
+      "Nhẫn · Linh Khí"
+    ],
+    [
+      "weapon-huyen",
+      "Huyền Quang Binh",
+      "Vũ khí · Huyền phẩm"
+    ],
+    [
+      "armor-huyen",
+      "Huyền Quang Giáp",
+      "Giáp · Huyền phẩm"
+    ],
+    [
+      "boots-huyen",
+      "Huyền Quang Ngoa",
+      "Giày · Huyền phẩm"
+    ],
+    [
+      "ring-huyen",
+      "Huyền Quang Giới",
+      "Nhẫn · Huyền phẩm"
+    ],
+    [
+      "weapon-dia",
+      "Địa Mạch Binh",
+      "Vũ khí · Địa phẩm"
+    ],
+    [
+      "armor-dia",
+      "Địa Mạch Giáp",
+      "Giáp · Địa phẩm"
+    ],
+    [
+      "boots-dia",
+      "Địa Mạch Ngoa",
+      "Giày · Địa phẩm"
+    ],
+    [
+      "ring-dia",
+      "Địa Mạch Giới",
+      "Nhẫn · Địa phẩm"
+    ],
+    [
+      "Xích Sa Binh",
+      "Xích Sa Binh",
+      "Vũ khí · Thiên phẩm"
+    ],
+    [
+      "Xích Sa Giáp",
+      "Xích Sa Giáp",
+      "Giáp · Thiên phẩm"
+    ],
+    [
+      "Xích Sa Ngoa",
+      "Xích Sa Ngoa",
+      "Giày · Thiên phẩm"
+    ],
+    [
+      "Xích Sa Giới",
+      "Xích Sa Giới",
+      "Nhẫn · Thiên phẩm"
+    ],
+    [
+      "Viêm Sương Binh",
+      "Viêm Sương Binh",
+      "Vũ khí · Bảo Khí"
+    ],
+    [
+      "Viêm Sương Giáp",
+      "Viêm Sương Giáp",
+      "Giáp · Bảo Khí"
+    ],
+    [
+      "Viêm Sương Ngoa",
+      "Viêm Sương Ngoa",
+      "Giày · Bảo Khí"
+    ],
+    [
+      "Viêm Sương Giới",
+      "Viêm Sương Giới",
+      "Nhẫn · Bảo Khí"
+    ],
+    [
+      "Vạn Tượng Binh",
+      "Vạn Tượng Binh",
+      "Vũ khí · Linh Bảo"
+    ],
+    [
+      "Vạn Tượng Giáp",
+      "Vạn Tượng Giáp",
+      "Giáp · Linh Bảo"
+    ],
+    [
+      "Vạn Tượng Ngoa",
+      "Vạn Tượng Ngoa",
+      "Giày · Linh Bảo"
+    ],
+    [
+      "Vạn Tượng Giới",
+      "Vạn Tượng Giới",
+      "Nhẫn · Linh Bảo"
+    ],
+    [
+      "Diêu Quang Binh",
+      "Diêu Quang Binh",
+      "Vũ khí · Thánh Khí"
+    ],
+    [
+      "Diêu Quang Giáp",
+      "Diêu Quang Giáp",
+      "Giáp · Thánh Khí"
+    ],
+    [
+      "Diêu Quang Ngoa",
+      "Diêu Quang Ngoa",
+      "Giày · Thánh Khí"
+    ],
+    [
+      "Diêu Quang Giới",
+      "Diêu Quang Giới",
+      "Nhẫn · Thánh Khí"
+    ],
+    [
+      "Thái Hằng Binh",
+      "Thái Hằng Binh",
+      "Vũ khí · Thần Khí"
+    ],
+    [
+      "Thái Hằng Giáp",
+      "Thái Hằng Giáp",
+      "Giáp · Thần Khí"
+    ],
+    [
+      "Thái Hằng Ngoa",
+      "Thái Hằng Ngoa",
+      "Giày · Thần Khí"
+    ],
+    [
+      "Thái Hằng Giới",
+      "Thái Hằng Giới",
+      "Nhẫn · Thần Khí"
+    ],
+    [
+      "Khởi Nguyên Binh",
+      "Khởi Nguyên Binh",
+      "Vũ khí · Đạo Khí"
+    ],
+    [
+      "Khởi Nguyên Giáp",
+      "Khởi Nguyên Giáp",
+      "Giáp · Đạo Khí"
+    ],
+    [
+      "Khởi Nguyên Ngoa",
+      "Khởi Nguyên Ngoa",
+      "Giày · Đạo Khí"
+    ],
+    [
+      "Khởi Nguyên Giới",
+      "Khởi Nguyên Giới",
+      "Nhẫn · Đạo Khí"
+    ],
+    [
+      "toc-bac",
+      "Bạch Phát",
+      "Tóc"
+    ],
+    [
+      "toc-hong",
+      "Xích Diễm Phát",
+      "Tóc"
+    ],
+    [
+      "toc-tim",
+      "Tử Yên Phát",
+      "Tóc"
+    ],
+    [
+      "ngoc-quan",
+      "Ngân Nguyệt Ngọc Quan",
+      "Tóc"
+    ],
+    [
+      "y-huyen",
+      "Huyền Kim Bào",
+      "Y phục"
+    ],
+    [
+      "y-hong",
+      "Hồng Liên Bào",
+      "Y phục"
+    ],
+    [
+      "y-truc",
+      "Thanh Trúc Sam",
+      "Y phục"
+    ],
+    [
+      "y-tinh",
+      "Tinh Hà Vũ Y",
+      "Y phục"
+    ],
+    [
+      "dai-kim",
+      "Kim Long Đai",
+      "Đai"
+    ],
+    [
+      "dai-hong",
+      "Hồng Lăng",
+      "Đai"
+    ],
+    [
+      "giay-van",
+      "Bạch Vân Ngoa",
+      "Giày"
+    ],
+    [
+      "giay-hoa",
+      "Xích Vân Ngoa",
+      "Giày"
+    ],
+    [
+      "kiem-ngoc",
+      "Bạch Ngọc Kiếm",
+      "Vũ khí"
+    ],
+    [
+      "thuong-lam",
+      "Lam Tinh Thương",
+      "Vũ khí"
+    ],
+    [
+      "cung-dao",
+      "Đào Hoa Cung",
+      "Vũ khí"
+    ],
+    [
+      "canh-bach",
+      "Bạch Vũ Tiên Dực",
+      "Cánh"
+    ],
+    [
+      "canh-hoa",
+      "Phượng Diễm Dực",
+      "Cánh"
+    ],
+    [
+      "canh-tu",
+      "Tử Tiêu Dực",
+      "Cánh"
+    ],
+    [
+      "quang-tien",
+      "Tiên Văn Pháp Trận",
+      "Hào quang"
+    ],
+    [
+      "quang-hoa",
+      "Hỏa Văn Pháp Trận",
+      "Hào quang"
+    ],
+    [
+      "bao-chau",
+      "Tinh Hoàn Linh Châu",
+      "Pháp bảo"
+    ],
+    [
+      "bao-dinh",
+      "Tử Kim Đỉnh",
+      "Pháp bảo"
+    ],
+    [
+      "bao-lien",
+      "Băng Tâm Liên",
+      "Pháp bảo"
+    ],
+    [
+      "dau-lam",
+      "Linh Tích",
+      "Dấu chân"
+    ],
+    [
+      "dau-hoa",
+      "Hỏa Tích",
+      "Dấu chân"
+    ],
+    [
+      "dau-thap",
+      "Tháp Linh Tích",
+      "Dấu chân"
+    ],
+    [
+      "quang-thap",
+      "Trấn Tháp Pháp Trận",
+      "Hào quang"
+    ],
+    [
+      "canh-thap",
+      "Thanh Vân Tháp Dực",
+      "Cánh"
+    ],
+    [
+      "quang-thapchu",
+      "Tháp Chủ Kim Trận",
+      "Hào quang"
+    ],
+    [
+      "Hồi Xuân Đan",
+      "Hồi Xuân Đan",
+      "Tiếp tế"
+    ],
+    [
+      "Linh Thảo",
+      "Linh Thảo",
+      "Tiếp tế"
+    ],
+    [
+      "Linh Ngư",
+      "Linh Ngư",
+      "Tiếp tế"
+    ],
+    [
+      "Rau Cải",
+      "Rau Cải",
+      "Nông trại"
+    ],
+    [
+      "Cà Rốt",
+      "Cà Rốt",
+      "Nông trại"
+    ],
+    [
+      "Lúa",
+      "Lúa",
+      "Nông trại"
+    ],
+    [
+      "Bắp",
+      "Bắp",
+      "Nông trại"
+    ],
+    [
+      "Trứng Gà",
+      "Trứng Gà",
+      "Nông trại"
+    ],
+    [
+      "Thịt Heo",
+      "Thịt Heo",
+      "Nông trại"
+    ],
+    [
+      "Sữa Dê",
+      "Sữa Dê",
+      "Nông trại"
+    ],
+    [
+      "Sữa Bò",
+      "Sữa Bò",
+      "Nông trại"
+    ],
+    [
+      "Gà",
+      "Gà",
+      "Nông trại"
+    ],
+    [
+      "Heo",
+      "Heo",
+      "Nông trại"
+    ],
+    [
+      "Dê",
+      "Dê",
+      "Nông trại"
+    ],
+    [
+      "Bò",
+      "Bò",
+      "Nông trại"
+    ],
+    [
+      "Băng Lam Chi Dực",
+      "Băng Lam Chi Dực",
+      "Cánh"
+    ],
+    [
+      "Hỏa Diễm Chi Dực",
+      "Hỏa Diễm Chi Dực",
+      "Cánh"
+    ],
+    [
+      "Thất Thải Tiên Dực",
+      "Thất Thải Tiên Dực",
+      "Cánh"
+    ]
+  ]
+}

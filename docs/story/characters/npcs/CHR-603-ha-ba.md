@@ -118,6 +118,56 @@ Sống. Sau Tân Ước, Khai Hồn Đàn (nay chịu sự giám sát của Th�
 7. **Các mối quan hệ:** Tần Mặc, Khâu Bá.
 8. **Kết quả hành động:** Tần Mặc không bị phát hiện sớm, nên Giáo chỉ tìm ra cậu vào năm 1998 thay vì năm 1989; triều đình thiếu lời khai nên cuối năm 1998 chỉ truy nã Tần Mặc như đồng phạm của công chúa, không có danh nghĩa Khai Hồn Đàn.
 
+### Ngoại truyện · Bậc đá thấp nhất
+
+#### Chiếc giẻ lau · Sương Khẩu, HL 1998 · CH-01
+
+Hà Bà đếm được bảy vết chân trên bậc đá thấp nhất. Sáu chiếc đế giày đóng đinh của đám thợ săn, một chiếc chân trần nhỏ xíu. Đứa nào lại chạy ra đây lúc tuyết còn chưa tan?
+
+Tần Mặc đã lau xong mặt bia. Cậu đứng dưới mái hiên, cố giấu bàn tay vừa chạm vào vết nứt. Cả hai đều đã thấy ánh sáng ấy.
+
+“Bà ơi, lúc nãy…”
+
+“Mặc này, cháu nhìn hộ bà xem chân trái hay chân phải?”
+
+Cậu cúi xuống. “Chân trái. Ngón cái quặp vào trong. Nó nhảy lò cò từ đầu ngõ đến đây.”
+
+“Thế mà bà cứ tưởng mình nuôi được một con hạc.”
+
+Cậu bật cười. Bà dúi giẻ lau vào tay cậu, bảo đem phơi rồi về ăn cơm. Đợi tiếng bước chân khuất sau rặng thông, bà mới đặt Bạch Thạch Đăng xuống ngang bậc đá. Một mũi giày vải đỏ thò ra dưới chân đế bia. Bên trong nhét đầy hạt thông.
+
+Bà đổ hạt vào túi áo, hong chiếc giày bên bếp. Đêm ấy, khi tiếng người đập cửa nổi lên khắp ngõ, bà xỏ nó vào đai lưng theo thói quen vẫn giắt đồ trẻ con bỏ quên.
+
+#### Một chiếc thôi · Sau đêm mặt nạ trắng · CH-01
+
+Đến sáng, người ta trải một tấm chiếu ngoài sân để ai nhặt được gì thì bỏ lên. Một quai gùi. Hai chiếc khóa đồng dính vào nhau. Cái cán rìu cháy cụt mà ba nhà cùng nhận.
+
+Hà Bà ngồi xuống, đặt chiếc giày đỏ ngay đầu chiếu.
+
+“Một chiếc thôi à?” Có người hỏi.
+
+Bà gật đầu. Một lúc lâu sau mới có tiếng đáp ở sau lưng.
+
+“Chiếc kia con đang đi.”
+
+Đứa bé chìa chân trái ra. Bà phủi tro ở kẽ ngón chân quặp, xỏ giày cho nó. Nó sờ một vòng trong lòng giày rồi ngước lên nhìn bà, môi run run.
+
+“Đây.” Bà mở túi áo. “Bà giữ cả đây.”
+
+Lúc ấy nó mới khóc. Hạt thông rơi lộp bộp xuống chiếu. Bà ngồi nhặt từng hạt với nó cho tới trưa.
+
+#### Chỗ để đèn · Sau Tân Ước, HL 2001 · CH-10
+
+Tần Mặc đi về phía bắc rồi, Tiểu Sương mới dám trèo lên xem. Con bé sờ dọc mặt bia đã liền, vừa sờ vừa hỏi ngày mai đến lượt nó giữ đèn thì đặt ở đâu cho sáng hết cả tấm.
+
+“Thử đi.” Hà Bà tháo đèn bên hông đưa cho nó.
+
+Tiểu Sương đặt đèn lên đỉnh bia. Bóng con bé đổ dài, che kín lối lên. Nó đem đèn xuống một bậc, rồi một bậc nữa. Đến bậc thấp nhất, nó trông thấy dưới tuyết có hai mầm thông bé bằng đầu kim.
+
+“Suýt nữa con giẫm phải.”
+
+Hà Bà kéo vạt áo ngồi xuống bên nó. “Ừ. Cứ để đèn ở đấy.”
+
 ## Vai trò trong gameplay
 - **Hướng dẫn mở đầu** (CH-01): nhiệm vụ lau bia, giới thiệu hệ võ hồn.
 - **Chẩn đoán võ hồn** cho người chơi (giải thích phẩm võ hồn, Hồn Căn).
