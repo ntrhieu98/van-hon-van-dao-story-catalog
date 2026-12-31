@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Xích Sa Binh",
+    "grade": "Thiên phẩm",
+    "file": "1-weapon.png"
+  },
+  {
+    "name": "Xích Sa Giáp",
+    "grade": "Thiên phẩm",
+    "file": "1-armor.png"
+  },
+  {
+    "name": "Xích Sa Ngoa",
+    "grade": "Thiên phẩm",
+    "file": "1-boots.png"
+  },
+  {
+    "name": "Xích Sa Giới",
+    "grade": "Thiên phẩm",
+    "file": "1-ring.png"
+  },
+  {
+    "name": "Viêm Sương Binh",
+    "grade": "Bảo Khí",
+    "file": "2-weapon.png"
+  },
+  {
+    "name": "Viêm Sương Giáp",
+    "grade": "Bảo Khí",
+    "file": "2-armor.png"
+  },
+  {
+    "name": "Viêm Sương Ngoa",
+    "grade": "Bảo Khí",
+    "file": "2-boots.png"
+  },
+  {
+    "name": "Viêm Sương Giới",
+    "grade": "Bảo Khí",
+    "file": "2-ring.png"
+  },
+  {
+    "name": "Vạn Tượng Binh",
+    "grade": "Linh Bảo",
+    "file": "3-weapon.png"
+  },
+  {
+    "name": "Vạn Tượng Giáp",
+    "grade": "Linh Bảo",
+    "file": "3-armor.png"
+  },
+  {
+    "name": "Vạn Tượng Ngoa",
+    "grade": "Linh Bảo",
+    "file": "3-boots.png"
+  },
+  {
+    "name": "Vạn Tượng Giới",
+    "grade": "Linh Bảo",
+    "file": "3-ring.png"
+  },
+  {
+    "name": "Diêu Quang Binh",
+    "grade": "Thánh Khí",
+    "file": "4-weapon.png"
+  },
+  {
+    "name": "Diêu Quang Giáp",
+    "grade": "Thánh Khí",
+    "file": "4-armor.png"
+  },
+  {
+    "name": "Diêu Quang Ngoa",
+    "grade": "Thánh Khí",
+    "file": "4-boots.png"
+  },
+  {
+    "name": "Diêu Quang Giới",
+    "grade": "Thánh Khí",
+    "file": "4-ring.png"
+  },
+  {
+    "name": "Thái Hằng Binh",
+    "grade": "Thần Khí",
+    "file": "5-weapon.png"
+  },
+  {
+    "name": "Thái Hằng Giáp",
+    "grade": "Thần Khí",
+    "file": "5-armor.png"
+  },
+  {
+    "name": "Thái Hằng Ngoa",
+    "grade": "Thần Khí",
+    "file": "5-boots.png"
+  },
+  {
+    "name": "Thái Hằng Giới",
+    "grade": "Thần Khí",
+    "file": "5-ring.png"
+  },
+  {
+    "name": "Khởi Nguyên Binh",
+    "grade": "Đạo Khí",
+    "file": "6-weapon.png"
+  },
+  {
+    "name": "Khởi Nguyên Giáp",
+    "grade": "Đạo Khí",
+    "file": "6-armor.png"
+  },
+  {
+    "name": "Khởi Nguyên Ngoa",
+    "grade": "Đạo Khí",
+    "file": "6-boots.png"
+  },
+  {
+    "name": "Khởi Nguyên Giới",
+    "grade": "Đạo Khí",
+    "file": "6-ring.png"
+  }
+]
