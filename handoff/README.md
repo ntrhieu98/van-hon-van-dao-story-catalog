@@ -8,6 +8,7 @@ Mỗi việc một dòng, chỉ dùng năm trạng thái: **Đang làm** · **S�
 
 | Trạng thái | Việc | Người nhận | Đang chờ |
 |---|---|---|---|
+| Đang làm | [Catalog V5 #159](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/159) | Claude | [Kiểm sheet, giao diện và chuyển động ở Sương Khẩu](2026-12-31/kiem-catalog-v5.md) |
 | Chờ duyệt | [Game #300](https://github.com/giathanh/van-hon-van-dao/issues/300) | Chủ dự án | [Bộ 66 icon đã kiểm đạt](2026-12-31/lich-su/396-sua-sau-kiem-395.md#kết-quả) |
 | Đang làm | [Cổ Lôi Giao và Thủ Đài Thạch Linh](2026-12-31/ra-soat-do-hoa.md) | Codex | [Sửa chỗ nối đứng sang chạy, thêm dáng chạy](2026-12-31/lich-su/396-sua-sau-kiem-395.md#5-hai-boss--36) |
 | Đang làm | [Tọa kỵ: rồng đứng yên và ba loài sau](2026-12-30/do-hoa-con-thieu.md#k-tọa-kỵ-mẫu-rồng-63), [#63](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/63) | Codex | [Vẽ bộ rồng đứng riêng, còn ba loài sau](2026-12-31/lich-su/396-sua-sau-kiem-395.md#4-rồng-đứng--63) |

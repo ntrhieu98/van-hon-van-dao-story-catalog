@@ -58,6 +58,15 @@ node tools/build-catalog.mjs --check  # chỉ kiểm tra, báo lỗi nếu HTML 
 
 File HTML được sinh ra nên không lưu vào git: clone về thì chạy lệnh đầu để có. Đừng sửa tay. Có lỗi thì script dừng và không ghi file.
 
+### Bản thử V5
+
+Giải nén gói riêng `V5-Catalog.zip` theo [bàn giao V5](handoff/2026-12-31/kiem-catalog-v5.md) bên ngoài repo. Đường dẫn `../V5` trỏ đến thư mục chứa `art/`, `sprites.json` và `prompts.json`. Mở `index.html` trong đó để xem Diễn võ, Danh mục, Túi đồ và Ngoại truyện ngoại tuyến.
+
+```sh
+node tools/build-v5.mjs ../V5          # dựng lại index.html và catalog.json
+node tools/build-v5.mjs ../V5 --check  # đối chiếu với dữ liệu truyện, VFX và bảng B7
+```
+
 ## Sửa ở đâu
 
 | Muốn sửa | Sửa ở |
