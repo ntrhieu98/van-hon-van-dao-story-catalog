@@ -168,7 +168,8 @@ function draw(elapsed){
   const w=stage.width,h=stage.height,ground=285,hero=player(),spell=skill(),rate=spell.frameMs;
   const allied=['bach-mach-quy-nguyen','hoi-xuan-lien-cham'].includes(spell.id);
 
-  const foe=allied?'CHR-001':$('enemy').value;
+  const ally=hero==='CHR-001'||hero==='CHR-001-spear'?'CHR-002':'CHR-001';
+  const foe=allied?ally:$('enemy').value;
   const healing=clips[spell.id].heal;
   const t=elapsed%(2020+rate*8),cast=t-1250,step=Math.floor(cast/rate),impact=cast-4*rate;
   const sign=state.flip?-1:1;
