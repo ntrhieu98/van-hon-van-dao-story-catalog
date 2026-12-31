@@ -13,7 +13,7 @@ Nguồn: `chibi-31-106-2/roi/npc-tho-ren.png`, 881 × 1300, gốc tọa độ tr
 |---|---|---|
 | 2, 12 · Dáng, tỉ lệ | Đạt | 3,4–3,7 đầu: đỉnh sọ y khoảng 60–110, cằm y ≈ 428, đế giày y = 1288–1298. Bản gốc khoảng 3,2, B7 khoảng 3,65. Giữ mặt, khăn, vóc chắc, áo và thế giơ búa |
 | 4 · Trang bị | Đạt | Bốn ngón và ngón cái ôm vòng cán búa. Tay kia tựa mặt đe, ngón phủ qua mép |
-| 6 · Đồng bộ | Đạt màu và ánh sáng, nét còn chờ | Viền ngoài khoảng 8 px, B7 khoảng 2,3 px khi cùng cao 1300 px. Xem [Chờ chủ dự án](#chờ-chủ-dự-án-codex-không-làm) |
+| 6 · Đồng bộ | Đạt | Viền ngoài khoảng 8 px, B7 khoảng 2,3 px khi cùng cao 1300 px. Chủ dự án đã chốt [giữ viền dày](#nét-viền-npc-làng) |
 | 7, 8, 11 · Đọc hình, tiếp đất | Đạt trên ảnh ghép | Ở 90 px nhận ra búa, đe và nghề trên cả hai nền. Đế giày sáng nên giày xa tách khỏi gỗ, kể cả trên nền đỏ |
 | Nền trong suốt | **Chưa đạt** | [Vệt xám đen](../../assets/imagegen/hieu-ung/ban-thu/31-kiem-claude-8/tho-ren-loi.png) giữa búa và tóc, x 199–222, y 273–305, alpha tới 198. Vệt dính vào tóc qua điểm ảnh mờ nên phép kiểm mảnh rời ở alpha 25 bỏ sót |
 | Đế gỗ | Lỗi nhỏ | Đáy có bậc gãy 4 px tại x ≈ 679, sinh ra khi kéo dài đáy gỗ. Không thấy ở 90 px |
@@ -36,7 +36,7 @@ Chép từ `chibi-31-106-2/` rồi lưu ở `assets/imagegen/sheets/characters/b
 - [ ] Ảnh khác biệt giữa hai bản chỉ có hai vùng nêu trên.
 - [ ] Phóng 10 lần hai vùng đó trên nền sáng và nền hồng: không còn vệt, không còn bậc.
 
-Chưa vẽ NPC khác. Claude kiểm lại đạt và chủ dự án chốt nét viền rồi mới nhân ra, chỉ cho người trưởng thành đứng thẳng.
+Chưa vẽ NPC khác. Claude kiểm lại đạt rồi mới nhân ra, chỉ cho người trưởng thành đứng thẳng, [giữ viền dày](#nét-viền-npc-làng).
 
 ### 2. Việc còn lại của bản 396
 
@@ -45,9 +45,12 @@ Làm sau việc 1, giữ nguyên [thứ tự, lời vẽ, tiêu chí và nơi l�
 - [#146](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/146): kiểm lại vòng GIF trên Chrome (đã quan sát khoảng 1010 thay vì 920 ms). Thử thay cặp 30 + 10 bằng 20 + 20 ms, kiểm lại mốc chạm.
 - [#151](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/151): clip đã đi giữa trụ hai đầu. Còn thiếu lượt đi trước và sau lan can, kiểm va chạm lỗ ván và bề rộng trong game.
 
+## Nét viền NPC làng
+
+Chủ dự án chốt ngày 31/12/2026: “Theo đề xuất”. **Giữ viền dày như bộ NPC hiện có**, không làm mảnh như B7: ở 90 px chỉ chênh khoảng nửa điểm ảnh, và viền dày giúp người tách khỏi nền. Đây là quyết định về nét, không phải duyệt hình. Khi vẽ NPC khác, B7 chỉ là mẫu tỉ lệ; độ dày viền lấy theo hình gốc của NPC đó.
+
 ## Chờ chủ dự án, Codex không làm
 
-- **Nét viền NPC làng:** giữ viền dày như bộ NPC hiện có, hay làm mảnh như B7? Claude đề xuất giữ viền dày: ở 90 px chỉ chênh khoảng nửa điểm ảnh, và viền dày giúp người tách khỏi nền.
 - [66 icon của game #300](lich-su/396-sua-sau-kiem-395.md#kết-quả) đã kiểm đạt, chờ duyệt.
 
 ## Giữ lại và không được ghi đè
