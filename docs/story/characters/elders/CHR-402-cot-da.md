@@ -18,8 +18,7 @@ sect_history:
   - {sect: SEC-02, from: 1900, to: 1955, role: "đệ tử → hộ pháp"}
   - {sect: SEC-02, from: 1955, to: null, role: "Chấp Pháp trưởng lão, người giữ truyền khẩu Huyết Sa"}
 weapons:
-  - {id: WPN-S02-B, from: 1920, to: 1950, note: "Liệt Sa Đao"}
-  - {id: WPN-S02-T, from: 1950, to: null, note: "Xích Nham Ma Đao (Tông khí)"}
+  - {id: WPN-S02-B, from: 1920, to: null, note: "Liệt Sa Đao (Tông khí)"}
 relations:
   - {to: CHR-302, kind: superior, note: "trung thần hai đời của Hạ Hầu Trấn"}
   - {to: CHR-003, kind: subordinate, note: "chủ trì phiên xét xử Liệt (EVT-103)"}
@@ -59,7 +58,7 @@ summary: "Chấp Pháp trưởng lão mù của Huyết Nham Đao Môn, người
 Nam.
 
 ## 5. Ngoại hình
-Cao gầy như cây khô, da sạm như đá đỏ. Hai hốc mắt quấn băng vải đen. Lưng đeo Xích Nham Ma Đao trong vỏ da lạc đà. Đi chân trần trên đá để "nghe" rung động. Giọng khàn, nói chậm, mỗi câu như đọc bản án.
+Cao gầy như cây khô, da sạm như đá đỏ. Hai hốc mắt quấn băng vải đen. Lưng đeo Liệt Sa Đao trong vỏ da lạc đà. Đi chân trần trên đá để "nghe" rung động. Giọng khàn, nói chậm, mỗi câu như đọc bản án.
 
 ## 6. Tính cách
 Nghiêm khắc tuyệt đối, công bằng tới lạnh lùng. Ông tin vào **quân luật lưu vong**: một môn phái từng bị cả thiên hạ đuổi đi chỉ sống được nhờ kỷ luật. Dưới lớp đá đó là nỗi đau của người đã chôn quá nhiều đệ tử. Ông không bao giờ tha thứ cho kẻ phản bội, nhưng cũng không bao giờ kết tội khi chưa có chứng cứ.
@@ -94,7 +93,7 @@ R8-T1 Động Hư Cảnh. Ông dừng ở R8-T1 suốt 23 năm vì thương tổ
 - Vòng 7 · Bách Độc Quy Tông · Ngọc Hoàn (52 000 năm) · săn · một Sa Hạt Vương 52 000 năm (cá thể vương, vượt dải thường của loài) hóa cuồng vì nhiễm năng lượng hỗn loạn từ Cốt Sơn (Thú Đình chấp thuận cho diệt, HL 1974) · độc vương → tuyệt kỹ: mọi dấu trên chiến trường hợp thành một, gây độc tức thời mang nhãn Phá Áp với mục tiêu mang ≥9 dấu (hồi chiêu 120 giây).
 
 ## 13. Thần binh / binh khí
-**Xích Nham Ma Đao** ([WPN-S02-T](../../systems/weapons.md)), Thánh khí, Tông khí. Ở R8, cấp đúng của ông là Thần, nên Thánh khí thấp hơn 1 cấp và B binh khí của ông là −8% ([cultivation-realms §4.1](../../systems/cultivation-realms.md)). Ông không quan tâm.
+**Liệt Sa Đao** ([WPN-S02-B](../../systems/weapons.md)), Bảo khí, Tông khí, đeo từ năm 1920. Ở R8, cấp đúng của ông là Thần, nên Bảo khí thấp hơn 2 cấp và B binh khí của ông là −15% ([cultivation-realms §4.1](../../systems/cultivation-realms.md)). Ông không quan tâm.
 
 ## 14. Tông môn
 Chấp Pháp trưởng lão của [SEC-02](../../factions/SEC-02-huyet-nham-dao-mon.md), người thực thi quân luật và giữ truyền khẩu Huyết Sa. Bia Lưu Đày do Hộ Bia trưởng lão Hạ Hầu Mặc Nương chăm giữ.
