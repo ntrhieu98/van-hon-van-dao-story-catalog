@@ -1,7 +1,5 @@
 #!/usr/bin/env node
-// Dựng bối cảnh một giai đoạn từ dữ liệu có cấu trúc (frontmatter) của story/: trạng thái đầu vào, trình tự
-// sự kiện, ai/thế lực/thần khí/địa điểm nào ra vào sân khấu, bí mật, và các dấu hiệu đáng soi.
-// Kết quả chỉ chỉ chỗ cần xem; phán đoán cốt truyện là việc của người review.
+// Build a stage overview from docs/story/ frontmatter for the reviewer.
 //
 // Chạy từ thư mục gốc dự án:
 //   node stage.mjs <P4 | CH-05 | EVT-120>   # bối cảnh giai đoạn chứa mục đó
@@ -14,11 +12,11 @@ import crypto from 'node:crypto';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
-const STORY = path.resolve('story');
+const STORY = path.resolve('docs/story');
 const REPORTS = path.join(STORY, 'reviews/stages');
 const die = (m) => { throw Object.assign(new Error(m), { known: true }); };
 process.on('uncaughtException', (e) => { console.error(e.known ? e.message : e.stack); process.exit(1); });
-if (!fs.existsSync(path.join(STORY, 'world/timeline.md'))) die('Không thấy story/world/timeline.md: hãy chạy từ thư mục gốc dự án.');
+if (!fs.existsSync(path.join(STORY, 'world/timeline.md'))) die('Không thấy docs/story/world/timeline.md: hãy chạy từ thư mục gốc dự án.');
 const { parseFrontmatter } = await import(pathToFileURL(path.join(STORY, 'tools/lib/frontmatter.mjs')).href);
 const { stages } = JSON.parse(fs.readFileSync(path.join(HERE, '../references/stages.json'), 'utf8'));
 
@@ -141,7 +139,7 @@ const rowsOf = (text) => Object.fromEntries(text.split('\n').filter((l) => l.sta
 
 const storyFiles = walk('.').map((f) => f.replace(/^\.\//, '')).filter((f) => !f.startsWith('reviews/'));
 function resolveFile(ref) {
-  const f = ref.replace(/^(\.{0,2}\/)*(story\/)?/, '');
+  const f = ref.replace(/^(\.{0,2}\/)*((?:docs\/)?story\/)?/, '');
   if (storyFiles.includes(f)) return path.join(STORY, f);
   if (fs.existsSync(path.resolve(ref))) return path.resolve(ref);
   if (fs.existsSync(path.join(REPORTS, path.basename(ref)))) return path.join(REPORTS, path.basename(ref));
@@ -324,7 +322,7 @@ out.push(`# ${S.id} · ${S.name}`, '', `Vai trò trong toàn truyện: ${S.role}
   `Giai đoạn trước: ${stages[S.i - 1]?.id ?? 'không có'} · Giai đoạn sau: ${stages[S.i + 1]?.id ?? 'không có'}`);
 
 h('1. Nguồn diễn biến – đọc trọn, theo thứ tự này');
-for (const x of sources(S)) out.push(`- story/${x.ref}`);
+for (const x of sources(S)) out.push(`- docs/story/${x.ref}`);
 
 h('2. Trình tự sự kiện');
 const tag = (id) => (byId[id] ? `${id}·${stageOf(byId[id].t).id}` : id);

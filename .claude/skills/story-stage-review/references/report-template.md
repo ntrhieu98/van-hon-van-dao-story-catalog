@@ -1,6 +1,6 @@
 # Mẫu báo cáo giai đoạn
 
-Ghi vào `story/reviews/stages/P<k>.md`. Script đọc báo cáo theo đúng số mục, tên cột và thứ tự dưới đây.
+Ghi vào `docs/story/reviews/stages/P<k>.md`. Script đọc báo cáo theo đúng số mục, tên cột và thứ tự dưới đây.
 
 ````markdown
 ---

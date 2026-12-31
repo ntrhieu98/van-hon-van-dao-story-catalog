@@ -52,6 +52,7 @@ Xem GIF ở cỡ trong game (người cao 90 px), tốc độ thật rồi chậ
 5. **Thú cưỡi:** thân có duỗi và uốn lượn, quay đúng hướng đi, người có ngồi trên lưng không?
 6. **Đồng bộ:** màu, nét, cỡ đầu, ánh sáng có khớp mẫu đã duyệt và các hình đứng cạnh không?
 7. **Nổi bật:** ở cỡ nhỏ có nhận ra ngay là ai, đang làm gì, và tách khỏi nền không? Chụp trong game đặt cạnh hình vẽ gốc: có còn nhận ra cùng gương mặt, tóc, áo không, hay nhỏ và vỡ nét như pixel?
+   Khi so bốn vai chính ở 90 px, tà áo, tóc và dáng đứng có gợi chất tu tiên mà vẫn đúng thân phận từng người không? Khi che tóc và trang sức, gương mặt, vai và bàn tay của các nhân vật nữ có nét nữ tính riêng, còn phân biệt được Thanh Y, Chiêu Nguyệt và nữ mặc định không?
 8. **Chiều sâu và tiếp đất:** Khi đi trước và sau đạo cụ, lớp che có đúng không? Bóng có bám chân trụ và cùng hướng sáng với map không? Texture tóc, áo và giày còn rõ trên nền sáng và tối ở 90 px không? Áo tối màu còn thấy nếp vải và tách khỏi quần trên nền đá, nền đêm không?
 9. **Thay đồ:** Đổi áo và vũ khí khi đứng, đi và đánh có làm hở thân, xuyên tóc, lệch tay hoặc sai thứ tự lớp không?
 10. **Chiêu và giao diện:** Vệt chiêu có xuất phát đúng nhịp tay, tách lớp trước sau, đủ lớn mà vẫn thấy mục tiêu và cảnh báo không? Có nhận ra công dụng từ icon 40 px khi che tên và phủ hồi chiêu không? Hình, màu và hướng có nhất quán với hiệu ứng trên map không?

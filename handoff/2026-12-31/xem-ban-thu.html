@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vạn Hồn Vạn Đạo · Bản thử 31/12</title>
+<style>
+body{max-width:1120px;margin:auto;padding:1rem;background:#101c27;color:#f6e8c8;font:16px/1.5 system-ui}
+nav{display:flex;gap:.8rem;flex-wrap:wrap;position:sticky;top:0;background:#101c27;padding:.8rem 0}
+select,a{color:#bfe9e1;background:#193041;border:1px solid #426271;border-radius:6px;padding:.45rem;font:inherit}
+article{padding-bottom:1rem;border-bottom:1px solid #426271}img{display:block;max-width:100%;margin:1rem 0}h2{font-size:1.2rem}
+</style>
+<h1>Vạn Hồn Vạn Đạo · Bản thử 31/12</h1>
+<p>Chưa duyệt · Xem trong workspace. Hai boss và rồng hiển thị cả hai hướng. Lựa chọn khổ màn hình áp dụng cho ba chiêu.</p>
+<p><a href="?v=2">Nữ Kiếm · Bản 2</a> <a href="?v=3">Nữ Kiếm · Bản 3</a></p>
+<nav>
+<select id="speed" aria-label="Tốc độ"><option value="1">Tốc độ thật</option><option value="4">Chậm ¼</option></select>
+<select id="side" aria-label="Hướng"><option value="phai">Phải</option><option value="trai">Trái</option></select>
+<select id="size" aria-label="Khổ"><option value="ngang">Ngang</option><option value="doc">Dọc</option></select>
+<select id="ground" aria-label="Nền nữ Kiếm"><option value="sang">Nữ Kiếm · Nền sáng</option><option value="toi">Nữ Kiếm · Nền tối</option></select>
+</nav><main></main>
+<script>
+const chars='sheets/characters/ban-thu/',nu=chars+'b7-nu-kiem-'+(location.search==='?v=2'?'2':'3')+'/'
+const items=[
+ ['Nữ Kiếm · Chạy',nu,'chay-H-N','chay-90-N.png'],
+ ['Nữ Kiếm · Vận công',nu,'van-H-N','van-bong.png'],
+ ['Rồng cưỡi','quai/ban-thu/toa-ky-rong-2/','bay','so.png'],
+ ['Cổ Lôi Giao và Thủ Đài Thạch Linh',chars+'boss-dong-31/','so','so.png'],
+ ...[['Lưu Vân Thứ','luu-van-thu'],['Tật Phong Hoàn','tat-phong-hoan'],['Thanh Phong Bất Tuyệt','thanh-phong-bat-tuyet']].map(([title,key])=>[title,'hieu-ung/ban-thu/31-chieu-kiem-2/'+key+'/','K-H','nhip.png'])
+]
+function show(){
+ const [speed,side,size,ground]=Array.from(document.querySelectorAll('select'),s=>s.value)
+ document.querySelector('main').innerHTML=items.map(([title,dir,file,board])=>{
+ const path='../../assets/imagegen/'+dir
+ const gif=path+file.replace('H',side).replace('K',size).replace('N',ground)+'-'+speed+'.gif'
+ return '<article><h2>'+title+'</h2><img alt="'+title+'" src="'+gif+'"><a href="'+path+board.replace('N',ground)+'">Xem các dáng</a></article>'
+ }).join('')
+}
+document.querySelector('nav').onchange=show
+show()
+</script></html>

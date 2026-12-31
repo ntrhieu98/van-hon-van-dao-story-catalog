@@ -6,6 +6,47 @@ Repo này giữ cốt truyện (`docs/story/`) và catalog hình để xem và d
 
 [Bàn giao cho Claude theo ngày](handoff/README.md)
 
+## Bắt đầu sau khi clone
+
+**Chỉ dựng catalog thì cần Node.js, không cần cài skill.** Nếu tiếp tục công việc của Claude hoặc Codex, mở thư mục gốc repo, đọc [AGENTS.md](AGENTS.md) và [bản bàn giao mới nhất](handoff/README.md). [CLAUDE.md](CLAUDE.md) dẫn tới cùng bộ quy tắc.
+
+### Thành phần có sẵn
+
+| Việc | Dùng gì |
+|---|---|
+| Kiểm mạch truyện | Skill Claude [`/story-stage-review`](.claude/skills/story-stage-review/SKILL.md) đi cùng repo. Xem trạng thái trước khi sửa để giữ các giai đoạn đã khóa. |
+| Vẽ và kiểm hình | Repo có agent Codex [`ve_hinh`](.codex/agents/ve-hinh.toml) và agent Claude [`kiem-hinh`](.claude/agents/kiem-hinh.md). Codex cần có công cụ tạo ảnh và skill hệ thống [`imagegen` của OpenAI](https://github.com/openai/skills/tree/main/skills/.system/imagegen). Chỉ chép `SKILL.md` sẽ không cấp quyền tạo ảnh. |
+| Đánh giá và bàn giao | Claude kiểm theo [12 tiêu chí Studio](AGENTS.md#studio-game-review-đồ-họa). Cả hai dùng [quy trình bàn giao của repo](AGENTS.md#tự-động-bàn-giao), bỏ qua skill `handoff` cài chung. |
+
+### Bộ skill bổ sung theo công việc
+
+Chọn dòng phù hợp. Các lệnh dùng [CLI Skills](https://github.com/vercel-labs/skills) qua `npx`. Cờ `-g` cài cho người dùng hiện tại, ngoài thư mục repo. Nếu chỉ dùng một agent, giữ tên đó sau `-a`.
+
+| Công việc | Repo nguồn và skill |
+|---|---|
+| Sprite, hiệu ứng, giao diện và chơi thử bản web | [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) · `create-game-assets`, `game-visuals`, `game-feel`, `game-ui-ux`, `web-game-playtest` |
+| Kiểm thay đổi, tìm nguyên nhân lỗi, thống nhất thuật ngữ | [mattpocock/skills](https://github.com/mattpocock/skills) · `code-review`, `diagnosing-bugs`, `domain-modeling` |
+| Quản lý workspace và automation khi dùng Orca | [stablyai/orca](https://github.com/stablyai/orca) · `orca-cli`. Cài skill không tự bật [vòng tự động](AGENTS.md#vòng-tự-động). |
+
+```sh
+npx skills add gamedev-skills/awesome-gamedev-agent-skills -g -a claude-code codex -s create-game-assets game-visuals game-feel game-ui-ux web-game-playtest
+npx skills add mattpocock/skills -g -a claude-code codex -s code-review diagnosing-bugs domain-modeling
+npx skills add stablyai/orca -g -a claude-code codex -s orca-cli
+```
+
+### Kiểm tra trước khi nhận việc
+
+Chạy từ thư mục gốc. Lệnh đầu liệt kê các skill cài ở cấp người dùng. Lệnh thứ hai kiểm tra riêng dữ liệu của skill đi cùng repo.
+
+```sh
+npx skills list -g
+node .claude/skills/story-stage-review/scripts/stage.mjs --status
+```
+
+Để kiểm ảnh, chuẩn bị Python 3 và Pillow. Một số script cắt và đo dùng thêm NumPy và OpenCV. Nếu bàn giao dẫn tới ảnh thử bị thiếu, cần quyền đọc [kho drafts riêng tư](https://github.com/ntrhieu98/van-hon-van-dao-art-drafts/releases) và khôi phục theo hướng dẫn của bản phát hành tương ứng. Dùng GitHub CLI (`gh auth status`) để kiểm tra đăng nhập trước khi tải hoặc làm việc với [issue](docs/agents/issue-tracker.md).
+
+Mở phiên mới của agent ghi ở dòng **Người nhận** và nhắn “Đọc handoff mới nhất rồi tiếp tục.”
+
 ## Dựng catalog
 
 Dựng catalog từ ảnh có sẵn chỉ cần Node. Chạy thêm `node tools/build-catalog.mjs --imagegen` để tạo bản duyệt riêng, chỉ được trên máy có [hình chưa duyệt](#hình-chưa-duyệt). Xem [hướng dẫn cắt sheet mới](assets/imagegen/README.md).
