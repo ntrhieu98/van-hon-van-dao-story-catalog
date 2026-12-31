@@ -198,3 +198,63 @@ Tám icon nông sản, ngày 31/12/2026.
 - `assets/imagegen/hieu-ung/nong-san-1/i-*.png` · 31/12/2026 · "#2: OK"
 - `assets/imagegen/hieu-ung/nong-san-1/sua-*.png` · 31/12/2026 · "#2: OK"
 - `assets/imagegen/hieu-ung/nong-san-1/thit-heo.png` · 31/12/2026 · "#2: OK"
+
+Mười mục trong [bản mời duyệt V4](2026-12-31/lich-su/386-moi-duyet-v4.md), ngày 31/12/2026. Chủ dự án trả lời "OK" cho câu "Bạn có đồng ý đưa hình mục 1–8 vào bộ V4 đang dùng và lên repo công khai (chưa phát hành vào game), nhận Lạc Thanh Y 3,8 đầu, và duyệt tranh nền ba làng nhưng bỏ lớp che không?".
+
+- **Chưa duyệt phát hành vào game.** Muốn đưa vào gói hình của game thì hỏi riêng.
+- **Mục 9:** nhận Lạc Thanh Y khoảng 3,8 đầu. Ngoại lệ này chỉ cho Thanh Y, người khác vẫn 3,3–3,7.
+- **Mục 10:** bỏ cách làm lớp che cắt từ tranh và clip đi thử của ba làng. Khi đưa làng vào game thì tách nhà, cây, lan can thành đạo cụ rời.
+
+- `assets/imagegen/sheets/characters/ban-thu/b7-thuong-3/frame-*.png` · 31/12/2026 · "OK" · mục 1, nam Thương, khung đã ghép
+- `assets/imagegen/sheets/characters/ban-thu/b7-thuong-3/body-*.png` · 31/12/2026 · "OK" · mục 1, nam Thương, lớp thân
+- `assets/imagegen/sheets/characters/ban-thu/b7-thuong-3/hand-*.png` · 31/12/2026 · "OK" · mục 1, nam Thương, lớp ngón tay
+- `assets/imagegen/sheets/characters/ban-thu/b7-truong-3/frame-*.png` · 31/12/2026 · "OK" · mục 1, nam Trượng, khung đã ghép
+- `assets/imagegen/sheets/characters/ban-thu/b7-truong-3/body-*.png` · 31/12/2026 · "OK" · mục 1, nam Trượng, lớp thân
+- `assets/imagegen/sheets/characters/ban-thu/b7-truong-3/hand-*.png` · 31/12/2026 · "OK" · mục 1, nam Trượng, lớp ngón tay
+- `assets/imagegen/sheets/characters/ban-thu/b7-cung-4/frame-*.png` · 31/12/2026 · "OK" · mục 1, nam Cung, khung đã ghép. Trừ khung 10 và 11, dùng `b7-cung-5`
+- `assets/imagegen/sheets/characters/ban-thu/b7-cung-4/body-*.png` · 31/12/2026 · "OK" · mục 1, nam Cung, lớp thân
+- `assets/imagegen/sheets/characters/ban-thu/b7-cung-4/hand-*.png` · 31/12/2026 · "OK" · mục 1, nam Cung, lớp ngón tay
+- `assets/imagegen/sheets/characters/ban-thu/b7-quat-4/frame-*.png` · 31/12/2026 · "OK" · mục 1, nam Quạt, khung đã ghép
+- `assets/imagegen/sheets/characters/ban-thu/b7-quat-4/body-*.png` · 31/12/2026 · "OK" · mục 1, nam Quạt, lớp thân
+- `assets/imagegen/sheets/characters/ban-thu/b7-quat-4/hand-*.png` · 31/12/2026 · "OK" · mục 1, nam Quạt, lớp ngón tay
+- `assets/imagegen/sheets/characters/ban-thu/b7-but-4/frame-*.png` · 31/12/2026 · "OK" · mục 1, nam Bút, khung đã ghép
+- `assets/imagegen/sheets/characters/ban-thu/b7-but-4/body-*.png` · 31/12/2026 · "OK" · mục 1, nam Bút, lớp thân
+- `assets/imagegen/sheets/characters/ban-thu/b7-but-4/hand-*.png` · 31/12/2026 · "OK" · mục 1, nam Bút, lớp ngón tay
+- `assets/imagegen/sheets/characters/ban-thu/b7-quyen-4/frame-*.png` · 31/12/2026 · "OK" · mục 1, nam Quyền, khung đã ghép
+- `assets/imagegen/sheets/characters/ban-thu/b7-quyen-4/body-*.png` · 31/12/2026 · "OK" · mục 1, nam Quyền, lớp thân
+- `assets/imagegen/sheets/characters/ban-thu/b7-dao-tho-3/frame-*.png` · 31/12/2026 · "OK" · mục 2, nam Đao thở, khung đã ghép
+- `assets/imagegen/sheets/characters/ban-thu/b7-dao-tho-3/body-*.png` · 31/12/2026 · "OK" · mục 2, nam Đao thở, lớp thân
+- `assets/imagegen/sheets/characters/ban-thu/b7-dao-tho-3/hand-*.png` · 31/12/2026 · "OK" · mục 2, nam Đao thở, lớp ngón tay
+- `assets/imagegen/sheets/characters/ban-thu/b7-cung-5/frame-10.png` · 31/12/2026 · "OK" · mục 1, nam Cung. Chỉ đổi mũi tên như đã báo trong bản mời duyệt; **Claude kiểm đạt mới được `ship`**
+- `assets/imagegen/sheets/characters/ban-thu/b7-cung-5/frame-11.png` · 31/12/2026 · "OK" · mục 1, nam Cung. Chỉ đổi mũi tên như đã báo trong bản mời duyệt; **Claude kiểm đạt mới được `ship`**
+- `assets/imagegen/sheets/characters/ban-thu/b7-nu-9/frame-*.png` · 31/12/2026 · "OK" · mục 3, nữ mặc định, thở và chạy
+- `assets/imagegen/sheets/characters/ban-thu/b7-nu-9/idle.png` · 31/12/2026 · "OK" · mục 3, nữ mặc định
+- `assets/imagegen/sheets/characters/ban-thu/b7-nu-9/manh/chay-*.png` · 31/12/2026 · "OK" · mục 3, lớp thân chạy
+- `assets/imagegen/sheets/characters/ban-thu/b7-nu-9/manh/dau.png` · 31/12/2026 · "OK" · mục 3, lớp đầu
+- `assets/imagegen/sheets/characters/ban-thu/b7-nu-9/manh/toc.png` · 31/12/2026 · "OK" · mục 3, lớp tóc
+- `assets/imagegen/sheets/characters/ban-thu/b7-nu-9/manh/than.png` · 31/12/2026 · "OK" · mục 3, lớp thân đứng
+- `assets/imagegen/sheets/characters/ban-thu/b7-story-5/tan-mac/idle.png` · 31/12/2026 · "OK" · mục 4, Tần Mặc
+- `assets/imagegen/sheets/characters/ban-thu/b7-story-3/ha-hau-liet/dau-lon.png` · 31/12/2026 · "OK" · mục 4, Hạ Hầu Liệt
+- `assets/imagegen/sheets/characters/ban-thu/b7-story-5/tieu-chieu-nguyet/idle.png` · 31/12/2026 · "OK" · mục 4, Tiêu Chiêu Nguyệt
+- `assets/imagegen/sheets/characters/ban-thu/b7-story-5/lac-thanh-y/idle.png` · 31/12/2026 · "OK" · mục 9, Lạc Thanh Y, nhận tỉ lệ khoảng 3,8 đầu
+- `assets/imagegen/hieu-ung/ban-thu/31-tuyet-ky-20/but/guard.png` · 31/12/2026 · "OK" · mục 5, tuyệt kỹ Bút, dáng người
+- `assets/imagegen/hieu-ung/ban-thu/31-tuyet-ky-20/but/coil.png` · 31/12/2026 · "OK" · mục 5, tuyệt kỹ Bút, dáng người
+- `assets/imagegen/hieu-ung/ban-thu/31-tuyet-ky-20/but/the.png` · 31/12/2026 · "OK" · mục 5, tuyệt kỹ Bút, dáng người
+- `assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-9/but/cong-dong.png` · 31/12/2026 · "OK" · mục 5, lớp hình mà tuyệt kỹ Bút đã duyệt đang dùng
+- `assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-9/but/cong-mo.png` · 31/12/2026 · "OK" · mục 5, lớp hình mà tuyệt kỹ Bút đã duyệt đang dùng
+- `assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-9/but/khoa.png` · 31/12/2026 · "OK" · mục 5, lớp hình mà tuyệt kỹ Bút đã duyệt đang dùng
+- `assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-9/but/nguoi.png` · 31/12/2026 · "OK" · mục 5, lớp hình mà tuyệt kỹ Bút đã duyệt đang dùng
+- `assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-9/but/nui-1.png` · 31/12/2026 · "OK" · mục 5, lớp hình mà tuyệt kỹ Bút đã duyệt đang dùng
+- `assets/imagegen/hieu-ung/ban-thu/30-tuyet-ky-9/but/nui-2.png` · 31/12/2026 · "OK" · mục 5, lớp hình mà tuyệt kỹ Bút đã duyệt đang dùng
+- `assets/imagegen/hieu-ung/ban-thu/31-tuyet-ky-17/thuong/rong-5.png` · 31/12/2026 · "OK" · mục 5, tuyệt kỹ Thương, không có lớp mực
+- `assets/imagegen/hieu-ung/ban-thu/31-tuyet-ky-17/thuong/nguoi.png` · 31/12/2026 · "OK" · mục 5, tuyệt kỹ Thương, không có lớp mực
+- `assets/imagegen/hieu-ung/ban-thu/31-tuyet-ky-17/thuong/p2/the-thu-b7.png` · 31/12/2026 · "OK" · mục 5, tuyệt kỹ Thương, không có lớp mực
+- `assets/imagegen/hieu-ung/ban-thu/31-tuyet-ky-17/thuong/p2/lay-da-b7.png` · 31/12/2026 · "OK" · mục 5, tuyệt kỹ Thương, không có lớp mực
+- `assets/imagegen/hieu-ung/ban-thu/30-map-quai-2/linh-tho/[adhirw]*.png` · 31/12/2026 · "OK" · mục 6, Linh Thỏ, sáu dáng
+- `assets/imagegen/hieu-ung/ban-thu/30-map-quai-2/linh-ho/stalk.png` · 31/12/2026 · "OK" · mục 6, Linh Hồ, dáng rình. Các dáng khác đã duyệt trong `quai-v4-5`
+- `assets/imagegen/hieu-ung/ban-thu/30-map-quai-2/tuyet-lang/approach.png` · 31/12/2026 · "OK" · mục 6, Tuyết Lang, dáng áp sát. Các dáng khác đã duyệt trong `quai-v4-5`
+- `assets/imagegen/hieu-ung/ban-thu/31-trung-don-3/*-[0-3].png` · 31/12/2026 · "OK" · mục 7, sáu hiệu ứng, mỗi loại bốn khung
+- `assets/imagegen/hieu-ung/ban-thu/31-icon-3/[1-6]-*.png` · 31/12/2026 · "OK" · mục 8, 24 icon đồ rơi
+- `assets/imagegen/hieu-ung/ban-thu/30-lang-net-5/kinh/scene/map.webp` · 31/12/2026 · "OK" · mục 10, chỉ tranh nền Chiêu Kinh. Lớp che không duyệt
+- `assets/imagegen/hieu-ung/ban-thu/30-lang-net-5/nham/scene/map.webp` · 31/12/2026 · "OK" · mục 10, chỉ tranh nền Huyết Nham Hiệp. Lớp che không duyệt
+- `assets/imagegen/hieu-ung/ban-thu/30-lang-net-5/son/scene/map.webp` · 31/12/2026 · "OK" · mục 10, chỉ tranh nền Thiên Phong Sơn. Lớp che không duyệt

@@ -1,7 +1,7 @@
 # Kiểm bản sửa V4 lần 3 · 31/12/2026
 
 **Người nhận: Claude.**
-**Trạng thái: Xong.** Kết quả ở [bản mời duyệt](../moi-duyet-v4.md).
+**Trạng thái: Xong.** Kết quả ở [bản mời duyệt](386-moi-duyet-v4.md).
 
 Kiểm độc lập theo [yêu cầu và ảnh lỗi 384](384-sua-v4-lan-3.md) và Studio review trong AGENTS.md. Các liên kết ảnh mở trong workspace. Codex đã xem khung tĩnh và bảng ảnh, chưa xem liên tục ở tốc độ thật và ¼, chưa chạy trong game. Nếu cùng lỗi vẫn còn sau lần sửa thứ ba, giao Chủ dự án quyết, nhất là tay chạy Quyền và đường đi ba làng.
 
