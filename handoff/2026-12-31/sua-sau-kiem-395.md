@@ -3,7 +3,7 @@
 **Người nhận: Codex.**
 **Trạng thái: Sẵn sàng.**
 
-Claude đã kiểm #134 đến #151 theo [bản 395](lich-su/395-kiem-story-icon.md). Bộ 66 icon đạt. Năm người, một chiêu, hai boss, rồng đứng và hai clip cầu cần sửa. Ba thanh đao, tỉ lệ 202 và tỉ lệ NPC chibi [chờ chủ dự án](#chờ-chủ-dự-án-codex-không-làm), Codex không làm phần đó.
+Claude đã kiểm #134 đến #151 theo [bản 395](lich-su/395-kiem-story-icon.md). Bộ 66 icon đạt. Năm người, một chiêu, hai boss, rồng đứng và hai clip cầu cần sửa. Ba người đeo đao đã được chủ dự án quyết, xem [mục 3b](#3b-ba-người-đeo-đao--55). Tỉ lệ 202 và tỉ lệ NPC chibi [chờ chủ dự án](#chờ-chủ-dự-án-codex-không-làm), Codex không làm phần đó.
 
 Số đầu đo từ đỉnh sọ đến cằm, đặt vạch bằng mắt nên sai khoảng 0,2. GIF chỉ xem từng khung tách ra, **chưa xem chạy liên tục** và chưa chạy trong game.
 
@@ -17,7 +17,7 @@ Số đầu đo từ đỉnh sọ đến cằm, đặt vạch bằng mắt nên 
 | [#137](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/137) · 402 Cốt Đà | Chưa đạt, lần ba | 2,7–3,0 đầu, mất dáng cao gầy. [Cuối vỏ lệch trục chuôi](../../assets/imagegen/hieu-ung/ban-thu/31-kiem-claude-7/402-truc.png) khoảng 9 px ở cỡ 90 px |
 | [#138](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/138) · 602 Mã Lục | Chưa đạt | [Lưng gần thẳng](../../assets/imagegen/hieu-ung/ban-thu/31-kiem-claude-7/602-cu-moi.png), hồ sơ ghi hơi gù và bản cũ gù rõ. Hai răng vàng, 5 + 4 nhẫn đúng. Khoảng 3,8 đầu, sát trần |
 | [#139](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/139) · 308 Cơ Huyền | Chưa đạt | [Thêu và viền áo thành vàng](../../assets/imagegen/hieu-ung/ban-thu/31-kiem-claude-7/308-cu-moi.png), bản cũ xám bạc. Mặt quá trẻ, không có nếp nhăn. Đĩa và mắt đen đúng, 3,65–3,75 đầu |
-| [#140](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/140) · 204 Hạ Hầu Tranh | Chưa đạt | [Sẹo thành vết cào đỏ ở cả hai bên ngực](../../assets/imagegen/hieu-ung/ban-thu/31-kiem-claude-7/204-nguc.png), hồ sơ là một vết bỏng từ cổ xuống ngực trái. Chuôi khác 402, trong khi bản 394 yêu cầu cùng thanh. Ống viền vàng dưới khóa đai dễ nhìn thành chuôi thứ hai. 3,3–3,4 đầu |
+| [#140](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/140) · 204 Hạ Hầu Tranh | Chưa đạt | [Sẹo thành vết cào đỏ ở cả hai bên ngực](../../assets/imagegen/hieu-ung/ban-thu/31-kiem-claude-7/204-nguc.png), hồ sơ là một vết bỏng từ cổ xuống ngực trái. Chuôi không giống [Xích Nham Ma Đao đã duyệt](../duyet.md). Ống viền vàng dưới khóa đai dễ nhìn thành chuôi thứ hai. 3,3–3,4 đầu |
 | [#141](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/141) · 310 Tiêu Hoằng | Chưa đạt | [Trông 35–45 tuổi](../../assets/imagegen/hieu-ung/ban-thu/31-kiem-claude-7/310-mat.png), hồ sơ 62. Râu cằm mất hẳn ở 90 px. 3,6–3,9 đầu tính cả mũ, 3,3–3,5 nếu bỏ phần mũ nhô |
 | [#142](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/142) · 202 Lệ Thừa Chu | Đạt chi tiết, chờ chốt tỉ lệ | Nhẫn ngọc, miếng vá, viền đúng. Tính cả râu là 3,7 đầu, [ước cằm dưới râu](../../assets/imagegen/hieu-ung/ban-thu/31-kiem-claude-7/do-dau.png) là 3,9–4,1 |
 | [#143](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/143) · 504 Trình Dĩ | Chưa đạt | [Da thành tím nhạt](../../assets/imagegen/hieu-ung/ban-thu/31-kiem-claude-7/504-mat.png) thay vì trắng xanh nên môi tím chìm vào da. Cằm lún phún râu, ngón ngắn, kim trông như tua vít |
@@ -72,6 +72,59 @@ Chỉ sửa lỗi ghi dưới, giữ mọi thứ khác. Làm 404 trước.
 - [ ] 3,3–3,7 đầu, không quá 3,8. Có bảng cũ, bản 7 và bản mới cạnh nhau ở 90 và 270 px.
 - [ ] Xóa nhiễu alpha dưới 60 ngoài thân. Sáu tệp 404, 302, 402, 308, 310, 202 của bản 7 có nhiễu này, làm `getbbox()` tính sai cỡ người, nặng nhất ở 310 và 402.
 
+### 3b. Ba người đeo đao · [#55](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/55)
+
+Chủ dự án quyết ngày 31/12/2026: “Cốt Đà đeo đao khác, tách đao thành lớp riêng”. Lưu ở `b7-story-8/<mã>/`.
+
+Mỗi người một thanh, **không ai cùng thanh với ai**. Phần này thay câu “cùng thanh với 402” của bản 394.
+
+| Mã | Đao | Lớp đao lấy từ đâu | Ảnh 1, thân |
+|---|---|---|---|
+| 402 Cốt Đà | Liệt Sa Đao trong vỏ da lạc đà | Vẽ mới. Giữ kiểu chuôi đỏ, đầu đồng của `b7-story-6/402`, không thêm ngọc hay lửa | `b7-story-6/402/idle.png` |
+| 302 Hạ Hầu Trấn | [Huyết Nguyệt Đao](../../docs/story/weapons/divine/WPN-D02-huyet-nguyet-dao.md), không vỏ | Vẽ mới. Giữ chuôi đen của `b7-story-7/302` | `b7-story-7/302/idle.png` |
+| 204 Hạ Hầu Tranh | Xích Nham Ma Đao, không vỏ | **Không vẽ lại.** Dùng `b7-vu-khi-story-2/roi/xich-nham-ma-dao.png` đã duyệt 30/12/2026. Máy nào thiếu thì lấy tệp `v4-05.zip` trong bản sao riêng tư `drafts-2026-12-31-v4` | `b7-story-7/204/idle.png` |
+
+402 quay về bản 6 vì bản đó còn dáng cao gầy và đo 3,7 đầu; lỗi của nó chỉ là đao gãy trục. Bản 7 sửa đao nhưng làm đầu to thành 2,7–3,0.
+
+**Làm 402 trước.** Tự soi đạt đủ tiêu chí rồi mới làm 302 và 204, vì đây là cách ghép mới.
+
+1. **Vẽ thân không có đao.** Không dùng lời vẽ chung của bản 394, vì câu “giữ đạo cụ” và “vũ khí xuyên qua nắm tay” trái với việc này. Ảnh 2 vẫn là mẫu cỡ đầu ở bảng 394.
+2. **Vẽ lớp đao** thành một PNG liền từ đầu chuôi tới mũi hoặc cuối vỏ, kể cả đoạn sẽ bị thân che.
+3. **Ghép bằng script:** lớp đao nằm **sau** lớp thân. Chỉ dời, xoay, phóng đều hoặc lật gương cả hình; không cắt đôi, không bẻ, không sơn thêm lên chỗ nối. Ghi `khung.csv` với các cột `layer,x,y,angle,scale,z`.
+
+Lời vẽ thân, thay `[FIX]` bằng câu của từng người:
+
+```text
+Image 1 = the character to keep: same face, age, hair, costume, colors, pose, head size, body height and leg length. Image 2 = check of the head-to-body ratio ONLY. Do NOT copy the person, hair or clothes of image 2.
+Redraw image 1 as ONE full-body chibi game sprite with NO weapon: remove the saber, hilt, blade and scabbard completely, and paint the cloth, hair or empty transparent background that was behind them. Keep the leather strap across the chest. Both hands are relaxed and empty.
+[FIX]
+Change nothing else. Three-quarter view facing SCREEN RIGHT, same painted 2.5D shading, thin ink contour, warm light from upper left. Exactly two arms, two feet, five fingers per hand.
+Fully transparent background including every gap between hair strands, arms, robe and legs. No white halo, ground, shadow, text or extra objects.
+```
+
+- **402:** `Tall gaunt blind old man, thin as a dry tree, barefoot, black blindfold. Keep the exact slim build and the head size of image 1; do not enlarge the head.`
+- **302:** `Exactly three parallel claw-shaped burn scars, clearly separated, running from the side of the neck down onto the bare upper chest. Count them: three.`
+- **204:** `Exactly one old burn scar: a single continuous band of healed, slightly shiny skin from the neck down to HIS left chest. No red scratches, no scars on the other side. Remove the gold-trimmed tube hanging under the belt buckle and paint plain cloth there. Also remove the red tassel hanging from the saber hilt; keep the red hair ribbon.`
+
+Lời vẽ lớp đao cho 402 và 302, thay `[SABER]`:
+
+```text
+Image 1 = style, line, light and hilt design only. Do NOT draw the person.
+One single weapon, entire object visible from pommel to tip, lying on one unbroken axis, isolated and centered with wide margin.
+[SABER]
+Same painted 2.5D shading and thin ink contour as image 1, warm light from upper left. Fully transparent background. No hands, strap, person, glow, particles, ground, shadow or text.
+```
+
+- **402:** `A plain, well-used desert saber fully sheathed in a stitched camel-leather scabbard. Dark red wrapped hilt, brass pommel and red guard as in image 1. Hilt and scabbard share one straight center line. No gems, no gold filigree.`
+- **302:** `A massive unsheathed great saber with a blade curved like a crescent moon, black spine and dark crimson cutting edge. Black wrapped hilt with bronze pommel and guard as in image 1. Hilt and blade flow in one smooth curve.`
+
+- [ ] Mỗi người có `body.png`, `dao.png`, `khung.csv`, script ghép và `idle.png` đã ghép. Riêng 204, `dao.png` giống tệp đã duyệt từng byte.
+- [ ] Tắt lớp đao: thân không còn chuôi, lưỡi hay vỏ, không thủng hay nhòe ở chỗ đao từng nằm.
+- [ ] Bật lớp đao: đầu chuôi và mũi hoặc cuối vỏ đúng một trục, đao nằm sau tóc, vai và áo.
+- [ ] Cả ba đạt 3,3–3,7 đầu, không ai quá 3,8. 402 vẫn cao gầy khi đặt cạnh bản 6.
+- [ ] 302 đúng ba sẹo. 204 đúng một vết bỏng bên ngực trái, không còn ống vàng.
+- [ ] Bảng ba người cạnh nhau ở 90 và 270 px trên nền sáng và tối: ba thanh đao khác nhau rõ. Xóa nhiễu alpha dưới 60 ngoài thân.
+
 ### 4. Rồng đứng · [#63](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/63)
 
 Lưu ở `toa-ky-rong-4/`. Vẽ bộ dáng đứng riêng, không dùng lại hình bay. Thân uốn nhẹ, đuôi quét hẹp hơn hẳn: Claude đề xuất ngọn đuôi không quá 110 px trên khung cao 760, khoảng một phần ba bản hiện tại. Giữ 2.400 ms, nhịp yên ±3 px và hông trùng yên trong sai số 2 px như bản này, vì hai điểm đó đã đạt.
@@ -89,15 +142,17 @@ Lưu ở `boss-noi-31-2/`. Giữ nguyên hai ảnh đứng đã duyệt.
 
 ### 6. Hai việc hết bị chặn, làm sau năm việc trên
 
+Làm sau cả mục 3b.
+
 - [Bảy hệ nữ còn lại](lich-su/382-sua-v4-lan-2.md#3-bốn-vai-chính-và-nữ-mặc-định--55), theo mẫu nữ Kiếm bản 3 đã đạt.
 - [#152](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/152) và [#153](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/153): [áo có phom riêng và cánh](../2026-12-30/viec-sau-duyet.md#việc-f-áo-có-phom-riêng-và-cánh-biết-vỗ). Chỉ phác để chủ dự án chọn, chưa vẽ bộ đầy đủ.
 
 ## Chờ chủ dự án, Codex không làm
 
-1. **Ai giữ Xích Nham Ma Đao.** Quyết trước mục 2. [Hồ sơ Cốt Đà](../../docs/story/characters/elders/CHR-402-cot-da.md) ghi ông giữ từ 1950 đến nay. [Hồ sơ Tranh](../../docs/story/characters/antagonists/CHR-204-ha-hau-tranh.md) ghi trộm từ kho năm 1997, giữ đến 2000. [Hồ sơ Trấn](../../docs/story/characters/leaders/CHR-302-ha-hau-tran.md) ghi ông trả về kho năm 1931 và dùng lại từ 2001. Đề xuất: Cốt Đà đeo một thanh đao khác. Khi đó chuôi 402 không cần giống 204.
-2. **Ba thanh đao, [#136](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/136) [#137](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/137) [#140](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/140).** 302 và 402 đã vẽ ba lần. Đề xuất: “Cho tách đao thành lớp riêng cho 302, 402 và 204, căn đầu 402 theo B7, sửa ba sẹo 302”. Sẹo 204 sửa cùng lượt để khỏi vẽ hai lần.
-3. **Tỉ lệ 12 NPC, [#149](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/149).** [Bản 344](../2026-12-30/lich-su/344-sua-map-chibi-icon-ve-lang.md) cho qua vì đo B7 cũng chỉ khoảng 3,0 đầu. Đo lại [trên cùng bảng](../../assets/imagegen/hieu-ung/ban-thu/31-kiem-claude-7/chibi-dau.png), B7 là 3,6–3,7, còn NPC phần lớn 2,9–3,3. Lý do cũ không còn đúng. Chọn giữ NPC đầu to hơn, hoặc vẽ lại theo B7.
-4. **Tỉ lệ 202, [#142](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/142).** Nhận như hiện tại, hoặc vẽ đầu to thêm.
+1. **Tỉ lệ 12 NPC, [#149](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/149).** [Bản 344](../2026-12-30/lich-su/344-sua-map-chibi-icon-ve-lang.md) cho qua vì đo B7 cũng chỉ khoảng 3,0 đầu. Đo lại [trên cùng bảng](../../assets/imagegen/hieu-ung/ban-thu/31-kiem-claude-7/chibi-dau.png), B7 là 3,6–3,7, còn NPC phần lớn 2,9–3,3. Lý do cũ không còn đúng. Chọn giữ NPC đầu to hơn, hoặc vẽ lại theo B7.
+2. **Tỉ lệ 202, [#142](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/142).** Nhận như hiện tại, hoặc vẽ đầu to thêm.
+
+Chủ dự án bảo Cốt Đà đeo đao khác nhưng chưa nêu tên. Claude chọn Liệt Sa Đao vì ông đã đeo nó từ 1920. Muốn thanh khác thì đổi trong [hồ sơ](../../docs/story/characters/elders/CHR-402-cot-da.md) và lớp `dao.png`, không phải vẽ lại thân.
 
 Chủ dự án cũng cần xem GIF chạy thật, vì Claude chỉ xem được từng khung: [boss](../../assets/imagegen/sheets/characters/ban-thu/boss-noi-31/so-1.gif) · [Lưu Vân Thứ](../../assets/imagegen/hieu-ung/ban-thu/31-chieu-kiem-3/luu-van-thu/) · [rồng](../../assets/imagegen/quai/ban-thu/toa-ky-rong-3/dung-1.gif) · [cầu đá](../../assets/imagegen/hieu-ung/ban-thu/31-clip-111/cau-da.gif) · [cầu gỗ](../../assets/imagegen/hieu-ung/ban-thu/31-clip-111/cau.gif). Các bản này đều sẽ sửa, nên có thể chờ bản mới.
 
@@ -109,6 +164,6 @@ Chủ dự án cũng cần xem GIF chạy thật, vì Claude chỉ xem được 
 
 ## Không được ghi đè
 
-`b7-story-7/`, `boss-noi-31/`, `toa-ky-rong-3/`, `31-clip-111/`, `chibi-31-106/`, `31-chieu-kiem-3/`, `31-drop-300-2/`, `31-kiem-claude-7/` và [mọi nguồn của bản 394](lich-su/394-sua-story-icon.md#không-được-ghi-đè). Chưa hình nào được duyệt. Không sửa `duyet.md` và `.gitignore`, không commit, không `ship`, không sửa game.
+`b7-story-7/`, `boss-noi-31/`, `toa-ky-rong-3/`, `31-clip-111/`, `chibi-31-106/`, `31-chieu-kiem-3/`, `31-drop-300-2/`, `31-kiem-claude-7/`, `b7-vu-khi-story-2/` (đã duyệt) và [mọi nguồn của bản 394](lich-su/394-sua-story-icon.md#không-được-ghi-đè). Các bản thử còn lại chưa được duyệt. Không sửa `duyet.md` và `.gitignore`, không commit, không `ship`, không sửa game.
 
 Xong thì giao Claude kiểm, ghi số đo, prompt đã dùng và phần chưa xem được.

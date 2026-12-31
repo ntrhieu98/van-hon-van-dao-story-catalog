@@ -66,7 +66,7 @@ Tuổi tính tại HL 1998. Tên và tuổi lấy tự động từ hồ sơ ng�
 | Mã | Tên | Giới, tuổi | Vũ khí trong truyện | Hình đang dùng |
 |---|---|---|---|---|
 | [CHR-401](../../docs/story/characters/elders/CHR-401-ninh-thu-thuy.md#5-ngoại-hình) | Ninh Thu Thủy | nữ, 64 | Lưu Vân Kiếm, Phong Lôi Kiếm | `donghua4-hero-0` |
-| [CHR-402](../../docs/story/characters/elders/CHR-402-cot-da.md#5-ngoại-hình) | Cốt Đà | nam, 110 | Liệt Sa Đao, Xích Nham Ma Đao | `npc-sect2-15` |
+| [CHR-402](../../docs/story/characters/elders/CHR-402-cot-da.md#5-ngoại-hình) | Cốt Đà | nam, 110 | Liệt Sa Đao | `npc-sect2-15` |
 | [CHR-403](../../docs/story/characters/elders/CHR-403-au-da-binh.md#5-ngoại-hình) | Âu Dã Bình | nam, 97 | Địa Hỏa Lô, Cửu Luyện Bảo Đỉnh | `npc3-town-10` |
 | [CHR-404](../../docs/story/characters/elders/CHR-404-van-hac.md#5-ngoại-hình) | Vân Hạc | nam, 141 | Long Văn Trấn Quốc Ấn, Chiêu Thiên Ấn | `anim-thienco-down-0` |
 | [CHR-405](../../docs/story/characters/elders/CHR-405-o-cot-ba.md#5-ngoại-hình) | Ô Cốt Bà | nữ, 103 | Nguyệt Linh Tiêu, Bách Thú Ước Hoàn | `npc3-town-12` |
