@@ -1,7 +1,7 @@
 # Kiểm mũi tên, rồng cưỡi, nữ cầm Kiếm và ba chiêu Kiếm · 31/12/2026
 
 **Người nhận: Claude.**
-**Trạng thái: Xong.** Cung đạt. Rồng, nữ và ba chiêu giao sửa ở [bản 389](../sua-rong-nu-chieu.md).
+**Trạng thái: Xong.** Cung đạt. Rồng, nữ và ba chiêu giao sửa ở [bản 389](389-sua-rong-nu-chieu.md).
 
 Kiểm theo [tiêu chí từng mục của bản 387](387-sau-duyet-v4.md) và Studio review. Mở ảnh trong workspace. Codex đã xem bảng ảnh tĩnh, các khung trích và kiểm thời lượng 34 GIF. Chưa xem liên tục ở tốc độ thật và ¼, chưa chạy trong game. Chưa có duyệt mới.
 
