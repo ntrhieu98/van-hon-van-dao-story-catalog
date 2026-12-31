@@ -3,7 +3,7 @@
 **Người nhận: Claude.**
 **Trạng thái: Sẵn sàng.**
 
-Theo dõi việc kiểm catalog tại [#159](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/159). Phần này bổ sung cho [bàn giao đang thực hiện](sua-tho-ren-149.md).
+Theo dõi việc kiểm catalog tại [#159](https://github.com/ntrhieu98/van-hon-van-dao-story-catalog/issues/159). Phần này bổ sung cho [bàn giao đang thực hiện](kiem-lai-tho-ren-149.md).
 
 ## Tệp và nguồn
 
@@ -34,4 +34,4 @@ node tools/build-v5.mjs ../V5 --check
 
 ## Việc tiếp nối
 
-Mẫu thợ rèn #149 đã đạt tỉ lệ. Codex tiếp tục [dọn nền và nối đáy gỗ, rồi làm tiếp bản 396](sua-tho-ren-149.md#codex-làm). Giữ 66 icon chờ duyệt và [các nguồn được bảo vệ](sua-tho-ren-149.md#giữ-lại-và-không-được-ghi-đè). Giữ hình V5 ở kho riêng. Chỉ chủ dự án duyệt phát hành.
+Claude [kiểm lại thợ rèn #149](kiem-lai-tho-ren-149.md) sau khi dọn nền và nối đáy gỗ. Giữ việc còn lại của bản 396, 66 icon chờ duyệt và [các nguồn được bảo vệ](lich-su/398-sua-tho-ren-149.md#giữ-lại-và-không-được-ghi-đè). Giữ hình V5 ở kho riêng. Chỉ chủ dự án duyệt phát hành.
