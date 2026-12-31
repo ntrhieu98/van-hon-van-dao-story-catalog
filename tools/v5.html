@@ -198,12 +198,18 @@ function draw(elapsed){
   const duration=attack.reduce((v,i)=>v+clips[hero].ms[i],0);
   const release=attack.length===2?1:2;
   const before=attack.slice(0,release).reduce((v,i)=>v+clips[hero].ms[i],0);
-  const local=impact<0?before*cast/(4*rate):before+(duration-before)*impact/(4*rate);
+  // Bow shots leave on the launch frame and reach the target on contact.
+  const bowShot=hero.endsWith('-cung')&&!healing;
+  const launchAt=bowShot?clips[spell.id].actions.launch[0]*rate:1.6*rate;
+  const releaseAt=bowShot?launchAt:spell.contact*rate;
+  const local=cast<releaseAt
+    ? before*cast/releaseAt
+    : before+(duration-before)*(cast-releaseAt)/(8*rate-releaseAt);
   const frameId=action==='attack'?pick(hero,action,local):pick(hero,action,t-350);
   const active=step>=0&&step<8;
   const target=healing&&!allied?p:q;
   if(active){
-    const travel=Math.min(1,Math.max(0,(cast/rate-1.6)/2.4));
+    const travel=Math.min(1,Math.max(0,(cast-launchAt)/(spell.contact*rate-launchAt)));
     const center=p+(target-p)*travel;
     const size=(state.key==='R'?246:state.key==='Thường'?120:176);
     ctx.save();
